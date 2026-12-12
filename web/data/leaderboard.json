@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T18:06:55.277Z",
+  "generatedAt": "2026-12-12T16:56:04.499Z",
   "criteria": {
     "ruleset": "osu",
     "rankedOnly": true,
@@ -1049,7 +1049,7 @@
         },
         {
           "userId": 8581210,
-          "username": "8581210",
+          "username": "LightsOut",
           "scoreId": 4141223368,
           "pointsMultiplier": 1.05,
           "clearedAt": "2025-01-07T19:42:51Z",
@@ -4619,7 +4619,7 @@
         },
         {
           "userId": 8581210,
-          "username": "8581210",
+          "username": "LightsOut",
           "scoreId": 7201942439,
           "pointsMultiplier": 1,
           "clearedAt": "2026-08-02T23:26:12Z",
@@ -5391,7 +5391,7 @@
         },
         {
           "userId": 8581210,
-          "username": "8581210",
+          "username": "LightsOut",
           "scoreId": 6991053912,
           "pointsMultiplier": 1,
           "clearedAt": "2026-07-01T17:50:07Z",
@@ -7119,7 +7119,7 @@
         },
         {
           "userId": 8581210,
-          "username": "8581210",
+          "username": "LightsOut",
           "scoreId": 7058618336,
           "pointsMultiplier": 1,
           "clearedAt": "2026-07-11T23:03:19Z",
@@ -10862,6 +10862,60 @@
           "clearedAt": "2026-12-11T18:00:42Z",
           "clearRole": "victor",
           "victorNumber": 5
+        },
+        {
+          "userId": 7341471,
+          "username": "BossPlays",
+          "scoreId": 8060320839,
+          "pointsMultiplier": 1,
+          "clearedAt": "2026-12-11T18:49:14Z",
+          "clearRole": "victor",
+          "victorNumber": 6
+        },
+        {
+          "userId": 17099895,
+          "username": "humane_007",
+          "scoreId": 8060370635,
+          "pointsMultiplier": 1,
+          "clearedAt": "2026-12-11T18:57:33Z",
+          "clearRole": "victor",
+          "victorNumber": 7
+        },
+        {
+          "userId": 22447609,
+          "username": "gugahu",
+          "scoreId": 8060553275,
+          "pointsMultiplier": 1,
+          "clearedAt": "2026-12-11T19:28:51Z",
+          "clearRole": "victor",
+          "victorNumber": 8
+        },
+        {
+          "userId": 20534843,
+          "username": "DONCARLITOS",
+          "scoreId": 8062103698,
+          "pointsMultiplier": 1,
+          "clearedAt": "2026-12-12T00:37:33Z",
+          "clearRole": "victor",
+          "victorNumber": 9
+        },
+        {
+          "userId": 35798411,
+          "username": "oyuii5460",
+          "scoreId": 8063360554,
+          "pointsMultiplier": 1.05,
+          "clearedAt": "2026-12-12T06:18:51Z",
+          "clearRole": "victor",
+          "victorNumber": 10
+        },
+        {
+          "userId": 14547194,
+          "username": "Azertyran",
+          "scoreId": 8064402636,
+          "pointsMultiplier": 1,
+          "clearedAt": "2026-12-12T10:52:38Z",
+          "clearRole": "victor",
+          "victorNumber": 11
         }
       ],
       "rank": 199,
@@ -17062,22 +17116,13 @@
           "victorNumber": 23
         },
         {
-          "userId": 16817965,
-          "username": "Kamensh1k",
-          "scoreId": 3205776282,
-          "pointsMultiplier": 1,
-          "clearedAt": "2024-07-23T10:21:24Z",
-          "clearRole": "victor",
-          "victorNumber": 24
-        },
-        {
           "userId": 10270787,
           "username": "Mekeyo",
           "scoreId": 3293477336,
           "pointsMultiplier": 1,
           "clearedAt": "2024-08-07T13:02:26Z",
           "clearRole": "victor",
-          "victorNumber": 25
+          "victorNumber": 24
         },
         {
           "userId": 5527745,
@@ -17086,7 +17131,7 @@
           "pointsMultiplier": 1,
           "clearedAt": "2024-08-19T16:04:20Z",
           "clearRole": "victor",
-          "victorNumber": 26
+          "victorNumber": 25
         },
         {
           "userId": 10651106,
@@ -17095,7 +17140,7 @@
           "pointsMultiplier": 1,
           "clearedAt": "2024-10-03T02:57:45Z",
           "clearRole": "victor",
-          "victorNumber": 27
+          "victorNumber": 26
         },
         {
           "userId": 14385814,
@@ -17104,7 +17149,7 @@
           "pointsMultiplier": 1,
           "clearedAt": "2024-11-10T15:10:31Z",
           "clearRole": "victor",
-          "victorNumber": 28
+          "victorNumber": 27
         },
         {
           "userId": 10743390,
@@ -17113,7 +17158,7 @@
           "pointsMultiplier": 1,
           "clearedAt": "2025-01-16T19:46:14Z",
           "clearRole": "victor",
-          "victorNumber": 29
+          "victorNumber": 28
         },
         {
           "userId": 16870029,
@@ -17122,7 +17167,7 @@
           "pointsMultiplier": 1,
           "clearedAt": "2025-03-13T17:14:47Z",
           "clearRole": "victor",
-          "victorNumber": 30
+          "victorNumber": 29
         },
         {
           "userId": 16940378,
@@ -17131,7 +17176,7 @@
           "pointsMultiplier": 1,
           "clearedAt": "2026-03-17T10:09:38Z",
           "clearRole": "victor",
-          "victorNumber": 31
+          "victorNumber": 30
         },
         {
           "userId": 12137295,
@@ -17140,7 +17185,7 @@
           "pointsMultiplier": 1,
           "clearedAt": "2026-08-07T01:42:19Z",
           "clearRole": "victor",
-          "victorNumber": 32
+          "victorNumber": 31
         },
         {
           "userId": 8629003,
@@ -17148,6 +17193,15 @@
           "scoreId": 7622065752,
           "pointsMultiplier": 1,
           "clearedAt": "2026-10-03T20:33:12Z",
+          "clearRole": "victor",
+          "victorNumber": 32
+        },
+        {
+          "userId": 21164746,
+          "username": "IVIrBlaze",
+          "scoreId": 8060322358,
+          "pointsMultiplier": 1,
+          "clearedAt": "2026-12-11T18:49:30Z",
           "clearRole": "victor",
           "victorNumber": 33
         }
@@ -17811,22 +17865,13 @@
           "victorNumber": 27
         },
         {
-          "userId": 19998548,
-          "username": "suntanCTM",
-          "scoreId": 3825492020,
-          "pointsMultiplier": 1,
-          "clearedAt": "2024-11-09T01:11:58Z",
-          "clearRole": "victor",
-          "victorNumber": 28
-        },
-        {
           "userId": 1334384,
           "username": "T A K A O",
           "scoreId": 4235932907,
           "pointsMultiplier": 1,
           "clearedAt": "2025-01-25T05:25:47Z",
           "clearRole": "victor",
-          "victorNumber": 29
+          "victorNumber": 28
         },
         {
           "userId": 14503423,
@@ -17835,7 +17880,7 @@
           "pointsMultiplier": 1.05,
           "clearedAt": "2025-03-03T07:19:47Z",
           "clearRole": "victor",
-          "victorNumber": 30
+          "victorNumber": 29
         },
         {
           "userId": 17462509,
@@ -17844,7 +17889,7 @@
           "pointsMultiplier": 1,
           "clearedAt": "2025-07-01T08:08:30Z",
           "clearRole": "victor",
-          "victorNumber": 31
+          "victorNumber": 30
         },
         {
           "userId": 12408961,
@@ -17853,7 +17898,7 @@
           "pointsMultiplier": 1.05,
           "clearedAt": "2025-09-13T17:32:08Z",
           "clearRole": "victor",
-          "victorNumber": 32
+          "victorNumber": 31
         },
         {
           "userId": 16320893,
@@ -17862,7 +17907,7 @@
           "pointsMultiplier": 1.05,
           "clearedAt": "2025-09-28T14:02:02Z",
           "clearRole": "victor",
-          "victorNumber": 33
+          "victorNumber": 32
         },
         {
           "userId": 12976255,
@@ -17871,7 +17916,7 @@
           "pointsMultiplier": 1,
           "clearedAt": "2025-10-28T17:01:25Z",
           "clearRole": "victor",
-          "victorNumber": 34
+          "victorNumber": 33
         },
         {
           "userId": 6646269,
@@ -17880,7 +17925,7 @@
           "pointsMultiplier": 1,
           "clearedAt": "2025-12-05T00:24:51Z",
           "clearRole": "victor",
-          "victorNumber": 35
+          "victorNumber": 34
         },
         {
           "userId": 10760701,
@@ -17889,7 +17934,7 @@
           "pointsMultiplier": 1,
           "clearedAt": "2025-12-26T21:27:56Z",
           "clearRole": "victor",
-          "victorNumber": 36
+          "victorNumber": 35
         },
         {
           "userId": 31507014,
@@ -17898,7 +17943,7 @@
           "pointsMultiplier": 1,
           "clearedAt": "2026-02-22T12:06:40Z",
           "clearRole": "victor",
-          "victorNumber": 37
+          "victorNumber": 36
         },
         {
           "userId": 7341471,
@@ -17907,7 +17952,7 @@
           "pointsMultiplier": 1,
           "clearedAt": "2026-04-03T20:05:27Z",
           "clearRole": "victor",
-          "victorNumber": 38
+          "victorNumber": 37
         },
         {
           "userId": 11885405,
@@ -17916,7 +17961,7 @@
           "pointsMultiplier": 1,
           "clearedAt": "2026-04-27T22:15:55Z",
           "clearRole": "victor",
-          "victorNumber": 39
+          "victorNumber": 38
         },
         {
           "userId": 13057699,
@@ -17925,7 +17970,7 @@
           "pointsMultiplier": 1.2,
           "clearedAt": "2026-06-08T19:32:18Z",
           "clearRole": "victor",
-          "victorNumber": 40
+          "victorNumber": 39
         },
         {
           "userId": 2012453,
@@ -17934,7 +17979,7 @@
           "pointsMultiplier": 1.05,
           "clearedAt": "2026-07-02T01:04:13Z",
           "clearRole": "victor",
-          "victorNumber": 41
+          "victorNumber": 40
         },
         {
           "userId": 11443437,
@@ -17943,7 +17988,7 @@
           "pointsMultiplier": 1,
           "clearedAt": "2026-07-22T10:56:11Z",
           "clearRole": "victor",
-          "victorNumber": 42
+          "victorNumber": 41
         },
         {
           "userId": 19851850,
@@ -17952,7 +17997,7 @@
           "pointsMultiplier": 1,
           "clearedAt": "2026-08-06T05:52:36Z",
           "clearRole": "victor",
-          "victorNumber": 43
+          "victorNumber": 42
         },
         {
           "userId": 11215030,
@@ -17961,7 +18006,7 @@
           "pointsMultiplier": 1.2,
           "clearedAt": "2026-08-20T14:48:59Z",
           "clearRole": "victor",
-          "victorNumber": 44
+          "victorNumber": 43
         },
         {
           "userId": 12118967,
@@ -17969,6 +18014,15 @@
           "scoreId": 8002286692,
           "pointsMultiplier": 1.2,
           "clearedAt": "2026-12-02T13:31:12Z",
+          "clearRole": "victor",
+          "victorNumber": 44
+        },
+        {
+          "userId": 40927065,
+          "username": "ImWashedButGood",
+          "scoreId": 8062017714,
+          "pointsMultiplier": 1,
+          "clearedAt": "2026-12-12T00:16:04Z",
           "clearRole": "victor",
           "victorNumber": 45
         }
@@ -20446,7 +20500,7 @@
         },
         {
           "userId": 8581210,
-          "username": "8581210",
+          "username": "LightsOut",
           "scoreId": 4926321290,
           "pointsMultiplier": 1,
           "clearedAt": "2025-05-31T01:15:06Z",
@@ -31286,6 +31340,15 @@
           "clearedAt": "2026-10-15T14:38:08Z",
           "clearRole": "victor",
           "victorNumber": 1
+        },
+        {
+          "userId": 38200115,
+          "username": "bobrov",
+          "scoreId": 8064940252,
+          "pointsMultiplier": 1,
+          "clearedAt": "2026-12-12T12:42:17Z",
+          "clearRole": "victor",
+          "victorNumber": 2
         }
       ],
       "rank": 454,
@@ -37528,7 +37591,7 @@
         },
         {
           "userId": 8581210,
-          "username": "8581210",
+          "username": "LightsOut",
           "scoreId": 7332097271,
           "pointsMultiplier": 1,
           "clearedAt": "2026-08-23T17:55:28Z",
@@ -39360,22 +39423,13 @@
           "victorNumber": 4
         },
         {
-          "userId": 13033798,
-          "username": "mads",
-          "scoreId": 5367957690,
-          "pointsMultiplier": 1,
-          "clearedAt": "2025-08-27T19:56:57Z",
-          "clearRole": "victor",
-          "victorNumber": 5
-        },
-        {
           "userId": 16380723,
           "username": "Ivanix",
           "scoreId": 5371248900,
           "pointsMultiplier": 1,
           "clearedAt": "2025-08-28T14:01:10Z",
           "clearRole": "victor",
-          "victorNumber": 6
+          "victorNumber": 5
         },
         {
           "userId": 5981005,
@@ -39384,7 +39438,7 @@
           "pointsMultiplier": 1.2,
           "clearedAt": "2025-08-29T23:59:30Z",
           "clearRole": "victor",
-          "victorNumber": 7
+          "victorNumber": 6
         },
         {
           "userId": 9849451,
@@ -39393,7 +39447,7 @@
           "pointsMultiplier": 1.2,
           "clearedAt": "2025-08-30T12:41:49Z",
           "clearRole": "victor",
-          "victorNumber": 8
+          "victorNumber": 7
         },
         {
           "userId": 10890712,
@@ -39402,7 +39456,7 @@
           "pointsMultiplier": 1,
           "clearedAt": "2025-09-04T15:50:25Z",
           "clearRole": "victor",
-          "victorNumber": 9
+          "victorNumber": 8
         },
         {
           "userId": 17462509,
@@ -39411,7 +39465,7 @@
           "pointsMultiplier": 1,
           "clearedAt": "2025-09-12T10:32:34Z",
           "clearRole": "victor",
-          "victorNumber": 10
+          "victorNumber": 9
         },
         {
           "userId": 6646269,
@@ -39420,7 +39474,7 @@
           "pointsMultiplier": 1,
           "clearedAt": "2025-09-13T05:23:16Z",
           "clearRole": "victor",
-          "victorNumber": 11
+          "victorNumber": 10
         },
         {
           "userId": 13057699,
@@ -39429,7 +39483,7 @@
           "pointsMultiplier": 1,
           "clearedAt": "2025-09-29T16:11:39Z",
           "clearRole": "victor",
-          "victorNumber": 12
+          "victorNumber": 11
         },
         {
           "userId": 15844515,
@@ -39438,7 +39492,7 @@
           "pointsMultiplier": 1,
           "clearedAt": "2025-10-01T04:49:31Z",
           "clearRole": "victor",
-          "victorNumber": 13
+          "victorNumber": 12
         },
         {
           "userId": 15520572,
@@ -39447,7 +39501,7 @@
           "pointsMultiplier": 1,
           "clearedAt": "2025-10-02T07:07:23Z",
           "clearRole": "victor",
-          "victorNumber": 14
+          "victorNumber": 13
         },
         {
           "userId": 11584669,
@@ -39456,7 +39510,7 @@
           "pointsMultiplier": 1,
           "clearedAt": "2025-10-17T12:59:42Z",
           "clearRole": "victor",
-          "victorNumber": 15
+          "victorNumber": 14
         },
         {
           "userId": 12145220,
@@ -39465,7 +39519,7 @@
           "pointsMultiplier": 1.05,
           "clearedAt": "2025-10-18T18:37:02Z",
           "clearRole": "victor",
-          "victorNumber": 16
+          "victorNumber": 15
         },
         {
           "userId": 14579151,
@@ -39474,7 +39528,7 @@
           "pointsMultiplier": 1,
           "clearedAt": "2025-10-22T03:54:36Z",
           "clearRole": "victor",
-          "victorNumber": 17
+          "victorNumber": 16
         },
         {
           "userId": 16802633,
@@ -39483,7 +39537,7 @@
           "pointsMultiplier": 1,
           "clearedAt": "2025-11-04T14:06:03Z",
           "clearRole": "victor",
-          "victorNumber": 18
+          "victorNumber": 17
         },
         {
           "userId": 8660293,
@@ -39492,7 +39546,7 @@
           "pointsMultiplier": 1,
           "clearedAt": "2025-11-08T08:53:00Z",
           "clearRole": "victor",
-          "victorNumber": 19
+          "victorNumber": 18
         },
         {
           "userId": 13539892,
@@ -39501,7 +39555,7 @@
           "pointsMultiplier": 1,
           "clearedAt": "2025-11-19T19:18:16Z",
           "clearRole": "victor",
-          "victorNumber": 20
+          "victorNumber": 19
         },
         {
           "userId": 12027472,
@@ -39510,7 +39564,7 @@
           "pointsMultiplier": 1,
           "clearedAt": "2025-11-28T19:24:52Z",
           "clearRole": "victor",
-          "victorNumber": 21
+          "victorNumber": 20
         },
         {
           "userId": 12970596,
@@ -39519,7 +39573,7 @@
           "pointsMultiplier": 1,
           "clearedAt": "2025-12-26T11:43:08Z",
           "clearRole": "victor",
-          "victorNumber": 22
+          "victorNumber": 21
         },
         {
           "userId": 19130169,
@@ -39528,7 +39582,7 @@
           "pointsMultiplier": 1,
           "clearedAt": "2025-12-30T20:09:43Z",
           "clearRole": "victor",
-          "victorNumber": 23
+          "victorNumber": 22
         },
         {
           "userId": 17099895,
@@ -39537,7 +39591,7 @@
           "pointsMultiplier": 1,
           "clearedAt": "2026-01-03T20:46:56Z",
           "clearRole": "victor",
-          "victorNumber": 24
+          "victorNumber": 23
         },
         {
           "userId": 4432408,
@@ -39546,7 +39600,7 @@
           "pointsMultiplier": 1,
           "clearedAt": "2026-01-07T04:04:16Z",
           "clearRole": "victor",
-          "victorNumber": 25
+          "victorNumber": 24
         },
         {
           "userId": 1492995,
@@ -39555,7 +39609,7 @@
           "pointsMultiplier": 1,
           "clearedAt": "2026-01-10T07:44:59Z",
           "clearRole": "victor",
-          "victorNumber": 26
+          "victorNumber": 25
         },
         {
           "userId": 19359793,
@@ -39564,7 +39618,7 @@
           "pointsMultiplier": 1,
           "clearedAt": "2026-01-13T14:37:23Z",
           "clearRole": "victor",
-          "victorNumber": 27
+          "victorNumber": 26
         },
         {
           "userId": 7341471,
@@ -39573,7 +39627,7 @@
           "pointsMultiplier": 1,
           "clearedAt": "2026-01-17T06:04:46Z",
           "clearRole": "victor",
-          "victorNumber": 28
+          "victorNumber": 27
         },
         {
           "userId": 19666163,
@@ -39582,7 +39636,7 @@
           "pointsMultiplier": 1,
           "clearedAt": "2026-01-17T21:17:17Z",
           "clearRole": "victor",
-          "victorNumber": 29
+          "victorNumber": 28
         },
         {
           "userId": 21811804,
@@ -39591,7 +39645,7 @@
           "pointsMultiplier": 1.05,
           "clearedAt": "2026-02-05T21:51:28Z",
           "clearRole": "victor",
-          "victorNumber": 30
+          "victorNumber": 29
         },
         {
           "userId": 15525103,
@@ -39600,7 +39654,7 @@
           "pointsMultiplier": 1,
           "clearedAt": "2026-02-14T14:57:56Z",
           "clearRole": "victor",
-          "victorNumber": 31
+          "victorNumber": 30
         },
         {
           "userId": 10806437,
@@ -39609,7 +39663,7 @@
           "pointsMultiplier": 1,
           "clearedAt": "2026-02-18T16:06:24Z",
           "clearRole": "victor",
-          "victorNumber": 32
+          "victorNumber": 31
         },
         {
           "userId": 10743390,
@@ -39618,7 +39672,7 @@
           "pointsMultiplier": 1.2,
           "clearedAt": "2026-03-28T18:42:17Z",
           "clearRole": "victor",
-          "victorNumber": 33
+          "victorNumber": 32
         },
         {
           "userId": 14547194,
@@ -39627,7 +39681,7 @@
           "pointsMultiplier": 1,
           "clearedAt": "2026-04-19T13:44:36Z",
           "clearRole": "victor",
-          "victorNumber": 34
+          "victorNumber": 33
         },
         {
           "userId": 9975554,
@@ -39636,7 +39690,7 @@
           "pointsMultiplier": 1,
           "clearedAt": "2026-04-30T19:17:57Z",
           "clearRole": "victor",
-          "victorNumber": 35
+          "victorNumber": 34
         },
         {
           "userId": 12110337,
@@ -39645,7 +39699,7 @@
           "pointsMultiplier": 1,
           "clearedAt": "2026-05-27T04:23:39Z",
           "clearRole": "victor",
-          "victorNumber": 36
+          "victorNumber": 35
         },
         {
           "userId": 16186403,
@@ -39654,7 +39708,7 @@
           "pointsMultiplier": 1,
           "clearedAt": "2026-06-27T14:49:28Z",
           "clearRole": "victor",
-          "victorNumber": 37
+          "victorNumber": 36
         },
         {
           "userId": 13068741,
@@ -39663,7 +39717,7 @@
           "pointsMultiplier": 1,
           "clearedAt": "2026-07-10T12:34:13Z",
           "clearRole": "victor",
-          "victorNumber": 38
+          "victorNumber": 37
         },
         {
           "userId": 15954602,
@@ -39672,7 +39726,7 @@
           "pointsMultiplier": 1,
           "clearedAt": "2026-08-01T19:26:07Z",
           "clearRole": "victor",
-          "victorNumber": 39
+          "victorNumber": 38
         },
         {
           "userId": 18275201,
@@ -39681,7 +39735,7 @@
           "pointsMultiplier": 1,
           "clearedAt": "2026-08-04T16:59:11Z",
           "clearRole": "victor",
-          "victorNumber": 40
+          "victorNumber": 39
         },
         {
           "userId": 8602787,
@@ -39690,7 +39744,7 @@
           "pointsMultiplier": 1,
           "clearedAt": "2026-08-13T14:56:51Z",
           "clearRole": "victor",
-          "victorNumber": 41
+          "victorNumber": 40
         },
         {
           "userId": 11037250,
@@ -39699,7 +39753,7 @@
           "pointsMultiplier": 1,
           "clearedAt": "2026-08-23T08:04:59Z",
           "clearRole": "victor",
-          "victorNumber": 42
+          "victorNumber": 41
         },
         {
           "userId": 21177947,
@@ -39708,7 +39762,7 @@
           "pointsMultiplier": 1,
           "clearedAt": "2026-08-24T00:19:18Z",
           "clearRole": "victor",
-          "victorNumber": 43
+          "victorNumber": 42
         },
         {
           "userId": 13363921,
@@ -39717,7 +39771,7 @@
           "pointsMultiplier": 1,
           "clearedAt": "2026-09-04T18:31:30Z",
           "clearRole": "victor",
-          "victorNumber": 44
+          "victorNumber": 43
         },
         {
           "userId": 8591929,
@@ -39726,7 +39780,7 @@
           "pointsMultiplier": 1,
           "clearedAt": "2026-09-24T12:30:57Z",
           "clearRole": "victor",
-          "victorNumber": 45
+          "victorNumber": 44
         },
         {
           "userId": 12255049,
@@ -39735,7 +39789,7 @@
           "pointsMultiplier": 1.05,
           "clearedAt": "2026-10-07T14:48:43Z",
           "clearRole": "victor",
-          "victorNumber": 46
+          "victorNumber": 45
         },
         {
           "userId": 10527116,
@@ -39744,7 +39798,7 @@
           "pointsMultiplier": 1,
           "clearedAt": "2026-10-31T21:46:28Z",
           "clearRole": "victor",
-          "victorNumber": 47
+          "victorNumber": 46
         },
         {
           "userId": 11231432,
@@ -39752,6 +39806,15 @@
           "scoreId": 7822059828,
           "pointsMultiplier": 1,
           "clearedAt": "2026-11-03T07:49:13Z",
+          "clearRole": "victor",
+          "victorNumber": 47
+        },
+        {
+          "userId": 19026015,
+          "username": "OneEyed",
+          "scoreId": 8061340556,
+          "pointsMultiplier": 1,
+          "clearedAt": "2026-12-11T21:50:23Z",
           "clearRole": "victor",
           "victorNumber": 48
         }
@@ -42737,6 +42800,15 @@
           "clearedAt": "2026-05-29T19:43:27Z",
           "clearRole": "victor",
           "victorNumber": 1
+        },
+        {
+          "userId": 14698985,
+          "username": "klapkigronia",
+          "scoreId": 8064499797,
+          "pointsMultiplier": 1,
+          "clearedAt": "2026-12-12T11:13:30Z",
+          "clearRole": "victor",
+          "victorNumber": 2
         }
       ],
       "rank": 565,
@@ -44679,6 +44751,15 @@
           "clearedAt": "2026-11-23T09:02:28Z",
           "clearRole": "victor",
           "victorNumber": 10
+        },
+        {
+          "userId": 38200115,
+          "username": "bobrov",
+          "scoreId": 8064963285,
+          "pointsMultiplier": 1,
+          "clearedAt": "2026-12-12T12:46:42Z",
+          "clearRole": "victor",
+          "victorNumber": 11
         }
       ],
       "rank": 578,
@@ -52177,7 +52258,7 @@
         },
         {
           "userId": 8581210,
-          "username": "8581210",
+          "username": "LightsOut",
           "scoreId": 4619786085,
           "pointsMultiplier": 1,
           "clearedAt": "2025-04-03T03:08:46Z",
@@ -59808,7 +59889,7 @@
         },
         {
           "userId": 8581210,
-          "username": "8581210",
+          "username": "LightsOut",
           "scoreId": 8047952366,
           "pointsMultiplier": 1,
           "clearedAt": "2026-12-09T18:32:05Z",
@@ -60234,7 +60315,7 @@
         },
         {
           "userId": 8581210,
-          "username": "8581210",
+          "username": "LightsOut",
           "scoreId": 3105530598,
           "pointsMultiplier": 1,
           "clearedAt": "2024-07-04T15:23:55Z",
@@ -73493,7 +73574,7 @@
         },
         {
           "userId": 8581210,
-          "username": "8581210",
+          "username": "LightsOut",
           "scoreId": 7390740534,
           "pointsMultiplier": 1.2,
           "clearedAt": "2026-09-01T15:59:43Z",
@@ -73740,7 +73821,7 @@
         },
         {
           "userId": 8581210,
-          "username": "8581210",
+          "username": "LightsOut",
           "scoreId": 7969037188,
           "pointsMultiplier": 1,
           "clearedAt": "2026-11-27T07:45:42Z",
@@ -74782,7 +74863,7 @@
         },
         {
           "userId": 8581210,
-          "username": "8581210",
+          "username": "LightsOut",
           "scoreId": 7412975574,
           "pointsMultiplier": 1.2,
           "clearedAt": "2026-09-05T02:33:10Z",
@@ -77368,7 +77449,7 @@
         },
         {
           "userId": 8581210,
-          "username": "8581210",
+          "username": "LightsOut",
           "scoreId": 1795072613,
           "pointsMultiplier": 1,
           "clearedAt": "2023-11-29T19:03:45Z",
@@ -101591,7 +101672,7 @@
     {
       "userId": 16817965,
       "username": "Kamensh1k",
-      "totalPoints": 2453.258497452449,
+      "totalPoints": 2428.478015053332,
       "maps": [
         {
           "beatmapId": 2496720,
@@ -101727,11 +101808,6 @@
           "beatmapId": 3077141,
           "demonRank": 255,
           "points": 36.5296776975925
-        },
-        {
-          "beatmapId": 2249059,
-          "demonRank": 286,
-          "points": 24.780482399116494
         },
         {
           "beatmapId": 2072321,
@@ -115927,7 +116003,7 @@
     },
     {
       "userId": 8581210,
-      "username": "8581210",
+      "username": "LightsOut",
       "totalPoints": 393.4856407588077,
       "maps": [
         {
@@ -118726,6 +118802,68 @@
       ]
     },
     {
+      "userId": 7341471,
+      "username": "BossPlays",
+      "totalPoints": 308.68080502888466,
+      "maps": [
+        {
+          "beatmapId": 4862041,
+          "demonRank": 31,
+          "points": 161.52178376402935
+        },
+        {
+          "beatmapId": 6029649,
+          "demonRank": 199,
+          "points": 38.575897314497766
+        },
+        {
+          "beatmapId": 4393042,
+          "demonRank": 239,
+          "points": 31.4445472559626
+        },
+        {
+          "beatmapId": 555797,
+          "demonRank": 291,
+          "points": 24.161651790384116
+        },
+        {
+          "beatmapId": 3933767,
+          "demonRank": 338,
+          "points": 19.050524258608494
+        },
+        {
+          "beatmapId": 4959866,
+          "demonRank": 466,
+          "points": 9.947756604131103
+        },
+        {
+          "beatmapId": 2222880,
+          "demonRank": 477,
+          "points": 11.28553481702977
+        },
+        {
+          "beatmapId": 4691635,
+          "demonRank": 537,
+          "points": 6.914929283817621
+        },
+        {
+          "beatmapId": 4958758,
+          "demonRank": 745,
+          "points": 2.3140903642148962
+        },
+        {
+          "beatmapId": 3133241,
+          "demonRank": 786,
+          "points": 1.8478941399539153
+        },
+        {
+          "beatmapId": 4143494,
+          "demonRank": 810,
+          "points": 1.6161954362550415
+        }
+      ]
+    },
+    {
       "userId": 6304246,
       "username": "puppy",
       "totalPoints": 304.75848709777983,
@@ -120545,63 +120683,6 @@
           "beatmapId": 4140868,
           "demonRank": 975,
           "points": 0.6250710489093857
-        }
-      ]
-    },
-    {
-      "userId": 7341471,
-      "username": "BossPlays",
-      "totalPoints": 270.1049077143869,
-      "maps": [
-        {
-          "beatmapId": 4862041,
-          "demonRank": 31,
-          "points": 161.52178376402935
-        },
-        {
-          "beatmapId": 4393042,
-          "demonRank": 239,
-          "points": 31.4445472559626
-        },
-        {
-          "beatmapId": 555797,
-          "demonRank": 291,
-          "points": 24.161651790384116
-        },
-        {
-          "beatmapId": 3933767,
-          "demonRank": 338,
-          "points": 19.050524258608494
-        },
-        {
-          "beatmapId": 4959866,
-          "demonRank": 466,
-          "points": 9.947756604131103
-        },
-        {
-          "beatmapId": 2222880,
-          "demonRank": 477,
-          "points": 11.28553481702977
-        },
-        {
-          "beatmapId": 4691635,
-          "demonRank": 537,
-          "points": 6.914929283817621
-        },
-        {
-          "beatmapId": 4958758,
-          "demonRank": 745,
-          "points": 2.3140903642148962
-        },
-        {
-          "beatmapId": 3133241,
-          "demonRank": 786,
-          "points": 1.8478941399539153
-        },
-        {
-          "beatmapId": 4143494,
-          "demonRank": 810,
-          "points": 1.6161954362550415
         }
       ]
     },
@@ -125662,63 +125743,6 @@
       ]
     },
     {
-      "userId": 19998548,
-      "username": "suntanCTM",
-      "totalPoints": 164.43415881719199,
-      "maps": [
-        {
-          "beatmapId": 3002063,
-          "demonRank": 65,
-          "points": 83.32169683066714
-        },
-        {
-          "beatmapId": 555797,
-          "demonRank": 291,
-          "points": 24.161651790384116
-        },
-        {
-          "beatmapId": 2701095,
-          "demonRank": 309,
-          "points": 22.059567899973093
-        },
-        {
-          "beatmapId": 2835408,
-          "demonRank": 328,
-          "points": 20.038833021369935
-        },
-        {
-          "beatmapId": 3333700,
-          "demonRank": 457,
-          "points": 10.414920372798438
-        },
-        {
-          "beatmapId": 3890663,
-          "demonRank": 856,
-          "points": 1.2428034959826937
-        },
-        {
-          "beatmapId": 4509879,
-          "demonRank": 867,
-          "points": 1.1655335290508801
-        },
-        {
-          "beatmapId": 1710845,
-          "demonRank": 932,
-          "points": 0.7863317426864346
-        },
-        {
-          "beatmapId": 2973576,
-          "demonRank": 969,
-          "points": 0.6505377348893748
-        },
-        {
-          "beatmapId": 4274997,
-          "demonRank": 983,
-          "points": 0.5922823993898871
-        }
-      ]
-    },
-    {
       "userId": 10333154,
       "username": "synoxa",
       "totalPoints": 164.346768729537,
@@ -127471,6 +127495,58 @@
       ]
     },
     {
+      "userId": 19998548,
+      "username": "suntanCTM",
+      "totalPoints": 140.2725070268079,
+      "maps": [
+        {
+          "beatmapId": 3002063,
+          "demonRank": 65,
+          "points": 83.32169683066714
+        },
+        {
+          "beatmapId": 2701095,
+          "demonRank": 309,
+          "points": 22.059567899973093
+        },
+        {
+          "beatmapId": 2835408,
+          "demonRank": 328,
+          "points": 20.038833021369935
+        },
+        {
+          "beatmapId": 3333700,
+          "demonRank": 457,
+          "points": 10.414920372798438
+        },
+        {
+          "beatmapId": 3890663,
+          "demonRank": 856,
+          "points": 1.2428034959826937
+        },
+        {
+          "beatmapId": 4509879,
+          "demonRank": 867,
+          "points": 1.1655335290508801
+        },
+        {
+          "beatmapId": 1710845,
+          "demonRank": 932,
+          "points": 0.7863317426864346
+        },
+        {
+          "beatmapId": 2973576,
+          "demonRank": 969,
+          "points": 0.6505377348893748
+        },
+        {
+          "beatmapId": 4274997,
+          "demonRank": 983,
+          "points": 0.5922823993898871
+        }
+      ]
+    },
+    {
       "userId": 16529875,
       "username": "Wanderio",
       "totalPoints": 137.96928444172474,
@@ -128967,6 +129043,38 @@
       ]
     },
     {
+      "userId": 20534843,
+      "username": "DONCARLITOS",
+      "totalPoints": 114.10370929494033,
+      "maps": [
+        {
+          "beatmapId": 5472661,
+          "demonRank": 178,
+          "points": 43.00911422974501
+        },
+        {
+          "beatmapId": 6029649,
+          "demonRank": 199,
+          "points": 38.575897314497766
+        },
+        {
+          "beatmapId": 5319472,
+          "demonRank": 374,
+          "points": 15.87700080669446
+        },
+        {
+          "beatmapId": 5576887,
+          "demonRank": 407,
+          "points": 13.430628635590715
+        },
+        {
+          "beatmapId": 5620511,
+          "demonRank": 684,
+          "points": 3.211068308412399
+        }
+      ]
+    },
+    {
       "userId": 19887342,
       "username": "Hober38",
       "totalPoints": 113.41755310912778,
@@ -129369,6 +129477,63 @@
           "beatmapId": 1321823,
           "demonRank": 881,
           "points": 1.0731410547856508
+        }
+      ]
+    },
+    {
+      "userId": 14547194,
+      "username": "Azertyran",
+      "totalPoints": 107.82125773677184,
+      "maps": [
+        {
+          "beatmapId": 5472661,
+          "demonRank": 178,
+          "points": 43.00911422974501
+        },
+        {
+          "beatmapId": 6029649,
+          "demonRank": 199,
+          "points": 38.575897314497766
+        },
+        {
+          "beatmapId": 4691635,
+          "demonRank": 537,
+          "points": 6.914929283817621
+        },
+        {
+          "beatmapId": 5195256,
+          "demonRank": 568,
+          "points": 5.893167375522749
+        },
+        {
+          "beatmapId": 5052048,
+          "demonRank": 603,
+          "points": 4.9147724014560445
+        },
+        {
+          "beatmapId": 5001515,
+          "demonRank": 697,
+          "points": 2.996332184534348
+        },
+        {
+          "beatmapId": 5338116,
+          "demonRank": 826,
+          "points": 1.7717706885134359
+        },
+        {
+          "beatmapId": 3473589,
+          "demonRank": 843,
+          "points": 1.3397742510653692
+        },
+        {
+          "beatmapId": 3548649,
+          "demonRank": 869,
+          "points": 1.3823224281924946
+        },
+        {
+          "beatmapId": 2589997,
+          "demonRank": 889,
+          "points": 1.0231775794269786
         }
       ]
     },
@@ -132743,33 +132908,6 @@
       ]
     },
     {
-      "userId": 20534843,
-      "username": "DONCARLITOS",
-      "totalPoints": 75.52781198044258,
-      "maps": [
-        {
-          "beatmapId": 5472661,
-          "demonRank": 178,
-          "points": 43.00911422974501
-        },
-        {
-          "beatmapId": 5319472,
-          "demonRank": 374,
-          "points": 15.87700080669446
-        },
-        {
-          "beatmapId": 5576887,
-          "demonRank": 407,
-          "points": 13.430628635590715
-        },
-        {
-          "beatmapId": 5620511,
-          "demonRank": 684,
-          "points": 3.211068308412399
-        }
-      ]
-    },
-    {
       "userId": 11948617,
       "username": "Saymel",
       "totalPoints": 75.08294464368143,
@@ -133357,58 +133495,6 @@
           "beatmapId": 4368604,
           "demonRank": 990,
           "points": 0.5646487175034836
-        }
-      ]
-    },
-    {
-      "userId": 14547194,
-      "username": "Azertyran",
-      "totalPoints": 69.24536042227405,
-      "maps": [
-        {
-          "beatmapId": 5472661,
-          "demonRank": 178,
-          "points": 43.00911422974501
-        },
-        {
-          "beatmapId": 4691635,
-          "demonRank": 537,
-          "points": 6.914929283817621
-        },
-        {
-          "beatmapId": 5195256,
-          "demonRank": 568,
-          "points": 5.893167375522749
-        },
-        {
-          "beatmapId": 5052048,
-          "demonRank": 603,
-          "points": 4.9147724014560445
-        },
-        {
-          "beatmapId": 5001515,
-          "demonRank": 697,
-          "points": 2.996332184534348
-        },
-        {
-          "beatmapId": 5338116,
-          "demonRank": 826,
-          "points": 1.7717706885134359
-        },
-        {
-          "beatmapId": 3473589,
-          "demonRank": 843,
-          "points": 1.3397742510653692
-        },
-        {
-          "beatmapId": 3548649,
-          "demonRank": 869,
-          "points": 1.3823224281924946
-        },
-        {
-          "beatmapId": 2589997,
-          "demonRank": 889,
-          "points": 1.0231775794269786
         }
       ]
     },
@@ -134184,6 +134270,38 @@
           "beatmapId": 2779001,
           "demonRank": 929,
           "points": 0.8012547732909047
+        }
+      ]
+    },
+    {
+      "userId": 14698985,
+      "username": "klapkigronia",
+      "totalPoints": 65.07552448934138,
+      "maps": [
+        {
+          "beatmapId": 5472661,
+          "demonRank": 178,
+          "points": 43.00911422974501
+        },
+        {
+          "beatmapId": 5609597,
+          "demonRank": 399,
+          "points": 13.98709803617363
+        },
+        {
+          "beatmapId": 4821683,
+          "demonRank": 565,
+          "points": 5.985270973722841
+        },
+        {
+          "beatmapId": 4704306,
+          "demonRank": 844,
+          "points": 1.3320891379967028
+        },
+        {
+          "beatmapId": 2239445,
+          "demonRank": 937,
+          "points": 0.7619521117031962
         }
       ]
     },
@@ -134998,33 +135116,6 @@
       ]
     },
     {
-      "userId": 14698985,
-      "username": "klapkigronia",
-      "totalPoints": 59.09025351561854,
-      "maps": [
-        {
-          "beatmapId": 5472661,
-          "demonRank": 178,
-          "points": 43.00911422974501
-        },
-        {
-          "beatmapId": 5609597,
-          "demonRank": 399,
-          "points": 13.98709803617363
-        },
-        {
-          "beatmapId": 4704306,
-          "demonRank": 844,
-          "points": 1.3320891379967028
-        },
-        {
-          "beatmapId": 2239445,
-          "demonRank": 937,
-          "points": 0.7619521117031962
-        }
-      ]
-    },
-    {
       "userId": 12434652,
       "username": "Gonzah",
       "totalPoints": 59.02090247621224,
@@ -135053,6 +135144,33 @@
           "beatmapId": 2779001,
           "demonRank": 929,
           "points": 0.8413175119554499
+        }
+      ]
+    },
+    {
+      "userId": 17099895,
+      "username": "humane_007",
+      "totalPoints": 59.01708592772352,
+      "maps": [
+        {
+          "beatmapId": 6029649,
+          "demonRank": 199,
+          "points": 38.575897314497766
+        },
+        {
+          "beatmapId": 5423979,
+          "demonRank": 434,
+          "points": 11.708870651572465
+        },
+        {
+          "beatmapId": 4691635,
+          "demonRank": 537,
+          "points": 6.914929283817621
+        },
+        {
+          "beatmapId": 2763312,
+          "demonRank": 789,
+          "points": 1.8173886778356683
         }
       ]
     },
@@ -137711,6 +137829,40 @@
           "beatmapId": 3007522,
           "demonRank": 754,
           "points": 2.203415901966948
+        }
+      ]
+    },
+    {
+      "userId": 22447609,
+      "username": "gugahu",
+      "totalPoints": 41.23916673447545,
+      "maps": [
+        {
+          "beatmapId": 6029649,
+          "demonRank": 199,
+          "points": 38.575897314497766
+        },
+        {
+          "beatmapId": 5096033,
+          "demonRank": 719,
+          "points": 2.663269419977681
+        }
+      ]
+    },
+    {
+      "userId": 35798411,
+      "username": "oyuii5460",
+      "totalPoints": 41.05397907751002,
+      "maps": [
+        {
+          "beatmapId": 6029649,
+          "demonRank": 199,
+          "points": 40.504692180222655
+        },
+        {
+          "beatmapId": 677938,
+          "demonRank": 994,
+          "points": 0.54928689728737
         }
       ]
     },
@@ -141129,6 +141281,18 @@
       ]
     },
     {
+      "userId": 21164746,
+      "username": "IVIrBlaze",
+      "totalPoints": 24.780482399116494,
+      "maps": [
+        {
+          "beatmapId": 2249059,
+          "demonRank": 286,
+          "points": 24.780482399116494
+        }
+      ]
+    },
+    {
       "userId": 8399642,
       "username": "boyfie",
       "totalPoints": 24.655452726587335,
@@ -141276,6 +141440,18 @@
           "beatmapId": 4777878,
           "demonRank": 924,
           "points": 0.8266293558994301
+        }
+      ]
+    },
+    {
+      "userId": 40927065,
+      "username": "ImWashedButGood",
+      "totalPoints": 24.161651790384116,
+      "maps": [
+        {
+          "beatmapId": 555797,
+          "demonRank": 291,
+          "points": 24.161651790384116
         }
       ]
     },
@@ -142248,28 +142424,6 @@
           "beatmapId": 3674403,
           "demonRank": 324,
           "points": 20.448305175657016
-        }
-      ]
-    },
-    {
-      "userId": 17099895,
-      "username": "humane_007",
-      "totalPoints": 20.441188613225755,
-      "maps": [
-        {
-          "beatmapId": 5423979,
-          "demonRank": 434,
-          "points": 11.708870651572465
-        },
-        {
-          "beatmapId": 4691635,
-          "demonRank": 537,
-          "points": 6.914929283817621
-        },
-        {
-          "beatmapId": 2763312,
-          "demonRank": 789,
-          "points": 1.8173886778356683
         }
       ]
     },
@@ -143468,6 +143622,23 @@
           "beatmapId": 3076104,
           "demonRank": 852,
           "points": 1.2719721626094642
+        }
+      ]
+    },
+    {
+      "userId": 38200115,
+      "username": "bobrov",
+      "totalPoints": 16.17131900414551,
+      "maps": [
+        {
+          "beatmapId": 4900888,
+          "demonRank": 454,
+          "points": 10.575373974954365
+        },
+        {
+          "beatmapId": 4883674,
+          "demonRank": 578,
+          "points": 5.595945029191144
         }
       ]
     },
@@ -148403,18 +148574,6 @@
       ]
     },
     {
-      "userId": 13033798,
-      "username": "mads",
-      "totalPoints": 6.914929283817621,
-      "maps": [
-        {
-          "beatmapId": 4691635,
-          "demonRank": 537,
-          "points": 6.914929283817621
-        }
-      ]
-    },
-    {
       "userId": 15844515,
       "username": "Zelths",
       "totalPoints": 6.914929283817621,
@@ -148549,6 +148708,18 @@
     {
       "userId": 11231432,
       "username": "Juros",
+      "totalPoints": 6.914929283817621,
+      "maps": [
+        {
+          "beatmapId": 4691635,
+          "demonRank": 537,
+          "points": 6.914929283817621
+        }
+      ]
+    },
+    {
+      "userId": 19026015,
+      "username": "OneEyed",
       "totalPoints": 6.914929283817621,
       "maps": [
         {
@@ -152767,18 +152938,6 @@
       ]
     },
     {
-      "userId": 22447609,
-      "username": "gugahu",
-      "totalPoints": 2.663269419977681,
-      "maps": [
-        {
-          "beatmapId": 5096033,
-          "demonRank": 719,
-          "points": 2.663269419977681
-        }
-      ]
-    },
-    {
       "userId": 7748891,
       "username": "xXChokgamerXx",
       "totalPoints": 2.6440990823603374,
@@ -156961,18 +157120,6 @@
     {
       "userId": 8250297,
       "username": "teffek",
-      "totalPoints": 0.54928689728737,
-      "maps": [
-        {
-          "beatmapId": 677938,
-          "demonRank": 994,
-          "points": 0.54928689728737
-        }
-      ]
-    },
-    {
-      "userId": 35798411,
-      "username": "oyuii5460",
       "totalPoints": 0.54928689728737,
       "maps": [
         {
