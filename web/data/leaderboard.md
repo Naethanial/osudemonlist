@@ -1,6 +1,6 @@
 # osu demon list leaderboard
 
-Generated: 2026-12-22T21:00:33.371Z
+Generated: 2026-12-23T08:46:11.538Z
 
 ## Maps (1000)
 
@@ -205,7 +205,7 @@ Generated: 2026-12-22T21:00:33.371Z
 | 197 | 8.51 | sokoninaru — Lament moment [Ex_Death_Hell] | Bubbleman (verified), Dustice (victor #1), [Karcher] (victor #2), Mlaw (victor #3), Abyssal (victor #4), xootynator (victor #5 x1.1), Zentoro (victor #6), NathanRam1918 (victor #7) |
 | 198 | 8.51 | Chroma — Destroy, Destroy, Destroy The Happy End (Cut Ver.) [Deconstruct The World] | NathanRam1918 (verified), mcy4 (victor #1 x1.1), mrekk (victor #2) |
 | 199 | 8.50 | KNOWER — The Abyss [Mismagius Hates Pop Music] | mrekk (verified) |
-| 200 | 8.50 | Unlucky Morpheus — BPM210 no Shanghai Alice ( Instrumental ) [BPM210 GATEKEEPER] | saiyku (verified x1.2), Spacus (victor #1), kinoshita fuyou (victor #2), DuZGLOL (victor #3), Tenjun (victor #4), RiceShower (victor #5), BossPlays (victor #6), humane_007 (victor #7), gugahu (victor #8), DONCARLITOS (victor #9), oyuii5460 (victor #10 x1.1), Azertyran (victor #11), Zayn08 (victor #12), MarianCap [AR] (victor #13), Victoor (victor #14), Toesu (victor #15), gronekkk (victor #16), fedotoff (victor #17), onokari123 (victor #18), mimitaya (victor #19), -Levi- (victor #20), dadawn2 (victor #21), katalashka son (victor #22), Cpk - The Wolf (victor #23), e z (victor #24 x1.1), goga89 (victor #25 x1.1), Mrkotikgg (victor #26), Meraxei (victor #27) |
+| 200 | 8.50 | Unlucky Morpheus — BPM210 no Shanghai Alice ( Instrumental ) [BPM210 GATEKEEPER] | saiyku (verified x1.2), Spacus (victor #1), kinoshita fuyou (victor #2), DuZGLOL (victor #3), Tenjun (victor #4), RiceShower (victor #5), BossPlays (victor #6), humane_007 (victor #7), gugahu (victor #8), DONCARLITOS (victor #9), oyuii5460 (victor #10 x1.1), Azertyran (victor #11), Zayn08 (victor #12), MarianCap [AR] (victor #13), Victoor (victor #14), Toesu (victor #15), gronekkk (victor #16), fedotoff (victor #17), onokari123 (victor #18), mimitaya (victor #19), -Levi- (victor #20), dadawn2 (victor #21), katalashka son (victor #22), Cpk - The Wolf (victor #23), e z (victor #24 x1.1), goga89 (victor #25 x1.1), Mrkotikgg (victor #26), Meraxei (victor #27), Top1Hunter (victor #28) |
 | 201 | 8.50 | BLANKFIELD — Flowering Game Night [Sakuya] | Vaxei (verified), Ekoro (victor #1), Suyung_ (victor #2), Kamensh1k (victor #3 x1.1), kemsi (victor #4), MALISZEWSKI (victor #5) |
 | 202 | 8.50 | xi — Time files [Ultimate] | worst hr player (verified), mrekk (victor #1), NathanRam1918 (victor #2), Bonk (victor #3), MALISZEWSKI (victor #4) |
 | 203 | 8.50 | Noah — Unwavering Dignity [Aegis] | bsm (verified), xootynator (victor #1 x1.1) |
@@ -875,3625 +875,1702 @@ Generated: 2026-12-22T21:00:33.371Z
 | 867 | 7.81 | Imy — Countdown [Liyuu's Extreme] | Crystal (verified), NeliNyan (victor #1 x1.1), Dumb-Andy (victor #2), ka1rskiy (victor #3) |
 | 868 | 7.81 | BEMANI Sound Team "ZAQUVA" — Speculation [HARDCORE TECHNO] | Bonk (verified x1.2) |
 | 869 | 7.81 | LeaF — Calamity Fortune (extended ver.) [Deconstruction] | _Shield (verified), DazzLE_Wind (victor #1), bsm (victor #2), 4k110sh1 (victor #3), i love manosaba (victor #4 x1.1), chocomint (victor #5 x1.1), MALISZEWSKI (victor #6 x1.1), puppy (victor #7), mcy4 (victor #8), mx10000 (victor #9), Mathi (victor #10) |
-| 870 | 6.09 | iKz — Huan Xiang Xiang Di Yi Tao Guang Bo Ti Cao [Sway!!] | Wilchq (verified x1.3), Worne (victor #1 x1.3), Rohulk (victor #2 x1.3), Emperorpenguin83 (victor #3 x1.3), Dylson (victor #4 x1.3), hallowatcher (victor #5 x1.3), Flonka (victor #6 x1.3), Rekaru (victor #7 x1.3), Koba (victor #8 x1.3), AstroFP (victor #9 x1.3), kodama (victor #10 x1.3), Insanity7 (victor #11 x1.3), Jup3KW (victor #12 x1.3), intenseGoat (victor #13 x1.3), Octagon (victor #14 x1.3), Amuro (victor #15 x1.3), umineko (victor #16 x1.3), Belfast (victor #17 x1.3), Toumei Dragon (victor #18 x1.3), marwin (victor #19 x1.3), Kingling (victor #20 x1.3), SadnessWillSear (victor #21 x1.3), Hardstuck 2 (victor #22 x1.3), MarianCap [AR] (victor #23 x1.3), Mathyu (victor #24 x1.3), toybot (victor #25 x1.3), DazzLE_Wind (victor #26 x1.3), kirby mix (victor #27 x1.3), DH02 (victor #28 x1.3), POXUISTAS (victor #29 x1.3), dit (victor #30 x1.3), Mooha (victor #31 x1.3), Sprigatito (victor #32 x1.3), KotobukiTsumugi (victor #33 x1.3), _WinRAWR (victor #34 x1.3), Ends (victor #35 x1.3), Beafowl (victor #36 x1.3), opensand (victor #37 x1.3), Eagle5324 (victor #38 x1.3), evill (victor #39 x1.3), Aerora (victor #40 x1.3), demohooo (victor #41 x1.3), Neatral (victor #42 x1.3), Sharpsight (victor #43 x1.3) |
-| 871 | 6.09 | Imy feat. Natsume Itsuki — Lies playing Truth [Trio Collab Expert] | Mashir0 (verified), Arakii (victor #1), Gran Alegria (victor #2 x1.3), Deleted_User401 (victor #3), EEEEEEEEEEEEEEE (victor #4), GLASSY (victor #5 x1.2), puqrin (victor #6 x1.2), x Eddie X (victor #7), 18870 (victor #8 x1.1), Simabuco (victor #9 x1.1), badplayer817 (victor #10), Rizer (victor #11 x1.3), Siwarha (victor #12 x1.1), -Reich- (victor #13), pancakes (victor #14 x1.1), Juicy (victor #15 x1.2), 7ambda (victor #16), Zkyler (victor #17), aiyern (victor #18), [-Pure Ruby-] (victor #19 x1.1), Koppe (victor #20), Bl00kY (victor #21 x1.1), AngelPoon (victor #22 x1.3), Goose King (victor #23), LinOurS (victor #24), NichoIas (victor #25 x1.3), Yankie (victor #26), RandoTM (victor #27), Joyi (victor #28), Tacobaco (victor #29 x1.1), Nepyutsu (victor #30), jstyn (victor #31 x1.2), Ace4896 (victor #32), Dazzle (victor #33 x1.1), TUYU (victor #34 x1.3), Willumina (victor #35), Eriror (victor #36), biyeon (victor #37), Amnesia Haze (victor #38), respektive (victor #39), Jossfr (victor #40), Aquatic_3 (victor #41 x1.1), 4quah (victor #42) |
-| 872 | 6.09 | Minstrel — today is the day [wispy's extra] | WiMpN (verified), Arakii (victor #1), Trail Mix (victor #2 x1.3), electrostrike (victor #3), Rizer (victor #4 x1.3), c4w (victor #5 x1.1), Fiftyppee (victor #6), mintfantome fan (victor #7 x1.1), itsushini (victor #8), Mithra Tercera (victor #9 x1.1), AlpiAz (victor #10 x1.1), JerryJumbo (victor #11 x1.1), Juicy (victor #12 x1.2), Maklovitz (victor #13), xLePhantom (victor #14 x1.1), LarptrollMC (victor #15), [-Pure Ruby-] (victor #16 x1.1), Deleted_User401 (victor #17), FuLygon (victor #18), Tsukimoon (victor #19), Uru Feneshisu (victor #20), Amince (victor #21), Deadpool (victor #22), Emerald Ages (victor #23 x1.1), mooshiros (victor #24 x1.1), Horsey66 (victor #25 x1.1), New York (victor #26 x1.3), yurimazing (victor #27 x1.3), Amur_ (victor #28), bemp (victor #29 x1.1), Kana (victor #30), Willumina (victor #31), zonef (victor #32), Aquatic_3 (victor #33), bratuha (victor #34), jounge (victor #35), Helveetica (victor #36), paprunia (victor #37) |
-| 873 | 6.09 | culenasm — Helsinki no Yume [Reverie] | Recia (verified x1.3), big boob (victor #1 x1.2), Chiakemi (victor #2 x1.2), Moshu (victor #3 x1.3), resto druid (victor #4 x1.2), silly me (victor #5 x1.3), wuhua (victor #6 x1.2), Rizer (victor #7 x1.3), 1Max (victor #8 x1.3), Tosen Jordan (victor #9 x1.3), mega boob (victor #10 x1.2), Kingling (victor #11 x1.3), Alcadia (victor #12 x1.3), Karhu (victor #13 x1.3), KpopRaph (victor #14 x1.2), chiv (victor #15 x1.2), 970 (victor #16 x1.2), Stravez0r (victor #17 x1.3), zerkala (victor #18 x1.2), wick (victor #19 x1.3), mxu (victor #20 x1.3), EndingNote (victor #21 x1.3), GLBETA (victor #22 x1.3), Haena- (victor #23 x1.2), Terrible (victor #24 x1.3), dearyou (victor #25 x1.3), P r a h (victor #26 x1.3), Hylebus (victor #27 x1.2), Regrettable (victor #28 x1.3), FlatPaper (victor #29 x1.2), Reinaru (victor #30 x1.3) |
-| 874 | 6.09 | Alex C. feat. Yasmin K. — Angel Of Darkness (Video Mix) (Nightcore Mix) [Another+] | bratuha (verified), Satoruc97 (victor #1 x1.3), Willy (victor #2 x1.2), jorchan (victor #3), Flyer (victor #4 x1.3), MrPotato (victor #5), mukaitou (victor #6 x1.1), Aymbaut (victor #7), asta is cute (victor #8 x1.3), -Yukii (victor #9 x1.2), Yuhuyo (victor #10 x1.3), lunarleaf (victor #11 x1.3), Lynua (victor #12 x1.2), Caruma (victor #13 x1.1), biricaseb (victor #14 x1.2), 1v9 (victor #15 x1.3), Rizer (victor #16 x1.3), badplayer817 (victor #17), Aeji (victor #18 x1.1), Blipblo (victor #19), Amarillo (victor #20 x1.2), Vyxico (victor #21 x1.1), Gold Ship (victor #22 x1.3), kirby mix (victor #23 x1.3), Shyloo (victor #24 x1.1), Uruha Russia (victor #25 x1.1), Eurenel (victor #26), Tazkiz (victor #27 x1.2), UltraKratochvil (victor #28), kaver (victor #29 x1.2), nicas (victor #30), oregue (victor #31 x1.2), Tam- (victor #32), Wavewy (victor #33 x1.1), suenzy (victor #34 x1.3), DanteSovichh (victor #35), LonixOSU (victor #36), Fexicon (victor #37), snowfort (victor #38 x1.2), megalodon151 (victor #39 x1.1), Sunrize- (victor #40 x1.2), Potenchill (victor #41), 239hachiman (victor #42 x1.3) |
-| 875 | 6.09 | Marie — Shiroki Yami no Arabesque (Soleily Remix) [Despair] | _Degenerate (verified x1.3), piklopedia (victor #1 x1.2), Wilchq (victor #2 x1.3), Hranolka (victor #3 x1.3), Spork Lover (victor #4 x1.3), SeeL (victor #5 x1.3), Tohru (victor #6 x1.3), EzChock (victor #7 x1.1), BarkingMadDog (victor #8 x1.1), [-Lockon-] (victor #9 x1.3), KomachiBaka (victor #10 x1.2), GSBlank (victor #11 x1.3), Insanity7 (victor #12 x1.3), Coreanmaluco (victor #13 x1.3), Anya Maki (victor #14 x1.3), Rohulk (victor #15 x1.3), Sancho (victor #16 x1.3), Rizer (victor #17 x1.3), dear you (victor #18 x1.1), lychee boba (victor #19 x1.3), Alevari (victor #20 x1.3), mahloola (victor #21 x1.3), 1Max (victor #22 x1.3), Tanaka Hime (victor #23 x1.3), PemiX (victor #24 x1.3), TachibanaHikari (victor #25 x1.3), Kingling (victor #26 x1.3), Fangzy (victor #27 x1.3), Preodolevatel (victor #28 x1.3), Trail Mix (victor #29 x1.3), Piper (victor #30 x1.3), Nescafe Classic (victor #31 x1.1), baoo (victor #32 x1.2), EndingNote (victor #33 x1.3), By3dpick (victor #34 x1.2), Potla (victor #35 x1.3), Orkay (victor #36 x1.3), IcyBoat (victor #37 x1.3), Kokuban (victor #38 x1.3), Sunrize- (victor #39 x1.2), Amuro (victor #40 x1.3), AstroFP (victor #41 x1.3), Evgesh_ochka (victor #42 x1.3) |
-| 876 | 6.09 | Maon Kurosaki — more<STRONGLY [changing<THE WORLD] | Falco (verified), Rlsc (victor #1), Pieris (victor #2 x1.1), epicercaner (victor #3 x1.1), Hakumo Shiro (victor #4), Weebs Suck (victor #5), Woey (victor #6 x1.1), MALISZEWSKI (victor #7 x1.1), Arakii (victor #8), Valorant (victor #9 x1.3), kablaze (victor #10 x1.3) |
-| 877 | 6.09 | LiSA — AxxxiS [Suou's Expert] | -SenJou (verified x1.1), Hecatia (victor #1 x1.1), johnson1201 (victor #2), wick (victor #3 x1.3), Chiful (victor #4), Arakii (victor #5), Demyst1fy (victor #6), dear you (victor #7 x1.1), Sampo (victor #8), up44 (victor #9), z980838928 (victor #10 x1.2), kokiton (victor #11 x1.3), Rizer (victor #12 x1.3), Spinesnight (victor #13 x1.1), Spandelier (victor #14), Madcore (victor #15), y0c (victor #16), Duskyui (victor #17 x1.1), DarkScrap (victor #18), Reimu-Pafi (victor #19), Wez (victor #20), Metal Pipe (victor #21), YAMADAAAAAAAAAA (victor #22 x1.3), Alu (victor #23 x1.1), Enjouji (victor #24), DeathHydra (victor #25 x1.3), A_UserHere (victor #26), Furina- (victor #27), walalalalalala (victor #28 x1.3), cs6point5 (victor #29 x1.2), kokonokokoro (victor #30), kiyotoo (victor #31), Absent Aim (victor #32), Blacky_San (victor #33), Luck3r (victor #34 x1.3), 4everCursed (victor #35 x1.3), Beleth (victor #36), [ Reese ] (victor #37), Silent Rock (victor #38 x1.1), badplayer817 (victor #39), Arutairu (victor #40 x1.3), iiRuptoRii (victor #41), Gommish (victor #42 x1.3), Shimoe Koharu (victor #43 x1.1), ampy (victor #44 x1.2), ocraska (victor #45) |
-| 878 | 6.09 | Mage — The Words I Never Said in D&B [Farewell] | whatever (verified), kinoshita fuyou (victor #1 x1.2), 1v9 (victor #2 x1.3), Duklet (victor #3 x1.3), rpg314 (victor #4), lewkisss (victor #5 x1.1), krb (victor #6 x1.1), chuunii- (victor #7), SomeMelGuy (victor #8 x1.2), Purest (victor #9), 727WYSI (victor #10 x1.2), tofuman11 (victor #11 x1.2), ralixia (victor #12), greenyoshiyt (victor #13 x1.3), permamaslo (victor #14 x1.3), I love Emilia (victor #15 x1.1), Misono Mika- (victor #16 x1.1), Kanabis (victor #17 x1.2), masik55 (victor #18 x1.3), Stephen Curry (victor #19), Skill (victor #20 x1.2), Ekirasy (victor #21), Dolter (victor #22 x1.3), Saryi (victor #23 x1.3), skylily (victor #24 x1.3), Insible (victor #25 x1.2), Drown- (victor #26 x1.2), lindo2 (victor #27 x1.3), BeatVortex (victor #28), rigellroy (victor #29 x1.3), Sadolution (victor #30 x1.3), n4gi (victor #31 x1.3), meitynator (victor #32 x1.1), Gold Ship (victor #33 x1.3), Meower (victor #34 x1.3), Gepsoni4 (victor #35), PaladinofIceTea (victor #36 x1.2), Luvacc (victor #37), Exotica (victor #38 x1.1), blastyW (victor #39) |
-| 879 | 6.09 | EGOIST — RELOADED [COLLAB FATE] | Jo Yuri (verified), Furina- (victor #1), Lilily (victor #2), Dada (victor #3 x1.1), Kingling (victor #4 x1.1), tellmico (victor #5), Galedrifter (victor #6 x1.1), Tzero (victor #7 x1.1), Spinesnight (victor #8 x1.1), -Nenu- (victor #9), KogumaX (victor #10), EEEEEEEEEEEEEEE (victor #11), Mathi (victor #12 x1.1), DazzLE_Wind (victor #13 x1.1), _Shield (victor #14), Sagon (victor #15), chezbananas (victor #16), Wilchq (victor #17 x1.1), Ventus (victor #18), Skellers (victor #19), Yaksen (victor #20 x1.3), Viveliam (victor #21 x1.3), Aeril (victor #22), silly me (victor #23 x1.1), Peti (victor #24), spreadnuts (victor #25), N i s u (victor #26 x1.1), Duskyui (victor #27 x1.1), I LOVE HONGKONG (victor #28 x1.1), up44 (victor #29), iamamb (victor #30), 121Brian121 (victor #31 x1.1), taku (victor #32), DeathHydra (victor #33 x1.1), kottEy (victor #34), Wispy (victor #35), Stoney (victor #36 x1.1), Wez (victor #37), peroro (victor #38 x1.1), Eowish (victor #39), Nyeki (victor #40), Piper (victor #41 x1.3), calculus (victor #42), A Maker (victor #43), MwaCestTom (victor #44), Nagi Seishiro (victor #45 x1.1), 681743801 (victor #46) |
-| 880 | 6.09 | Yoshioka Kiyoe — DEKOBOKO [Egg] | perich (verified), YMD (victor #1 x1.3), Wez (victor #2), KAAAL (victor #3 x1.1), Rinne Ohara (victor #4 x1.1), Himeri (victor #5 x1.1), _Ange1 (victor #6 x1.1), Hinoy (victor #7 x1.1), Darkxide (victor #8 x1.1), Foussilin (victor #9 x1.3), Misono MikaXD (victor #10 x1.3), bocchicookie (victor #11 x1.1), Racers03 (victor #12 x1.1), wubbing alcohol (victor #13), Pau (victor #14 x1.1), KyZzo (victor #15 x1.3), Furamun (victor #16 x1.1), emile- (victor #17), wamu (victor #18 x1.3), can13 (victor #19), Siaooov2 (victor #20 x1.1), Nyanyaneruuu (victor #21), Mr C B (victor #22 x1.1), P r a h (victor #23 x1.1), Sapph (victor #24), Spaek (victor #25 x1.1), filipsonsky123 (victor #26), AXDVGN (victor #27 x1.3), veryasian (victor #28 x1.3) |
-| 881 | 6.09 | Amatsuki — Ao to Natsu [Kirishima-'s Extra] | Arakii (verified), WWWWWWWWWWWWW (victor #1), badplayer817 (victor #2), pepe996 (victor #3 x1.3), Koide (victor #4 x1.1), beeco (victor #5), simizzo (victor #6) |
-| 882 | 6.09 | ASH DA HERO — Judgement (TV Size) [Egoism] | Nagi Seishiro (verified x1.1), WHYHELLOTHERE69 (victor #1), Paskuin (victor #2 x1.1), Setnom (victor #3 x1.1), Duskyui (victor #4 x1.1), everless (victor #5), Iamcooked (victor #6 x1.1), maez (victor #7), Ui chan (victor #8 x1.1), Yazone (victor #9), GreLyy_ (victor #10), Felrion (victor #11), Maklovitz (victor #12 x1.1), Rlsc (victor #13 x1.3), Saud (victor #14 x1.3), Hatted (victor #15 x1.3), Furudo Erika (victor #16), Levan (victor #17), DouGGlas (victor #18 x1.3), Selaph (victor #19 x1.3), Srr (victor #20), HiddenChicken (victor #21 x1.1), Farilane (victor #22 x1.3), pawb (victor #23), Himeri (victor #24 x1.1), NR Destiny (victor #25), Abie (victor #26 x1.1), snowfort (victor #27), ghostholding (victor #28 x1.1), gullibi (victor #29 x1.1), gakuw (victor #30 x1.2), GerMusic (victor #31 x1.1), lShion (victor #32 x1.1), xMikalox (victor #33), gnahus (victor #34 x1.3), Decheg_777 (victor #35 x1.1), Exumk (victor #36 x1.1), Throryzen (victor #37), GeneralSharkk (victor #38 x1.3), xeladir (victor #39), chantarazu (victor #40 x1.3), -Karu (victor #41 x1.1), kilermafia13 (victor #42), Kripton5675 (victor #43 x1.1), BioTyC (victor #44 x1.2), up44 (victor #45), zoomiee (victor #46 x1.3) |
-| 883 | 6.09 | Camellia feat. Nanahira — Bassdrop Freaks (2018 "Redrop" ver.) [Lasse's Extra] | ddm (verified x1.1), WubWoofWolf (victor #1 x1.3), COOKIEZECKY (victor #2 x1.3), okinamo (victor #3 x1.1), bocchicookie (victor #4 x1.1), Woofel (victor #5 x1.1), KomachiBaka (victor #6 x1.2), Hardstuck 2 (victor #7 x1.3), Insanity7 (victor #8 x1.3), Dizick (victor #9 x1.1), Praxeology (victor #10 x1.1), thaibuy (victor #11 x1.3), Wilchq (victor #12 x1.1), FeeDyy (victor #13 x1.1), domplayer (victor #14 x1.3), Valtz (victor #15 x1.1), NeliNyan (victor #16 x1.1), Vvn (victor #17 x1.1), Sobriquet (victor #18 x1.1), Jimarrah (victor #19 x1.1), HoshimiyaIchigo (victor #20 x1.3), 1v9 (victor #21 x1.1), Arue (victor #22 x1.3), Deppyforce (victor #23 x1.3), Trail Mix (victor #24 x1.3), samuuurott (victor #25 x1.1), Dakser (victor #26 x1.1), Lunacy_ (victor #27 x1.1), Kuromiau (victor #28 x1.3), Mozzarella (victor #29 x1.1), Zarkyi (victor #30 x1.3), Mariano (victor #31 x1.1), UnwaryTuba77 (victor #32 x1.2), hjkjhsghgjknkk (victor #33 x1.2), stellasu (victor #34 x1.2), xeladir (victor #35 x1.2), Wew (victor #36 x1.1), MrNeasel (victor #37 x1.2), MALISZEWSKI (victor #38 x1.3), Penguo (victor #39 x1.1), LLIaBKa (victor #40 x1.3), Seija Kijin (victor #41 x1.2), Albanian Man (victor #42 x1.2), Rammu (victor #43 x1.1) |
-| 884 | 6.09 | Kotoha — StaRt [I can, you can, we can] | misha awa (verified x1.1), Bochi the osu (victor #1 x1.1), mx10000 (victor #2 x1.1), perich (victor #3), LLIaBKa (victor #4 x1.3), Ququlu (victor #5), Razekon (victor #6 x1.1), Darkxide (victor #7 x1.1), lazypear (victor #8 x1.1), AuroraPhasmata (victor #9 x1.1), Wez (victor #10), Rezylria (victor #11 x1.1), tayeon (victor #12 x1.1), [-HONORIN-] (victor #13 x1.1), BadGames (victor #14 x1.1), Usumachi (victor #15 x1.1), [Juan] (victor #16 x1.1), YMD (victor #17 x1.3), heroiskawaii (victor #18), badplayer817 (victor #19), Avilia (victor #20 x1.3), Hammer (victor #21), Relixto (victor #22 x1.3), Furamun (victor #23 x1.2), emile- (victor #24), Maklovitz (victor #25), [ Yozzied ] (victor #26), Yinchiko (victor #27 x1.1), Hallsu (victor #28 x1.1), Misono MikaXD (victor #29 x1.3), Yurino Ayumi (victor #30 x1.1), erothique (victor #31 x1.1), ming0328ming (victor #32), [ baka 3b ] (victor #33 x1.3), Recia (victor #34 x1.3), hshs (victor #35 x1.2), HD1 (victor #36 x1.1), Leo_beo (victor #37 x1.1), Satoruc97 (victor #38), pretty kitten (victor #39 x1.2), leeseung (victor #40), krb (victor #41 x1.1), Mizerrr (victor #42), bru0p (victor #43) |
-| 885 | 6.09 | Seven Lions — Summer Of The Occult [Entering The Blight] | Lunirs (verified x1.1), Wilchq (victor #1 x1.3), Xim (victor #2 x1.1), Beafowl (victor #3 x1.3), Windshear (victor #4 x1.1), Rohulk (victor #5 x1.3), Snase (victor #6 x1.1), ReaL motion (victor #7 x1.2), Viveliam (victor #8 x1.1), Tell (victor #9 x1.1), Niven (victor #10 x1.3), chileno (victor #11 x1.1), Desumond (victor #12 x1.1), Lyne (victor #13 x1.2), _demo (victor #14 x1.1), elsi (victor #15 x1.3), papika (victor #16 x1.3), RyuuBei (victor #17 x1.3), [ Zane ] (victor #18 x1.2), Jordan The Bear (victor #19 x1.3), Praxeology (victor #20 x1.1), Kokuban (victor #21 x1.2), Tomasz Gimaggi (victor #22 x1.1), corm (victor #23 x1.1), Zexylian (victor #24 x1.1), PemiX (victor #25 x1.3), Toumei Dragon (victor #26 x1.3), e376470d (victor #27 x1.1), Zeri0um (victor #28 x1.2), Takane (victor #29 x1.1), ozy (victor #30 x1.2), TheWaterBottle (victor #31 x1.1), kasuga-ayumu (victor #32 x1.1) |
-| 886 | 6.09 | Aqours — HAPPY PARTY TRAIN [SUNSHINE EXPRESS] | eating rocks (verified), Arakii (victor #1), Anxel (victor #2), badplayer817 (victor #3), AwesomeAldine (victor #4 x1.1) |
-| 887 | 6.09 | Electro.muster feat. Chiyoko — Baby Fantastic! (Epsilon Remix) [Collab] | beeco (verified), Wez (victor #1), yodeston (victor #2 x1.3), ciaIIo (victor #3), Delete (victor #4 x1.2), Eat celery (victor #5 x1.1), Bubon_ (victor #6), Radiownd (victor #7), JoanaBob (victor #8) |
-| 888 | 6.09 | Demetori — Higashi no Kuni no Nemuranai Yoru [Wind God Girl] | Nightsky (verified), big snag (victor #1 x1.2), Wez (victor #2), Oulo (victor #3), NathanRam1918 (victor #4), _Shield (victor #5), pawb (victor #6), Dagoth Ur (victor #7 x1.1), Maklovitz (victor #8), kumig (victor #9), Felrion (victor #10), Wispy (victor #11 x1.1), waste- (victor #12), mrzomb (victor #13 x1.1), Trail Mix (victor #14 x1.1), Quinten (victor #15), Shannon (victor #16 x1.1), 999kalel999 (victor #17 x1.2), Amuro (victor #18), Woey (victor #19 x1.1), Willi (victor #20), akezoodi (victor #21), SourMongoose (victor #22 x1.1), RegGerom (victor #23), rch (victor #24 x1.1), ozy (victor #25 x1.2), Korua (victor #26), Suicune3 (victor #27 x1.1), RESU (victor #28 x1.1), kirby mix (victor #29 x1.3), Pillows (victor #30 x1.1), [RyuTell] (victor #31 x1.3), bocchicookie (victor #32 x1.1), megalodon151 (victor #33), PeteX (victor #34 x1.2), SadnessWillSear (victor #35 x1.2), Saryi (victor #36 x1.3), Aerora (victor #37 x1.1), lamenting alice (victor #38 x1.1), TheWaterBottle (victor #39 x1.1), moosepi (victor #40 x1.1), M I L E S (victor #41 x1.1), Sanch-KK (victor #42), Jairod (victor #43), lestapekka67 (victor #44 x1.1), Uranium (victor #45), Fayar (victor #46), Neia (victor #47), duke (victor #48) |
-| 889 | 6.09 | BotchiBoromaru — TSUYOGARU GIRL feat. Mossa (NECRY TALKIE) (TV Size) [MRFORSE'S EXTRA] | perich (verified), GLASSY (victor #1 x1.3), Razekon (victor #2 x1.1), MALISZEWSKI (victor #3 x1.3), TinyPark (victor #4), Spaek (victor #5 x1.1), Wez (victor #6), Jamo (victor #7 x1.2), pepe996 (victor #8 x1.3), paprunia (victor #9), Hobeeyz (victor #10), Hare_ (victor #11 x1.3), [ CoolCat ] (victor #12), UTAU (victor #13), ZaBoo (victor #14), mxu (victor #15 x1.3), _kaie (victor #16 x1.1), noami_ (victor #17), OhMahArusjaxk (victor #18), SilentAmane (victor #19), Xelane (victor #20 x1.1), Neko07z (victor #21 x1.1), Arkeleon (victor #22), NotXenogenesis (victor #23), punya3 (victor #24), Coron_o (victor #25), ki chan (victor #26), Pixelbee (victor #27), bru0p (victor #28) |
-| 890 | 6.09 | Calvin Harris — We'll Be Coming Back feat. Example [One Day] | Falco (verified), waste- (victor #1), _Dan (victor #2), shadevr (victor #3 x1.1), _Kaczek_ (victor #4), bocchicookie (victor #5 x1.1) |
-| 891 | 6.09 | Poppin'Party — Light Delight [Extra] | Gommish (verified x1.3), Massimo99 (victor #1 x1.1), Marquez (victor #2), Potato9756 (victor #3), badplayer817 (victor #4), WiMpN (victor #5), RESU (victor #6 x1.1), zzzbored (victor #7 x1.2), AwesomeAldine (victor #8 x1.1), krtixd (victor #9), Amnesia Haze (victor #10), sho_o (victor #11), 12345abcdekar (victor #12 x1.1), Hammer (victor #13), SReitsuki (victor #14), Pudzianator (victor #15), BeckTheHam (victor #16), Asobase (victor #17 x1.1), HotItaliano (victor #18), tiramisu (victor #19), Mori Calliope (victor #20 x1.1), mooshiros (victor #21 x1.1), UniserverCommon (victor #22), Netizz (victor #23), frederica (victor #24), cosiek (victor #25) |
-| 892 | 6.09 | DJ SHARPNEL — ENTANGLE NIGHT [-TYNAMO'S 1025 DREAMS] | kinoshita fuyou (verified x1.2), ozy (victor #1 x1.3), sho (victor #2 x1.3), Satoruc97 (victor #3 x1.3), lifetime (victor #4 x1.3), -Shiro (victor #5 x1.3), Lollipo0p443 (victor #6 x1.3), Mizly (victor #7 x1.3), Don t forget me (victor #8 x1.3), Z34ch (victor #9 x1.3), Stythiii (victor #10 x1.2), Outra (victor #11 x1.3), stacker (victor #12 x1.2), kirby mix (victor #13 x1.3), demohooo (victor #14 x1.3), Patto (victor #15 x1.3), RickN300 (victor #16 x1.2), MarianCap [AR] (victor #17 x1.3), FlojoCosmico (victor #18 x1.3), -nekodeath (victor #19 x1.2), AlexusChristus (victor #20 x1.3), HyperPigeon (victor #21 x1.2), humane_007 (victor #22 x1.3), Mangcha (victor #23 x1.2), Skill (victor #24 x1.2), DuZGLOL (victor #25 x1.2), rhyy (victor #26 x1.2), kyojaku (victor #27 x1.3), Ivanix (victor #28 x1.3), Cute Chicken (victor #29 x1.2), Ginga (victor #30 x1.2), Shade-ette (victor #31 x1.3), uZuArIo (victor #32 x1.3), will smith (victor #33 x1.3), site0121 (victor #34 x1.3), PLOXARU (victor #35 x1.3), luxury (victor #36 x1.2), CH0 (victor #37 x1.2), Zoomeree (victor #38 x1.2), MarthXT (victor #39 x1.3), Drown- (victor #40 x1.2), -Hatsune Miku (victor #41 x1.2), greenyoshiyt (victor #42 x1.3), 727WYSI (victor #43 x1.2), aetrno (victor #44 x1.2) |
-| 893 | 6.09 | ISOMERZ (DJ Raisei + seatrus) — Symmetric [Dailycare's Extra] | Sanctus (verified x1.1), Suyung_ (victor #1 x1.3), Karuna (victor #2 x1.1), GRR SNARL GROWL (victor #3 x1.1), DuNai (victor #4 x1.2), vita (victor #5 x1.2), lolol235 (victor #6 x1.2), [ baka 3b ] (victor #7 x1.3), - Flandre - (victor #8 x1.3), Hiten (victor #9 x1.2), Crystal (victor #10 x1.2), Explosive (victor #11 x1.2), Shizaki Kanon (victor #12 x1.2), 4k110sh1 (victor #13 x1.2), lolol234 (victor #14 x1.2), Nezzar (victor #15 x1.2), Garden (victor #16 x1.2), F2X (victor #17 x1.3), _Shield (victor #18 x1.2), PikaPwn (victor #19 x1.1), JackPaX (victor #20 x1.1), Bek Bek (victor #21 x1.1), -Kameliy- (victor #22 x1.1), Bread_Instead (victor #23 x1.1), Ch1korita (victor #24 x1.1), chikato (victor #25 x1.1), JokThree (victor #26 x1.2), Crazy_RU (victor #27 x1.1), bibidibabidiboo (victor #28 x1.3), Atirta (victor #29 x1.1), Chzaron (victor #30 x1.1), Emerald Ages (victor #31 x1.1), Colby (victor #32 x1.2), Neutromint (victor #33 x1.1), Xyke (victor #34 x1.2), perhap (victor #35 x1.2), Alfiu (victor #36 x1.3), Deeto (victor #37 x1.3), scylla (victor #38 x1.1), Penguo (victor #39 x1.2), Z4RU (victor #40 x1.2), Matalis (victor #41 x1.1), Bidderit (victor #42 x1.2), Fallen_HK (victor #43 x1.1), Drxvmik (victor #44 x1.2), Musket (victor #45 x1.2) |
-| 894 | 6.09 | Momo Asakura — PINKY HOOK (TV Size) [Complex lovely] | [ Tree ] (verified), misha awa (victor #1 x1.1), Marquez (victor #2), Furudo Erika (victor #3), Sirek (victor #4), MALISZEWSKI (victor #5 x1.3), kyle (victor #6 x1.1), Kenny (victor #7), perich (victor #8), CoLouRed GlaZeE (victor #9), kasuga-ayumu (victor #10 x1.1), Maklovitz (victor #11), Pristine (victor #12 x1.1), Xilver15 (victor #13), konri (victor #14), Uzumaki (victor #15), GfMRT (victor #16 x1.3), Sagisawa Arisa (victor #17 x1.1), kuuti (victor #18), RedKing (victor #19), Vettel (victor #20), Repo (victor #21), Leasurex (victor #22), Nio- (victor #23), Dsan (victor #24 x1.3), NEOBLAZER23 (victor #25), Valtz (victor #26 x1.1), Senkundao (victor #27 x1.1), orngoos (victor #28), Luris (victor #29 x1.1), - Avocat - (victor #30), badplayer817 (victor #31), KNa- (victor #32), -Aki Minoriko (victor #33), pregnant (victor #34), sus--cho (victor #35 x1.1), rimochiha (victor #36 x1.1), THE IDOLMASTER (victor #37 x1.2), A21 (victor #38 x1.2), up44 (victor #39), AHotDawg (victor #40 x1.1) |
-| 895 | 6.09 | Origami Angel — Noah Fence [Roupus' Expert] | BadussyHD (verified x1.3), Maury531 (victor #1 x1.3), badplayer817 (victor #2), Wez (victor #3), 710 (victor #4 x1.1), 681743801 (victor #5), m31nth3c0rn3r (victor #6), binarie (victor #7 x1.1), Furball (victor #8), Wew (victor #9 x1.3), glorpshnorp (victor #10), Suzumiya (victor #11), Rizer (victor #12 x1.3), Arkizith (victor #13), Maklovitz (victor #14 x1.1), TheRecu321 (victor #15), Massimo99 (victor #16 x1.1), Mashii52 (victor #17), Niels (victor #18), -[Sessata]- (victor #19), chebupelo (victor #20), ItsLights (victor #21), B1rch (victor #22 x1.3), qwr (victor #23), Real Meower (victor #24), Archeeey (victor #25), BattleToaster (victor #26), Squeezie (victor #27), Jayzx53 (victor #28), shrey (victor #29), Zakataka (victor #30), NetoPlayz (victor #31 x1.1), manosaba (victor #32 x1.1), BruhMoment (victor #33 x1.2), Es Kepok (victor #34), EliteRain (victor #35 x1.3), tani (victor #36), Storm_AT (victor #37) |
-| 896 | 6.09 | Feint — We Won't Be Alone (feat. Laura Brehm) (Cut Ver.) [Kirishima-'s Solitude] | Kabonkers (verified), bratuha (victor #1 x1.1), omoide (victor #2 x1.3), badplayer817 (victor #3), Cao Tien Minh (victor #4), GhostApple (victor #5 x1.1), blastyW (victor #6), camaraderie (victor #7 x1.1), -Kamy (victor #8 x1.2), yeahboi (victor #9), Darkxide (victor #10 x1.1), Kuroi Kenshi (victor #11), WingedMaiden (victor #12 x1.1), lala3131331 (victor #13), -Spartan (victor #14 x1.1), Ketsui (victor #15), l0rd_h3l1x (victor #16), ozy (victor #17 x1.3), ackh9428 (victor #18), everless (victor #19 x1.3), I love Emilia (victor #20 x1.1), [-HONORIN-] (victor #21), 2Icy (victor #22), -317 (victor #23), Zentoro (victor #24 x1.1), Wez (victor #25), Anphans (victor #26), Werkit (victor #27), noodly (victor #28), Qushi (victor #29), yoshibox (victor #30), Zhabka123 (victor #31 x1.1), Squeezie (victor #32), Maklovitz (victor #33), Miracle (victor #34), SourOsu (victor #35 x1.2), Dembundun (victor #36), aprpafocks (victor #37), YourSandwich (victor #38), yellowy246 (victor #39), Avrelian (victor #40), Niderk (victor #41 x1.1), Hide_ (victor #42), Mr0Shad0w (victor #43) |
-| 897 | 6.09 | coltrane — zeke didn't "invent dariacore", i did [3d's extra] | Lilily (verified x1.3), rch (victor #1 x1.1), ozy (victor #2 x1.2), honque (victor #3 x1.1), Massimo99 (victor #4 x1.3), Wez (victor #5 x1.1), Uchirrod (victor #6 x1.1), Musa (victor #7 x1.1), PIANOAPOLOGIST6 (victor #8 x1.2), fancy - you (victor #9 x1.1), Atri - (victor #10 x1.2), Wispy (victor #11 x1.1), sephy (victor #12 x1.3), terrax (victor #13 x1.3), OneShotFox (victor #14 x1.3), Dustinati (victor #15 x1.1), Pillows (victor #16 x1.1), SoStari (victor #17 x1.1), Birchman (victor #18 x1.1), kirei_ (victor #19 x1.2), Harumiii (victor #20 x1.1), Rainres (victor #21 x1.1), burgerapoc (victor #22 x1.1), i25db (victor #23), JUZO (victor #24 x1.3), Cheesy (victor #25 x1.1), Zucchiniii (victor #26 x1.3), Cyrzai (victor #27 x1.1), Hakui Koyori (victor #28 x1.1), Rumyndra (victor #29 x1.1), Delete (victor #30 x1.2), Wavewy (victor #31 x1.3), nikzz (victor #32 x1.2), ustkost (victor #33 x1.3), NikoN1nja (victor #34), IRONMOUSE (victor #35 x1.3), fierypollollo (victor #36 x1.1), Tsumetai Tenshi (victor #37 x1.2), shisyamo (victor #38 x1.1), brandwagen (victor #39 x1.1), Timba (victor #40 x1.3), robotonic (victor #41 x1.2), Skylandia (victor #42), megalodon151 (victor #43 x1.1), s3ven_0 (victor #44 x1.1), _vmp_ (victor #45 x1.2) |
-| 898 | 6.09 | Poppin'Party — Initial (TV Size) [StarrStyx's Extra] | Duskyui (verified x1.1), Cres (victor #1), iPhong (victor #2 x1.1), Rizer (victor #3 x1.3), leina (victor #4 x1.3), scylla (victor #5 x1.1), wreket (victor #6 x1.2), pany511 (victor #7 x1.1), Senetix (victor #8 x1.3), Rekens (victor #9), weakyyyo (victor #10), Ruchika (victor #11), Kingling (victor #12 x1.3), Hakui Koyori (victor #13 x1.1), I love Emilia (victor #14 x1.1), ShadowRin (victor #15), woojungx4 (victor #16 x1.1), DivineRose (victor #17 x1.1), up44 (victor #18), LonixOSU (victor #19 x1.1), DecoysIsBored (victor #20 x1.1), _kaie (victor #21 x1.1), aspect9 (victor #22 x1.3), cyo (victor #23 x1.1), Natsuki Kaguya (victor #24 x1.1), Kekai (victor #25 x1.1), Stravez0r (victor #26 x1.3), getenrou (victor #27 x1.1), -Kinasho- (victor #28 x1.1), tyty5180 (victor #29 x1.3), Nigel (victor #30 x1.1), lemonduck (victor #31 x1.1), hlanden (victor #32 x1.3), vAgue57 (victor #33 x1.3), bocchicookie (victor #34 x1.1), SerenePrince (victor #35 x1.1), scuri (victor #36 x1.1), micne (victor #37 x1.1), Redap (victor #38 x1.2), Siwarha (victor #39 x1.1), Ren-kun (victor #40 x1.1), -Spartan (victor #41 x1.1), uone (victor #42 x1.1), tacogordo777 (victor #43 x1.1), LLIaBKa (victor #44 x1.1), Teirin (victor #45 x1.3), Lyoxfeo (victor #46 x1.1) |
-| 899 | 6.09 | Dormir — Cookie Bouquets [Ultra] | Woey (verified x1.1), Doomsday fanboy (victor #1 x1.2), Neta (victor #2 x1.1), Azer (victor #3 x1.1), puppy (victor #4 x1.3), Ritzeh (victor #5 x1.2), DuNai (victor #6 x1.2), Start (victor #7 x1.2), 872316468 (victor #8 x1.2), Rizer (victor #9 x1.3), VROUM CV VITE (victor #10 x1.2), Feyyy (victor #11 x1.1), boleks (victor #12 x1.3), Karuna (victor #13), Ideal (victor #14 x1.3), Vitya1437 (victor #15), Denk (victor #16 x1.2), _yosh (victor #17), -Shizuru (victor #18 x1.3), vdc (victor #19 x1.1), Hecatia (victor #20 x1.1), Crazy_RU (victor #21 x1.1), -Karu (victor #22 x1.1), [ baka 3b ] (victor #23 x1.3), Stravez0r (victor #24 x1.3), Willy (victor #25), Nytus (victor #26), Trail Mix (victor #27 x1.3), up44 (victor #28), hivno (victor #29 x1.1), Haganenno (victor #30 x1.1), everstagnating (victor #31 x1.1), inya (victor #32 x1.1), gnahus (victor #33 x1.1), junamat (victor #34 x1.3), koral (victor #35 x1.3), ozy (victor #36 x1.2), GGBY (victor #37 x1.2), CancerPatient (victor #38 x1.2), Victoor (victor #39 x1.3), RESU (victor #40 x1.1), Gonito (victor #41 x1.1), Dragon20942 (victor #42 x1.1), jahkon (victor #43 x1.3), 710 (victor #44 x1.1) |
-| 900 | 6.09 | Inori Minase — Yume no Tsubomi [Dream] | emile- (verified x1.1), Spektre (victor #1 x1.3), 1Max (victor #2 x1.3), Maklovitz (victor #3 x1.1), -Karu (victor #4 x1.1), badfranky- (victor #5 x1.1), ukasoh (victor #6 x1.3), VoidLord0 (victor #7 x1.1), kokiton (victor #8 x1.3), hunneko (victor #9 x1.2), Flamu (victor #10 x1.1), [ Hyung ] (victor #11 x1.3), [Karcher] (victor #12 x1.3), Hecatia (victor #13 x1.1), Shiho desu (victor #14 x1.3), EncoreW (victor #15 x1.2), Mitsuru- (victor #16 x1.3), Iamcooked (victor #17 x1.1), Avilia (victor #18 x1.3), zelda101 (victor #19 x1.2), Foussilin (victor #20 x1.3), chamandoo (victor #21 x1.1), rawer21 (victor #22 x1.3), Qrestu (victor #23 x1.3), Petirabi (victor #24 x1.2), Dazzle (victor #25 x1.1), Alfrah (victor #26 x1.1), Sigewinne (victor #27 x1.3), PhxR (victor #28 x1.2), Aizu- (victor #29 x1.1), moosepi (victor #30 x1.1), Enigmatic (victor #31 x1.3), Fixr (victor #32 x1.3), MoonCubedSr (victor #33 x1.3), [Steven] (victor #34 x1.2), Aniveon (victor #35 x1.1), sangmin0599 (victor #36 x1.3), haga1115 (victor #37 x1.1), micne (victor #38 x1.1), Recia (victor #39 x1.3), F4ult (victor #40 x1.1) |
-| 901 | 6.09 | Ave Mujica — Black Birthday [Kalibe's Extra] | Deleted_User401 (verified), Marquez (victor #1), Rabb (victor #2), AlexXerox (victor #3 x1.1), Arakii (victor #4), Soups (victor #5 x1.1), KRZY (victor #6 x1.2), wumalu (victor #7), pepe996 (victor #8 x1.3), AmericanPenguin (victor #9 x1.1), Humsterlol (victor #10 x1.1), badplayer817 (victor #11), BanG Dream (victor #12), Firebool (victor #13 x1.1), rptl (victor #14 x1.3), DepxY (victor #15), GAO HAO (victor #16 x1.1), P r a h (victor #17), Ben Man56 (victor #18) |
-| 902 | 6.09 | NACHERRY — Honey Lemon (TV Size) [Sweet and Sour] | towren (verified x1.3), kemdaosa (victor #1 x1.1), Rizer (victor #2 x1.3), Josee is my luv (victor #3), Aestas (victor #4), Darkxide (victor #5 x1.1), MadLad (victor #6), Vvn (victor #7), zhuzhu19 (victor #8 x1.1), 95x (victor #9), Vampella (victor #10 x1.1), makarupa (victor #11), IsThatDecay (victor #12 x1.3), Lecky (victor #13 x1.3), Slava_ (victor #14), Garch (victor #15 x1.3), Hakumo Shiro (victor #16), comm899 (victor #17), Aerora (victor #18 x1.1), atsukow (victor #19), wamu (victor #20 x1.3), Furamun (victor #21 x1.2), pepe996 (victor #22 x1.3), YuugureUmi (victor #23), FrozenTune (victor #24), youchan (victor #25), Pudzianator (victor #26), Yankie (victor #27), sirk3lkl1ker06 (victor #28), EPIC GAMBLING (victor #29 x1.3), y0c (victor #30 x1.3), alustromeria (victor #31), leeseung (victor #32), Mentalina (victor #33), ikurasui21 (victor #34 x1.1), TasTyFanBoy (victor #35 x1.1), GLBETA (victor #36 x1.2), UGLY FUDGE (victor #37), paprunia (victor #38 x1.1), Cres (victor #39), ZcortezZ (victor #40), Kuchiki Rukia (victor #41 x1.1), -Cherry- (victor #42), naru (victor #43), Smilevie (victor #44) |
-| 903 | 6.09 | hololive IDOL PROJECT — Shiny Smily Story [Pata-Mon's Expert] | Garden (verified x1.3), AgarSanik (victor #1), Arakii (victor #2), pointing (victor #3 x1.1), little Agile (victor #4 x1.1), Robro47 (victor #5), ICallHerMommy (victor #6 x1.2), NeruNeru (victor #7 x1.2), Ui chan (victor #8), misha awa (victor #9 x1.1), LaBron Jayms (victor #10 x1.1), Tohru (victor #11 x1.1), QAWSEDRFTGYHUJI (victor #12 x1.3), Trail Mix (victor #13 x1.3), [ Hyung ] (victor #14 x1.3), Markden (victor #15), __chokemaster__ (victor #16 x1.2), gai_sib (victor #17 x1.3), ericqdog (victor #18 x1.1), Be68 (victor #19 x1.1), Afmun (victor #20 x1.1), Vandabe (victor #21 x1.3), The Laygo Movie (victor #22), CakeDogge (victor #23 x1.3), _kaie (victor #24 x1.1), Lewiz (victor #25 x1.3), Recia (victor #26 x1.3), n0 body (victor #27 x1.1), Allegrissimo (victor #28 x1.3), _Dan (victor #29), Intex (victor #30), northsign (victor #31), Rumyndra (victor #32 x1.2), Neko-awa (victor #33 x1.1), Cuasou (victor #34), respektive (victor #35), mochu24 (victor #36 x1.1), 21Jeff21 (victor #37 x1.1) |
-| 904 | 6.09 | S3RL feat. Lexi — Earth B flat [dahkjdas' Extra] | WiMpN (verified), Wez (victor #1), Gommish (victor #2 x1.3), 846553767646068 (victor #3 x1.1), JohanID (victor #4 x1.3), Ketsui (victor #5 x1.3), Jairod (victor #6), Jancio (victor #7), Wario (victor #8 x1.3), Trail Mix (victor #9 x1.3), Braincell (victor #10 x1.2), rokshia (victor #11 x1.2), zmecha (victor #12), Pherese (victor #13 x1.2), Reedan12 (victor #14), MyAngelBoshyMan (victor #15 x1.1), ozy (victor #16 x1.3), Plexo (victor #17), -Koda (victor #18 x1.1), Voizma (victor #19 x1.2), -Alchemist- (victor #20), Hollow Saga (victor #21), chata- (victor #22), Krakenlord (victor #23), wuhyun (victor #24), G30METRYYY (victor #25), PenguiN_zi (victor #26), 130h (victor #27), bahandilover667 (victor #28), Sniperhappy (victor #29), teaminhtg (victor #30 x1.1), I love Emilia (victor #31 x1.3), squarerot (victor #32), RaiN0 (victor #33), TRS_JUNC (victor #34), renbers_ (victor #35), Slay (victor #36), [SHK]SendanLove (victor #37), EZ Best Mod (victor #38 x1.2), Nye Halation (victor #39), Xilent (victor #40) |
-| 905 | 6.09 | Such — Salvador [Goodbye] | Trail Mix (verified x1.3), sxl (victor #1 x1.1), Rammu (victor #2 x1.1), respektive (victor #3), Inquisitives (victor #4 x1.1), mx10000 (victor #5 x1.1), Uchirrod (victor #6 x1.1), piklopedia (victor #7 x1.2), Div (victor #8 x1.1), Yiul (victor #9 x1.1), NaRiTA TaiShiN (victor #10), -Croissant (victor #11 x1.1), krh (victor #12 x1.1), silly me (victor #13 x1.1), Rlsc (victor #14), _kaie (victor #15 x1.1), UberFazz (victor #16 x1.1), Robro47 (victor #17), Mitchi (victor #18 x1.2), sleepy chris (victor #19 x1.2), Crystal (victor #20 x1.2), Deramok (victor #21), DeathHydra (victor #22), -Karu (victor #23 x1.1), lestapekka67 (victor #24 x1.1), up44 (victor #25), shadevr (victor #26 x1.1), Arakii (victor #27), Aheo (victor #28 x1.3), cairosucks (victor #29 x1.1), Cerelydra (victor #30), TheNexusGamer (victor #31 x1.1), Aeonextro (victor #32 x1.1), sdd2cxz (victor #33 x1.1), Dri3x (victor #34 x1.1), sriracha rice (victor #35 x1.3), Crazy_RU (victor #36 x1.1), - Alice (victor #37), Sapph (victor #38), ericqdog (victor #39 x1.1), torasdf (victor #40 x1.1), idiot stick (victor #41 x1.1), big snag (victor #42 x1.2) |
-| 906 | 6.09 | wa. — Black Lotus [sdafsf's Extra] | reflection (verified x1.2), kafei (victor #1 x1.3), ktgster (victor #2 x1.1), Yumbtah (victor #3), Woey (victor #4 x1.3), septembre-02 (victor #5), Markrum (victor #6 x1.1), Saku- (victor #7), Boggles (victor #8), Rlsc (victor #9), PFFFFFFFFFFFFFT (victor #10 x1.1), Lilily (victor #11), Wispy (victor #12), Furina- (victor #13), Kekai (victor #14), Uranium (victor #15), 19hun (victor #16 x1.1), MangoWasTaken (victor #17) |
-| 907 | 6.09 | Machico — Growing Up [Fantasy] | KyZzo (verified x1.3), zzzbored (victor #1 x1.2), RESU (victor #2 x1.3), Nagi Seishiro (victor #3 x1.1), MALISZEWSKI (victor #4 x1.3), ukasoh (victor #5 x1.1), Cris- (victor #6 x1.1), Fixr (victor #7 x1.3), Furamun (victor #8 x1.2), yodeston (victor #9 x1.3), BoxTrox (victor #10 x1.1), Zedrikk (victor #11 x1.1), Naan-E (victor #12 x1.1), 4k110sh1 (victor #13 x1.3), -kyaru (victor #14 x1.2), Avilia (victor #15 x1.3), Aizu- (victor #16 x1.1), Poto (victor #17 x1.2), Areiax (victor #18 x1.2), wamu (victor #19 x1.3), GSBlank (victor #20 x1.2), Enigmatic (victor #21 x1.3), met_0 (victor #22 x1.1), Dolilozzz (victor #23 x1.2), XLGamer10 (victor #24 x1.1), Foussilin (victor #25 x1.1), Mr C B (victor #26 x1.1), oqwnM (victor #27 x1.2), Arakii (victor #28), Dinh (victor #29 x1.2), Eagle5324 (victor #30 x1.3), MyAngelBoshyMan (victor #31 x1.1), kokonokokoro (victor #32), d Felix P (victor #33 x1.1), Jsonsons (victor #34 x1.1), k4rnu1 (victor #35 x1.3), YMD (victor #36 x1.3), Orkay (victor #37 x1.3), - Alice (victor #38 x1.2), Massimo99 (victor #39 x1.1), Rum1a (victor #40 x1.1), Richart (victor #41 x1.1), ShiroNai (victor #42 x1.3), solasi (victor #43 x1.3), pepe996 (victor #44 x1.3) |
-| 908 | 6.09 | fhana — Comet Lucifer ~The Seed and the Sower~ [Nathan's Extra] | VRainbow (verified x1.1), Topoi (victor #1 x1.3), piklopedia (victor #2 x1.2), talala (victor #3 x1.1), MioMilo (victor #4 x1.1), Latrio (victor #5 x1.2), Niphora (victor #6 x1.3), El Condor Pasa (victor #7 x1.2), daw9801 (victor #8), TheKid217 (victor #9), Kaguya_1096 (victor #10 x1.1), Arakii (victor #11), Warpscon (victor #12 x1.3), Rammu (victor #13 x1.1), Austinsanity (victor #14 x1.3), HiroM (victor #15), lifeline (victor #16 x1.3), GanyUwU (victor #17), Resties (victor #18 x1.1), Stylus (victor #19 x1.1), Chitogod (victor #20 x1.2), welt (victor #21 x1.1), Hexikey (victor #22 x1.1), NeruNeru (victor #23 x1.2), P r a h (victor #24 x1.1), getenrou (victor #25 x1.1), LonixOSU (victor #26 x1.1), Mrkotikgg (victor #27), sriracha rice (victor #28 x1.3), AstroFP (victor #29 x1.1), ZaBoo (victor #30), Whydog_ (victor #31), [ Nano ] (victor #32 x1.3), Sharqosity (victor #33 x1.3) |
-| 909 | 6.09 | Pegboard Nerds — Try This (Cut Ver.) [Challenge] | yuno134 (verified x1.1), Nagi Seishiro (victor #1 x1.1), kyle (victor #2 x1.1), Elscar (victor #3), Trail Mix (victor #4 x1.1), Hallsu (victor #5 x1.1), Linai (victor #6 x1.1), kokiton (victor #7 x1.1), Metal Pipe (victor #8 x1.3), gai_sib (victor #9 x1.1), Terces (victor #10), Remyuu (victor #11), Futoracle (victor #12 x1.1), CosmicWolf (victor #13 x1.2), DazzLE_Wind (victor #14 x1.3), Maklovitz (victor #15 x1.1), przepson (victor #16 x1.1), abbye (victor #17 x1.1), Jason (victor #18 x1.1), zzzbored (victor #19 x1.2), My Name Is R (victor #20 x1.1), Wew (victor #21 x1.1), ARandumbGuy (victor #22 x1.1), Jokupoika24 (victor #23 x1.1), up44 (victor #24), kitten8097 (victor #25 x1.1), mxu (victor #26 x1.3), tamespy (victor #27), Uchirrod (victor #28 x1.1), KayoNar (victor #29 x1.1), megalodon151 (victor #30 x1.1), Shinsekai yuri (victor #31 x1.1), Oblivionis (victor #32 x1.1), Wilchq (victor #33 x1.1), DAGESTHANOS (victor #34), WiMpN (victor #35), Kuchiki Rukia (victor #36 x1.1), Takane (victor #37 x1.3), QQ More (victor #38 x1.1), GO5301 (victor #39), Enns (victor #40 x1.3), fluvry (victor #41 x1.3) |
-| 910 | 6.09 | KAF — Nihil [Null] | Trail Mix (verified x1.3), Rupertion (victor #1 x1.3), Topoi (victor #2 x1.3), Fangzy (victor #3 x1.3), -esfuerzo- (victor #4 x1.3), Yetiga (victor #5 x1.2), kokiton (victor #6 x1.3), y0c (victor #7 x1.3), Selaph (victor #8 x1.3), 9ami (victor #9 x1.3), realshin (victor #10 x1.3), Recia (victor #11 x1.3), Belfast (victor #12 x1.3), FakeToy (victor #13 x1.3), Shigeru22 (victor #14 x1.3), Avilia (victor #15 x1.3), ranlore (victor #16 x1.3), Fixr (victor #17 x1.3), Rei-Kazeto (victor #18 x1.2), gUn_d0N[i]o2007 (victor #19 x1.3), yodeston (victor #20 x1.3), IITotsukaII (victor #21 x1.2), Comyute (victor #22 x1.3), KyZzo (victor #23 x1.3), Dunklescrape (victor #24 x1.2), Mitsuru- (victor #25 x1.3), Vojo (victor #26 x1.3), SkunkPunk (victor #27 x1.3), cacalz (victor #28 x1.3), -Truth- (victor #29 x1.3), wamu (victor #30 x1.3), Hagawobla (victor #31 x1.3), bibidibabidiboo (victor #32 x1.3), 4a463a77de8f1b5 (victor #33 x1.3), vayne168 (victor #34 x1.3), Alfrah (victor #35 x1.3), 4k110sh1 (victor #36 x1.3), Yurachka (victor #37 x1.3), Dsan (victor #38 x1.3), Zucchiniii (victor #39 x1.3), nejzha (victor #40 x1.3), WujuBlade (victor #41 x1.3), By3dpick (victor #42 x1.3), 35870901 (victor #43 x1.3), konami (victor #44 x1.3), sxl (victor #45 x1.3), CrimsonDonger (victor #46 x1.3), Jaguar (victor #47 x1.3) |
-| 911 | 6.09 | HyuN feat. YURI — Disorder [believer_i's Expert] | Rizer (verified x1.3), pruKD (victor #1 x1.1), Soroic (victor #2 x1.1), Massimo99 (victor #3 x1.1), Dainsleif (victor #4 x1.3), lewkisss (victor #5 x1.1), [Akemi Homura] (victor #6 x1.1), Wez (victor #7), Gold Ship (victor #8 x1.3), nelli (victor #9), KurayamiShiro (victor #10), believer_i (victor #11), Cao Tien Minh (victor #12), kokonokokoro (victor #13), Netirok (victor #14), Hoaq (victor #15), Bomas (victor #16), GhostApple (victor #17 x1.1), AdrianLabubu67 (victor #18), Lehifebo1 (victor #19 x1.1), Ninng (victor #20 x1.1), MindClear (victor #21), noskaia (victor #22 x1.1), humane_007 (victor #23), Dextrol (victor #24), Maklovitz (victor #25 x1.1), Digga_T (victor #26 x1.2), iPhong (victor #27 x1.1), lestapekka67 (victor #28 x1.3), Sunrize- (victor #29), systemaciel (victor #30), Naden (victor #31 x1.1), FascinatingBruh (victor #32), Eriror (victor #33 x1.1), NewbieFirst (victor #34 x1.1), Squeezie (victor #35), Voreios (victor #36), brandwagen (victor #37 x1.1), Leyley (victor #38 x1.1), -NoahT- (victor #39 x1.2), RainGetaway (victor #40 x1.1), Gloxiinia (victor #41), Pizadeb (victor #42), s3ven_0 (victor #43 x1.1), Grzegorgz (victor #44 x1.1), Weslock (victor #45) |
-| 912 | 6.09 | LiLA'c Records — Jue [Yugu's Expert] | rinkon (verified), gtfo (victor #1), Woey (victor #2 x1.1), huue (victor #3), GfMRT (victor #4 x1.1), kafei (victor #5 x1.3), Mekaru (victor #6), Haganenno (victor #7 x1.1), ---- (victor #8 x1.1), Skubi (victor #9 x1.1), minus (victor #10), Jett (victor #11 x1.1), PemiX (victor #12), DJ EBAN (victor #13 x1.2), yumenoshima (victor #14), Shrocket (victor #15), Markden (victor #16), Venpris (victor #17 x1.1), Wispy (victor #18 x1.1), 846553767646068 (victor #19 x1.1), Ellusit (victor #20), Frinode (victor #21), z0mbir (victor #22), AndrewRK (victor #23 x1.1), Uchirrod (victor #24 x1.1), everless (victor #25 x1.3), LoidKun (victor #26 x1.1), Letor (victor #27), Cocoamallows (victor #28 x1.1), Peti (victor #29), bwa (victor #30 x1.1), Levesile (victor #31), NichoIas (victor #32), bratuha (victor #33) |
-| 913 | 6.09 | Unlucky Morpheus — Majotachi no Shanikusai [Extra] | SoraElohim (verified x1.3), Duskyui (victor #1 x1.1), kotomori_ (victor #2 x1.1), Lawndred (victor #3 x1.3), Shircals (victor #4 x1.1), Heise (victor #5 x1.1), SKaiBlue (victor #6 x1.1), RedKatt (victor #7 x1.2), Oichi Nouhime (victor #8 x1.1), WubWoofWolf (victor #9 x1.3), Azeylum (victor #10 x1.1), Mysamine (victor #11 x1.3), Mestre (victor #12 x1.1), THE BEST HOBO (victor #13 x1.1), misha awa (victor #14 x1.3), macabea (victor #15 x1.1), the woke left (victor #16 x1.1), Touhou Project (victor #17 x1.3), rch (victor #18 x1.1), Neatral (victor #19 x1.3), richp2k (victor #20 x1.1), Dsan (victor #21 x1.3), Anroyz (victor #22 x1.2), MokkoriRyo (victor #23 x1.1), ubah (victor #24 x1.3), ozy (victor #25 x1.3), kirby mix (victor #26 x1.3), Kingling (victor #27 x1.3), Diiiooon (victor #28 x1.3), Flask (victor #29 x1.1), Whyok (victor #30 x1.2), przepson (victor #31 x1.1), sdd2cxz (victor #32 x1.1), Imuwashi (victor #33 x1.1), Quartal (victor #34 x1.1), [-Pure Ruby-] (victor #35 x1.1), hard to freeze (victor #36 x1.3), Massimo99 (victor #37 x1.1), WEED CAT (victor #38 x1.3), Neia (victor #39 x1.1), Trail Mix (victor #40 x1.3), kemdaosa (victor #41 x1.1), Petirabi (victor #42 x1.2), sixp (victor #43 x1.1), Murakoi (victor #44 x1.1), Raiwww (victor #45 x1.1) |
-| 914 | 6.09 | Camellia — dreamless wanderer [This is Just a Dream] | Toy (verified x1.1), Recia (victor #1 x1.3), Monko2k (victor #2 x1.2), Rohulk (victor #3 x1.3), Enns (victor #4 x1.1), ddm (victor #5 x1.1), Koltay (victor #6 x1.1), corm (victor #7 x1.1), VowsTheFool (victor #8 x1.1), LoidKun (victor #9 x1.1), piklopedia (victor #10 x1.2), _Degenerate (victor #11 x1.3), bloo (victor #12 x1.3), Spork Lover (victor #13 x1.1), Viveliam (victor #14 x1.3), hallowatcher (victor #15 x1.3), Izuna-tan (victor #16 x1.1), Kingling (victor #17 x1.3), Tim Scam (victor #18 x1.1), Wispy (victor #19 x1.1), Electovoid (victor #20 x1.1), -Kiichirou- (victor #21 x1.1), waste- (victor #22 x1.1), striFE36 (victor #23 x1.2), kirby mix (victor #24 x1.3), s-chilla (victor #25 x1.1), argweid (victor #26 x1.3), Saftohr (victor #27 x1.2), Rafugapu (victor #28 x1.3), Vararaup (victor #29 x1.1), melancholia (victor #30 x1.1), 123123eric (victor #31 x1.2), dit (victor #32 x1.1), KomachiBaka (victor #33 x1.3), ESCRUPULILLO (victor #34 x1.2), Jokupoika24 (victor #35 x1.1), lamenting alice (victor #36 x1.1), -lion (victor #37 x1.1), Street (victor #38 x1.1), AllyrD (victor #39 x1.1), gato hongo (victor #40 x1.1), Vell Durn (victor #41 x1.3), Lothjon (victor #42 x1.1), OsuMaster1290 (victor #43 x1.1), arda (victor #44 x1.1), arm foot (victor #45 x1.1) |
-| 915 | 6.09 | MOMOIRO CLOVER Z — SANTA SAN [SCHOOLBOY'S EXTRA ft. DJULUS] | Duskyui (verified x1.1), Ang1l (victor #1 x1.1), -Soni- (victor #2 x1.1), bocchicookie (victor #3 x1.1), Headdesking1 (victor #4 x1.1), Furina- (victor #5), BAKA_bread (victor #6), EEEEEEEEEEEEEEE (victor #7), [Amachi Niya] (victor #8), SadnessTrain (victor #9), riku (victor #10), CoLouRed GlaZeE (victor #11), Tuttelli (victor #12), K1LL3R_10 (victor #13), Garalulu (victor #14), PapaYannY (victor #15), little Agile (victor #16 x1.1), Hecatia (victor #17 x1.1), brookee (victor #18), Radusek (victor #19), up44 (victor #20), Razei (victor #21), getenrou (victor #22 x1.1), Slight (victor #23 x1.1), Cytusine (victor #24 x1.1), MasterMattLigit (victor #25), Fastestmaster (victor #26 x1.1), zadiak (victor #27), zSmoxKe (victor #28), northsign (victor #29), faki (victor #30), Ruhe07_ (victor #31 x1.1), paprunia (victor #32), EZChamp (victor #33), ghostholding (victor #34 x1.1), Kueelizzz (victor #35), Schoki (victor #36 x1.1), Levesile (victor #37), BlackTriangle (victor #38), applewood (victor #39), jellium (victor #40 x1.1), Vvn (victor #41), Castvinger (victor #42) |
-| 916 | 6.09 | SYNC.ART'S — Yume wa Utsutsu [Awakening] | AitorAmu (verified), EEEEEEEEEEEEEEE (victor #1), -Koda (victor #2 x1.3), popera (victor #3), Fayn (victor #4), Lilily (victor #5), Spinesnight (victor #6), Toileri (victor #7), Belfast (victor #8 x1.3), Furina- (victor #9), moosepi (victor #10 x1.1), I LOVE HONGKONG (victor #11 x1.1), shortpotato (victor #12), AdveNt (victor #13), Pither (victor #14), Moshu (victor #15 x1.3), Thumaax (victor #16), Electropapa (victor #17 x1.1), jkoro (victor #18), Mister Lore (victor #19), Kevin Roy (victor #20), okei (victor #21), Bariton (victor #22), bnu (victor #23 x1.1), Amuro (victor #24), GAO HAO (victor #25), RodrihBruh (victor #26), Snow Ripple (victor #27), Holic (victor #28), Raydric (victor #29), Emilek (victor #30), Potla (victor #31 x1.3), Suwami (victor #32), xavierr (victor #33), badplayer817 (victor #34), [Romanos] (victor #35), AuroraPhasmata (victor #36 x1.1), up44 (victor #37), Marquez (victor #38), SadnessWillSear (victor #39 x1.3), pepe996 (victor #40 x1.3), itsushini (victor #41), -Kamy (victor #42 x1.2) |
-| 917 | 6.09 | Sakamoto Maaya — Yakudou (Game Ver.) [Lostbelt] | LaBron Jayms (verified x1.3), Stravez0r (victor #1 x1.3), Take no Hana (victor #2 x1.1), Amuamn (victor #3 x1.2), UltimaticCatz (victor #4 x1.3), Coreanmaluco (victor #5 x1.3), Spinesnight (victor #6 x1.1), DDBOT (victor #7 x1.3), IasiS (victor #8 x1.3), sriracha rice (victor #9 x1.3), Shigeru22 (victor #10 x1.3), IonJ (victor #11 x1.3), Zogria (victor #12 x1.1), Corn-Din (victor #13 x1.2), nabongski (victor #14 x1.1), Klad (victor #15 x1.1), Shinei (victor #16 x1.1), puppy (victor #17 x1.3), Riksupa (victor #18 x1.2), Akuuuuuukin (victor #19 x1.1), MalevolentCloud (victor #20 x1.3), Fixr (victor #21 x1.3), EndingNote (victor #22 x1.3), TamJai3Gor (victor #23 x1.3), seby (victor #24 x1.3), SomnusA (victor #25 x1.3), micne (victor #26 x1.1), wamu (victor #27 x1.3), wreket (victor #28 x1.2), Jehn (victor #29 x1.3), MeNamJon (victor #30 x1.3), Luuon (victor #31 x1.1), lala3131331 (victor #32 x1.1), THE IDOLMASTER (victor #33 x1.1), Keyend (victor #34 x1.3), Richart (victor #35 x1.1), tacogordo777 (victor #36 x1.1), Comyute (victor #37 x1.1), Tosen Jordan (victor #38 x1.3), shige is weeb (victor #39 x1.1), Comatose (victor #40 x1.1), riwu (victor #41 x1.3), Rayeku (victor #42 x1.2), Kuroky (victor #43 x1.2), NeruNeru (victor #44 x1.2) |
-| 918 | 6.09 | KANKAN — Aijou Rettousei [L1gHT x too's Collab Expert] | Eirra (verified) |
-| 919 | 6.09 | ginkiha+kamome sano — Dawn of Asia [INFINITE] | Teriyaki_old_1 (verified x1.1), firebat92 (victor #1 x1.2), Seouless (victor #2 x1.3), Xilver15 (victor #3 x1.2), _Shield (victor #4 x1.2), black1207 (victor #5 x1.2), WubWoofWolf (victor #6 x1.3), ftg (victor #7 x1.2), Stoof (victor #8 x1.2), -Archangel- (victor #9 x1.3), Flask (victor #10 x1.3), ddm (victor #11 x1.1), mosvannen (victor #12 x1.1), Mystia (victor #13 x1.3), mellace (victor #14 x1.3), kodama (victor #15 x1.3), El Condor Pasa (victor #16 x1.3), FLAVEN (victor #17 x1.2), Dzyre (victor #18 x1.3), ruyu (victor #19 x1.3), silly me (victor #20 x1.3), Stoney (victor #21 x1.1), Recia (victor #22 x1.3), Pablohh (victor #23 x1.3), sriracha rice (victor #24 x1.1), FarQ_ (victor #25 x1.3), Kitichu (victor #26 x1.3), Mudflap (victor #27 x1.3), Karthy (victor #28 x1.3), criller (victor #29 x1.3), Take no Hana (victor #30 x1.1), waste- (victor #31 x1.2), AstroFP (victor #32 x1.3), 2rdiodul (victor #33 x1.3), 001thefish (victor #34 x1.3), Flashback9 (victor #35 x1.1), kyle (victor #36 x1.2), RESU (victor #37 x1.1), Epiphany (victor #38 x1.3), MartinCan (victor #39 x1.3), _WinRAWR (victor #40 x1.3) |
-| 920 | 6.09 | Sagara Kokoro — Nothing [Promise] | Pristine (verified), Wispy (victor #1 x1.1), sriracha rice (victor #2 x1.3), Sturvos (victor #3), CoLouRed GlaZeE (victor #4), AAA (victor #5 x1.1), Uchirrod (victor #6 x1.1), Tzero (victor #7 x1.1), 4k110sh1 (victor #8 x1.3), a hotdog (victor #9), Might (victor #10), AdveNt (victor #11), GSBlank (victor #12), Urara (victor #13), Maklovitz (victor #14 x1.1), NathanRam1918 (victor #15), Hakumo Shiro (victor #16), yutro (victor #17), Kiniro no Chou (victor #18), Orkay (victor #19 x1.1), Woey (victor #20 x1.3), snowfort (victor #21), Azasapag (victor #22), Dugyy (victor #23), Uncookie (victor #24 x1.1), Little Sister (victor #25), Rinca (victor #26), tim4124124 (victor #27), smashcae (victor #28 x1.1), neizawa (victor #29), psychoku (victor #30), misha awa (victor #31 x1.1), See (victor #32 x1.1), Kanade Yoisaki (victor #33), marty916 (victor #34), a bat (victor #35), VVLX (victor #36), WiMpN (victor #37), Hobeeyz (victor #38), Kuro Fuyusaki (victor #39) |
-| 921 | 6.09 | Sati Akura — Monitoring [I want you so much!] | [Karcher] (verified x1.3), Umaroth (victor #1), desuqe (victor #2 x1.3), Rucker (victor #3), Hakui Koyori (victor #4 x1.1), Octagon (victor #5), applewood (victor #6), Kasuzu (victor #7), FDX (victor #8), snile (victor #9 x1.3), azger (victor #10) |
-| 922 | 6.09 | Taishi feat. Rita — Into the cosmos [Collab of the Cosmos] | gilherme boulos (verified), Rlsc (victor #1), 239hachiman (victor #2), Woey (victor #3 x1.1), Jiuchu (victor #4), BlankTap (victor #5), MyzeJD (victor #6), Ruvava (victor #7), Levesile (victor #8), Bubon_ (victor #9), araran (victor #10) |
-| 923 | 6.09 | Tsukino — Kira Kira * Heart <3 Linkage! [Extra] | badplayer817 (verified), milr_ (victor #1 x1.1), makarupa (victor #2), Arakii (victor #3), asdfghjkl (victor #4), Railgun_ (victor #5), kcwt (victor #6), Spaek (victor #7 x1.1), TinyPark (victor #8 x1.1), - Alice (victor #9), AuroraPhasmata (victor #10 x1.1), Senpai4316 (victor #11), WiMpN (victor #12), Legendre (victor #13), kim see (victor #14), Dorontabi (victor #15 x1.1), chocolate bars (victor #16), BlancPur (victor #17 x1.2), Petit (victor #18 x1.3), koutya_ (victor #19), GAO HAO (victor #20 x1.2), Black Lynx (victor #21), northsign (victor #22), Osuriley (victor #23), Alcadia (victor #24 x1.3), believer_i (victor #25), Spinesnight (victor #26 x1.3), Orn_nyi (victor #27) |
-| 924 | 6.09 | Camellia — Arcology On Permafrost [Mun's Extra] | Rlsc (verified), Luminiscental (victor #1), Woey (victor #2 x1.1), Topoi (victor #3 x1.3), awawa (victor #4), juujep (victor #5), Zanik (victor #6 x1.2), Menty (victor #7 x1.2), Loslite (victor #8 x1.1), Arraxey (victor #9), Will Stetson (victor #10 x1.3), web (victor #11), PFFFFFFFFFFFFFT (victor #12 x1.3), Storm_AT (victor #13), -Washed up- (victor #14), kirby mix (victor #15 x1.3), Amasetic (victor #16 x1.1), NichoIas (victor #17), Furina- (victor #18), haita (victor #19), Wispy (victor #20 x1.3), ZenithFlare (victor #21), up44 (victor #22), Repo (victor #23), SaIad (victor #24), fartMONSTER5000 (victor #25), est (victor #26 x1.1), vlad0808 (victor #27), M I L E S (victor #28) |
-| 925 | 6.09 | KanoeRana — Irodori (TV Size) [Sleepless Dreams] | Heil__ (verified), Marquez (victor #1), RESU (victor #2 x1.1), badplayer817 (victor #3), WiMpN (victor #4), believer_i (victor #5), KAAAL (victor #6 x1.1), Chaoslitz (victor #7), Siaooov2 (victor #8 x1.1), RABBIT1 (victor #9 x1.2), Ma Yuyu (victor #10), comm899 (victor #11), Dolilozzz (victor #12 x1.2), sho_o (victor #13), Kudou Chitose (victor #14 x1.1), MidC (victor #15), Furamun (victor #16 x1.2), rewmiqa (victor #17), wamu (victor #18 x1.3), bubbagumperson (victor #19), Zhamso (victor #20 x1.1), IZaquize (victor #21), mintfantome fan (victor #22 x1.3), TheyTookAshe (victor #23), punya3 (victor #24), katatakatata (victor #25), Mr C B (victor #26 x1.1), ishtar (victor #27), Blucanillo (victor #28), zhuzhu19 (victor #29 x1.1), Netizz (victor #30 x1.2), Okayu (victor #31), 7ony (victor #32), haga1115 (victor #33 x1.3), Osage-chan (victor #34), DaCh1 (victor #35 x1.1), Foussilin (victor #36 x1.1), sxl (victor #37 x1.3), Rizer (victor #38 x1.3), AcuracySeba (victor #39), Fe4528 (victor #40), 0v0 (victor #41) |
-| 926 | 6.09 | THE ENTIRE EARTH — conic [hyperbola] | Vampirina (verified), mochu24 (victor #1 x1.1), Juicy (victor #2 x1.2), Ledeau_Fox (victor #3 x1.2), Moonlit111 (victor #4 x1.2), Finloge (victor #5 x1.2), Qualifiers (victor #6 x1.2), 0000 (victor #7), Crystal (victor #8 x1.2), Maklovitz (victor #9), Poof (victor #10 x1.1) |
-| 927 | 6.09 | Sou — Sekai o Inuite (TV Size) [Delta's Extra] | Trail Mix (verified x1.3), cosmospice (victor #1), [Bau] (victor #2), calculus (victor #3), WiMpN (victor #4), bocchicookie (victor #5 x1.1), -Wyren- (victor #6), MALISZEWSKI (victor #7 x1.3), Maklovitz (victor #8), Maxe191 (victor #9 x1.1), SoulThief Void (victor #10), Juicy (victor #11 x1.2), Deleted_User401 (victor #12), UniserverCommon (victor #13), Welter (victor #14 x1.3), corvus- (victor #15), ImTrashYT (victor #16), Tam- (victor #17), DracowKusen (victor #18), Kanoob (victor #19), Potatorz (victor #20), Stinkster (victor #21), kejk1337 (victor #22), cc12 (victor #23), [Axvyn] (victor #24), blue heeler (victor #25), gamonir (victor #26) |
-| 928 | 6.09 | iMarine (CV: Aya Uchida) — Dive to Blue [litoluna's EXTRA] | RESU (verified x1.1), rizu (victor #1), WiMpN (victor #2), See (victor #3 x1.1), Gran Alegria (victor #4), OnniS6 (victor #5 x1.1), Zucchiniii (victor #6 x1.2), Rizer (victor #7 x1.2), mcy4 (victor #8 x1.3), Praxeology (victor #9 x1.1), NguyenBaoNam (victor #10), Elecnavy (victor #11), Maklovitz (victor #12), Chilluno (victor #13), -Crisp (victor #14), Jerma985 (victor #15), Bubon_ (victor #16), azger (victor #17 x1.3), Hammer (victor #18), Raiwww (victor #19), TUYU (victor #20), kcwt (victor #21), badplayer817 (victor #22), Alcadia (victor #23 x1.3) |
-| 929 | 6.09 | Rita, Asari*, Tezuka Ryouko — Hajimari no Toki [Pata-Mon's Koigokoro] | bocchicookie (verified x1.1), Arakii (victor #1), Joyi (victor #2 x1.1), Ween wao (victor #3 x1.1), Tabletti (victor #4 x1.3), Aquatf (victor #5), Spinesnight (victor #6), bratuha (victor #7 x1.1), Wez (victor #8), Homutan (victor #9 x1.3) |
-| 930 | 6.09 | Afilia Saga — S.M.L* (TV Size) [Chaoz] | Comatose (verified x1.3), MarthXT (victor #1 x1.3), Rizer (victor #2 x1.3), kemdaosa (victor #3 x1.1), FengShen (victor #4 x1.1), GDcheerios (victor #5 x1.1), pottomotto22 (victor #6 x1.1), Snowpoint (victor #7 x1.1), Divava (victor #8 x1.3), Endura (victor #9 x1.3), manosaba (victor #10 x1.1), GalaxyGaming (victor #11), Razekon (victor #12 x1.1), pepe996 (victor #13 x1.3), atsukow (victor #14 x1.2), Garch (victor #15 x1.3), NerO (victor #16 x1.3), Uzumaki (victor #17 x1.1), koyo (victor #18 x1.3), GhostApple (victor #19 x1.1), Darkxide (victor #20 x1.1), cfunkyy (victor #21 x1.3), BurgerKing (victor #22 x1.1), 846553767646068 (victor #23 x1.1), DazzLE_Wind (victor #24 x1.3), Hallsu (victor #25 x1.1), PreDexine (victor #26 x1.1), wuhua (victor #27 x1.3), Dercani (victor #28 x1.2), brandwagen (victor #29 x1.1), -Nenu- (victor #30 x1.2), L1mefps (victor #31 x1.1), sxl (victor #32 x1.3), jajajajp (victor #33 x1.3), Duskyui (victor #34 x1.1), Maklovitz (victor #35 x1.1), garab1k (victor #36 x1.1), cahsun (victor #37 x1.2), shellyts (victor #38 x1.1), soupyhya (victor #39 x1.1), KNa- (victor #40 x1.1), K0Jl9H (victor #41 x1.3), rubidium - 87 (victor #42 x1.2), Viena (victor #43 x1.3), Kaguya_1096 (victor #44 x1.3), auhueu (victor #45 x1.1) |
-| 931 | 6.09 | ESTi — HELIX (Edit ver.) [EX+] | Crystal (verified), Enns (victor #1 x1.1), Ceja (victor #2 x1.1), Zigzagoon (victor #3), Praxeology (victor #4 x1.1), Karuna (victor #5 x1.1), Varvalian (victor #6 x1.2), I LOVE HONGKONG (victor #7 x1.3), GfMRT (victor #8 x1.1), xPikachu (victor #9 x1.1), Dumii (victor #10 x1.1), -Snowy- (victor #11), Ventus (victor #12), Willy (victor #13), NaRiTA TaiShiN (victor #14), [Soju_Desu] (victor #15), Mastasz (victor #16 x1.3), Wispy (victor #17 x1.1), Andros (victor #18 x1.2), Dezku (victor #19 x1.1), Watr (victor #20 x1.1), big snag (victor #21 x1.2), AgarSanik (victor #22), Wilchq (victor #23 x1.1), Exarch (victor #24 x1.3), NHarmonia (victor #25 x1.3), katatakatata (victor #26 x1.1), zzzbored (victor #27 x1.2), lolboatz (victor #28 x1.1), Kotonashi (victor #29 x1.1), NathanRam1918 (victor #30), MALISZEWSKI (victor #31 x1.1), howtoplay (victor #32 x1.2), 4k110sh1 (victor #33 x1.2), fajga (victor #34 x1.3), Memesical (victor #35 x1.1), pelsta (victor #36 x1.1), zoomiee (victor #37 x1.1) |
-| 932 | 6.09 | LiSA — Believe in ourselves (Cut Ver.) [Confidence] | Ares Stark (verified x1.3), EPIC GAMBLING (victor #1 x1.3), ozy (victor #2 x1.3), Rinne Ohara (victor #3 x1.3), manosaba (victor #4 x1.3) |
-| 933 | 6.09 | Getty vs. DJ DiA — Fox4-Raize- [Doorfin's Extra] | little Agile (verified x1.1), Rohulk (victor #1 x1.3), Xilver15 (victor #2), NameAcht (victor #3 x1.1), Shiina Noriko (victor #4 x1.1), Koltay (victor #5 x1.1), Lazer (victor #6 x1.2), Chamosiala (victor #7), Vertarix (victor #8 x1.1), Yura Rin (victor #9 x1.2), Wilchq (victor #10 x1.1), Duskyui (victor #11 x1.1), MiyazonoKuma (victor #12 x1.1), kodama (victor #13 x1.3), pointing (victor #14 x1.1), Woofel (victor #15 x1.1), youre beautiful (victor #16 x1.1), Snow Ripple (victor #17), Jagester (victor #18 x1.3), Mavs (victor #19), _yosh (victor #20), SiYes (victor #21 x1.1), Woey (victor #22 x1.1), -raizen- (victor #23 x1.1), RMEfan (victor #24 x1.1), rinkon (victor #25 x1.3), Kuz6 (victor #26), Sqweeblord (victor #27 x1.3), soileH (victor #28 x1.1), Marco Poio (victor #29 x1.1), Hardstuck 2 (victor #30 x1.3), Will Stetson (victor #31 x1.1), kyle (victor #32 x1.3), Pillows (victor #33 x1.1), juan736 (victor #34 x1.1), _kaie (victor #35 x1.1), Take no Hana (victor #36 x1.1), im a fancy lad (victor #37 x1.1), Basherman (victor #38 x1.1), Wispy (victor #39 x1.1), Geag (victor #40), Razei (victor #41 x1.1), Razekon (victor #42 x1.1), Penguo (victor #43 x1.1), Aayn (victor #44 x1.1), gasanww (victor #45), iPhong (victor #46 x1.1) |
-| 934 | 6.09 | 9Lana — Let me battle [gazimal's Extra] | VenomPuffs (verified), Umaroth (victor #1), Sayama Kaede (victor #2), Ququlu (victor #3 x1.1), PFFFFFFFFFFFFFT (victor #4 x1.1), badplayer817 (victor #5), manosaba (victor #6 x1.1), Hakumo Shiro (victor #7), Uchirrod (victor #8 x1.1), Maru (victor #9), myum (victor #10), Celybi (victor #11), Prophet (victor #12), hufy (victor #13), maum2682 (victor #14), zubs (victor #15), Rucker (victor #16), lil bread (victor #17 x1.2), Silent Rock (victor #18), annarisa (victor #19), Frindin (victor #20), Forza_ (victor #21), alsper05 (victor #22 x1.1), shadevr (victor #23 x1.1), XenoPenguino (victor #24), Homutan (victor #25 x1.3), Tapses (victor #26), Emerald Ages (victor #27 x1.1), pelsta (victor #28 x1.1), SkyNOXed (victor #29), Ariu (victor #30), eddoc (victor #31), NoWifi (victor #32), RRR (victor #33 x1.2), moosepi (victor #34 x1.1), ldkAnTi (victor #35) |
-| 935 | 6.09 | Tsukuyomi — Hana ni Ame o, Kimi ni Uta o [Collab Extra] | Marquez (verified), creeperXP (victor #1), v4lt3r5 (victor #2) |
-| 936 | 6.09 | Yousei Teikoku — last moment [yami] | Rekoe (verified x1.2), wali (victor #1), MadLad (victor #2), moyamoyano_sa (victor #3 x1.3), vrnl (victor #4), vdc (victor #5 x1.1), ptisane (victor #6 x1.2), [Lucky] (victor #7), badplayer817 (victor #8 x1.2), I love Emilia (victor #9 x1.1), Lavalal (victor #10 x1.2), Foxy (victor #11), Gonito (victor #12 x1.1), Mijii (victor #13 x1.1), Razekon (victor #14 x1.1), erothique (victor #15 x1.1), yvnk3z (victor #16), paprunia (victor #17), MwaCestTom (victor #18), Wez (victor #19), lumana (victor #20 x1.3), Prophet (victor #21 x1.2), Bubon_ (victor #22), Gatea (victor #23), RavxaL (victor #24), kaver (victor #25 x1.2), xarrian (victor #26 x1.3), H2Key (victor #27 x1.1), KamilStoch (victor #28), MRrek (victor #29 x1.3), TinyPark (victor #30 x1.1), shavit (victor #31 x1.1), bocchicookie (victor #32 x1.1), jaren damian (victor #33), J1x (victor #34 x1.3), Yelocp (victor #35 x1.2), chaotic_turtle (victor #36), hadotan (victor #37) |
-| 937 | 6.09 | nao — Toaru Shoukoku no Ohimesama ga... [Ohimesama's Extreme] | La Valse (verified x1.2), Ahmnesia (victor #1 x1.1), Sheba (victor #2 x1.2), Rizer (victor #3 x1.1), Spork Lover (victor #4 x1.1), Chi ki (victor #5 x1.1), puppy (victor #6 x1.3), Crystal (victor #7 x1.3), Leiv (victor #8 x1.3), Rekens (victor #9 x1.3), intenseGoat (victor #10 x1.3), [ Larssen ] (victor #11 x1.3), Drox (victor #12 x1.3), Area (victor #13 x1.3), Ideal (victor #14 x1.3), Crazy_RU (victor #15 x1.1), Hakui Koyori (victor #16 x1.3), Razei (victor #17 x1.1), Kraggi (victor #18 x1.3), SaintSFT (victor #19 x1.1), Mumble (victor #20 x1.3), Viveliam (victor #21 x1.3), AstroFP (victor #22 x1.1), bocchicookie (victor #23 x1.1), RYPSON (victor #24 x1.2), Lunacy_ (victor #25 x1.1), -esfuerzo- (victor #26 x1.3), player_69 (victor #27 x1.1), Lounari (victor #28 x1.3), Koksuh (victor #29 x1.3), Niali (victor #30 x1.3), val0108 (victor #31 x1.3), 1v9 (victor #32 x1.1), Hallsu (victor #33 x1.1), Oguri Cap (victor #34 x1.1), Zhamso (victor #35 x1.1), Harumiii (victor #36 x1.1), NO37 (victor #37 x1.1), cancer patient (victor #38 x1.1), ChocoPafe (victor #39 x1.1), RESU (victor #40 x1.3), 12Lizak (victor #41 x1.3), KaPPaStorm (victor #42 x1.1), Bread_Instead (victor #43 x1.1), aokana (victor #44 x1.3), 9iq (victor #45 x1.3) |
-| 938 | 6.09 | umi — En'o no Rasen [Vengeance] | EEEEEEEEEEEEEEE (verified), Wez (victor #1), Hakumo Shiro (victor #2), Duskyui (victor #3 x1.1), Liloisse (victor #4), OsuSven (victor #5), joeshiesty (victor #6), Skymin (victor #7), BurninLight (victor #8), Trail Mix (victor #9 x1.3), kottEy (victor #10), up44 (victor #11), Maklovitz (victor #12), doman (victor #13), CoLouRed GlaZeE (victor #14), Garden (victor #15), Rabb (victor #16), Dip (victor #17), DeathHydra (victor #18), badplayer817 (victor #19), Tommy315 (victor #20 x1.1), Yazora (victor #21), Rlsc (victor #22) |
-| 939 | 6.09 | Primastella — Koigokoro [Expert] | Furina- (verified x1.1), A21 (victor #1 x1.3), Ween wao (victor #2), AlmightyDoor (victor #3 x1.1), Venpris (victor #4 x1.1), xidorn (victor #5 x1.1), [GS]Teo (victor #6 x1.1), MemeMasters (victor #7), vernonlim (victor #8), tones (victor #9 x1.1), VI VII (victor #10 x1.1), waste- (victor #11), mintfantome fan (victor #12 x1.1), quaternary (victor #13), septembre-02 (victor #14 x1.1), Akira (victor #15), parlophone (victor #16 x1.3), Barometz (victor #17 x1.1), pregnant (victor #18), Jayyhk (victor #19), kuuti (victor #20), Miori Celesta (victor #21 x1.1), itay (victor #22), wumalu (victor #23), 359 (victor #24), Uchirrod (victor #25 x1.1), onetabby (victor #26 x1.1), VoltronnINVERSO (victor #27), KRZY (victor #28 x1.2), wtfitshard (victor #29), hivno (victor #30 x1.1), Sabakan (victor #31 x1.1), fuyukiS (victor #32), Dragon20942 (victor #33 x1.1), JackPaX (victor #34 x1.3), Zkyler (victor #35), blobnom (victor #36 x1.1), lolol235 (victor #37), Zenith (victor #38 x1.1), lilybannanas9 (victor #39 x1.1), Delete (victor #40 x1.2) |
-| 940 | 6.09 | kors k — smooooch -Akiba Koubou mix- / Remixed by DJ Command [jounzan's another] | Dsan (verified x1.2), Cornfield (victor #1) |
-| 941 | 6.09 | ASCA — Nisemono no Koi ni Sayounara with Wakeshima Kanon [Usotsuki] | Saymel (verified), yeou_ (victor #1 x1.1), believer_i (victor #2), Reimu- (victor #3 x1.1), Duskyui (victor #4 x1.1), Sekiz (victor #5 x1.1), Entarkanio (victor #6 x1.1), Nighter47 (victor #7), Wispy (victor #8 x1.1), Aka12 (victor #9 x1.1), GSBlank (victor #10), -Lookz- (victor #11), Maklovitz (victor #12), Riquiria (victor #13 x1.1), Recia (victor #14 x1.3), Rimi (victor #15), headphone (victor #16), Prade (victor #17 x1.1), zzzbored (victor #18 x1.2), up44 (victor #19), Alone (victor #20 x1.1), Jairod (victor #21), z0mbir (victor #22), Cors (victor #23), Min (victor #24), perich (victor #25), Beleth (victor #26), zaverk (victor #27), EEEEEEEEEEEEEEE (victor #28), Arakii (victor #29), Bouquetdor (victor #30 x1.1), A21 (victor #31 x1.3), badplayer817 (victor #32), regzi (victor #33), Aizu- (victor #34 x1.1), Vlauz (victor #35 x1.1), Sturvos (victor #36), WiMpN (victor #37), Flask (victor #38), kuzu222 (victor #39 x1.1), Tina (victor #40) |
-| 942 | 6.09 | BiSH — PAiNT it BLACK (TV Size) [NEVO'S ASPIRATION] | YMD (verified x1.3), RESU (victor #1 x1.3), MALISZEWSKI (victor #2 x1.3), Kohyo (victor #3 x1.3), Rasukiii (victor #4 x1.3), MieszkoW (victor #5 x1.3), Fixr (victor #6 x1.3), ReQu1337 (victor #7 x1.3), Davidozzo (victor #8 x1.3), Chheng (victor #9 x1.3), K22 (victor #10 x1.2), Huskiboi7 (victor #11 x1.3), Kyaringan (victor #12 x1.3), Redap (victor #13 x1.3), Dumb_Rat (victor #14 x1.2), y0c (victor #15 x1.3), GodRoPoNiKa (victor #16 x1.2), SanyaVsunya (victor #17 x1.3), Piromuti (victor #18 x1.3), meeb (victor #19 x1.2), marty916 (victor #20 x1.3), Grin (victor #21 x1.3), Osage-chan (victor #22 x1.2), J1x (victor #23 x1.2), KNa- (victor #24 x1.2), hsk_z (victor #25 x1.3), mrow (victor #26 x1.3), KyZzo (victor #27 x1.3), Disposable (victor #28 x1.3), AgentKree (victor #29 x1.3), northsign (victor #30 x1.2), X_Danilka_X (victor #31 x1.3), Spinesnight (victor #32 x1.3), nayshi (victor #33 x1.3), kirei_ (victor #34 x1.3), Synalic (victor #35 x1.3), RAFUNA (victor #36 x1.3), Zappynater (victor #37 x1.2), OneApplause (victor #38 x1.3), eve enthusiast (victor #39 x1.2), wali (victor #40 x1.3), lilybannanas9 (victor #41 x1.1) |
-| 943 | 6.09 | Inori Minase — Heart no Iro [Colorful] | toybot (verified x1.1), Shiho desu (victor #1 x1.3), kokiton (victor #2 x1.3), Crystal (victor #3 x1.2), lolol235 (victor #4 x1.2), Garden (victor #5 x1.2), [ baka 3b ] (victor #6 x1.3), Nezzar (victor #7 x1.2), Dsan (victor #8 x1.2), Ariazi (victor #9 x1.2), gusrua123 (victor #10 x1.3), Explosive (victor #11 x1.2), Hunxin (victor #12 x1.2), _Shield (victor #13 x1.2), NeNe_GoShyuJiN (victor #14 x1.1), My Angel Anzu (victor #15 x1.2), Rizer (victor #16 x1.2), MyAngelMiku (victor #17 x1.2), Shizaki Kanon (victor #18 x1.2), SKY9487 (victor #19 x1.3), _kola (victor #20 x1.3), captin1 (victor #21 x1.1), okapi (victor #22 x1.1), Zpinxx (victor #23 x1.2), Lewiz (victor #24 x1.1), krh (victor #25 x1.1), GSBlank (victor #26 x1.2), ChiefCFL (victor #27 x1.1), Homutan (victor #28 x1.3), Sekiz (victor #29 x1.1), Chickenka (victor #30 x1.3), zzzbored (victor #31 x1.2), Sn34Ky_ (victor #32 x1.3), imissher (victor #33 x1.3), CrimsonDonger (victor #34 x1.3), chocomint (victor #35 x1.1), pepe996 (victor #36 x1.3), manosaba (victor #37 x1.1), chocolate puffs (victor #38 x1.1), Misono MikaXD (victor #39 x1.3), Azvameth (victor #40 x1.1), Joon_ (victor #41 x1.3), Dinh (victor #42 x1.2), P r a h (victor #43 x1.2), Ahrilngmalakas (victor #44 x1.2), Shibuya Kanon (victor #45 x1.1), [Steven] (victor #46 x1.2), Alcadia (victor #47 x1.3) |
-| 944 | 6.09 | Kano — Souzou Forest [Summer] | MadLad (verified), Harumiii (victor #1 x1.1), Ninyaya (victor #2 x1.1), Amnesia Haze (victor #3), Homutan (victor #4 x1.3), live happily (victor #5), Arakii (victor #6), [Akemi Homura] (victor #7 x1.1), ParnKrub (victor #8), RainbowCatTW (victor #9 x1.1), Arithmophobie (victor #10), Massimo99 (victor #11 x1.3), Rizer (victor #12 x1.3), GGBY (victor #13), WiMpN (victor #14), Cokirius (victor #15), I love Emilia (victor #16 x1.1), Foxy (victor #17), Deleted_User401 (victor #18 x1.1), Furistic (victor #19), pepe996 (victor #20 x1.3), Gunnhildr (victor #21), yihn (victor #22), ayenull (victor #23 x1.1), Dayvudd (victor #24 x1.1), hawnig (victor #25 x1.1), aiyu (victor #26), Sapph (victor #27), badfranky- (victor #28 x1.1), Maklovitz (victor #29 x1.1), Flashback9 (victor #30 x1.1), Restroom (victor #31), silly me (victor #32 x1.3), Kudou Chitose (victor #33 x1.1), aiyern (victor #34), pelsta (victor #35 x1.1), -Romantic- (victor #36 x1.1), greenyoshiyt (victor #37), x1999- (victor #38), oTwinkle (victor #39 x1.3), Kano Mahoro (victor #40), gororo_o (victor #41 x1.3), xarrian (victor #42), Wez (victor #43) |
-| 945 | 6.09 | iMarine (CV: Uchida Aya) — Dive to Blue (Cut Ver.) [Fycho's Extra] | [Karcher] (verified x1.3), NeruNeru (victor #1 x1.2), H i S a G i (victor #2 x1.2), wamu (victor #3 x1.3), PeteX (victor #4 x1.2), Ququlu (victor #5 x1.1), Duskyui (victor #6 x1.1), -Spartan (victor #7 x1.1), EZDT (victor #8 x1.1), [Lucky] (victor #9), elsi (victor #10 x1.2), Bouquetdor (victor #11 x1.1), Garden (victor #12), Worsl (victor #13 x1.1), Pixelz (victor #14 x1.2), Usumachi (victor #15 x1.1), GLBETA (victor #16), wessel_osu2 (victor #17), BoxTrox (victor #18 x1.1), kallax (victor #19), Hare_ (victor #20 x1.3), Furamun (victor #21 x1.2), up44 (victor #22), Petit (victor #23 x1.3), - Alice (victor #24), Kafuu Chino (victor #25 x1.3), yimi (victor #26), DazzLE_Wind (victor #27 x1.1), makarupa (victor #28), Kana (victor #29), THE GOAT (victor #30 x1.1), SkunkPunk (victor #31 x1.3), Akuuuuuukin (victor #32), Atri - (victor #33 x1.2), RESU (victor #34 x1.1), mcy4 (victor #35 x1.1), M4X_ (victor #36), Bokamin (victor #37), Vortecs (victor #38), Ice Angel (victor #39 x1.1), shadevr (victor #40 x1.1), Paskuin (victor #41), Darkxide (victor #42 x1.1), Chilluno (victor #43), CakeStuff (victor #44), xolostyak1337 (victor #45), MACJIEHbIU DUMA (victor #46 x1.1), chata- (victor #47), -Reich- (victor #48), zhuzhu19 (victor #49 x1.1) |
-| 946 | 6.09 | Shione Kitsune — <header> [<expert>] | Strinova (verified x1.1), yencis (victor #1), icetones (victor #2 x1.3), stupid dog (victor #3 x1.1), ozbert (victor #4), 47w47 (victor #5), arctice (victor #6 x1.3), CSTVN (victor #7), shortkid27 (victor #8 x1.1), BTG4 (victor #9 x1.3), NoWifi (victor #10), the woke left (victor #11 x1.1), WolfBoi (victor #12), brandwagen (victor #13 x1.1), Lucas1 (victor #14 x1.3), my fault team (victor #15), G4rdevoir (victor #16 x1.2) |
-| 947 | 6.08 | BLUE ENCOUNT — Polaris (Cut Ver.) [+Ultra] | chezbananas (verified x1.1), Blue-Fox (victor #1 x1.3), Rizer (victor #2 x1.3), - Kataomoi - (victor #3 x1.3), Toumei Dragon (victor #4 x1.3), theez (victor #5 x1.3), Timowoof (victor #6 x1.3), marwin (victor #7 x1.3), sha1k (victor #8 x1.1), Spritzer (victor #9 x1.1), Fixr (victor #10 x1.1), Trail Mix (victor #11 x1.3), [Juan] (victor #12 x1.3), flyingbeagle (victor #13 x1.3), Elena- (victor #14 x1.2), 6_q (victor #15 x1.1), doman (victor #16 x1.3), 5joshi (victor #17 x1.3), Audiosurfer (victor #18 x1.2), play melty (victor #19 x1.1), Yetiga (victor #20 x1.2), KyZzo (victor #21 x1.3), M A M I (victor #22 x1.1), Lazygantengz (victor #23 x1.3), Serra (victor #24 x1.1), BossPlays (victor #25 x1.1), Alone (victor #26 x1.1), DarkScrap (victor #27 x1.1), wreket (victor #28 x1.2), Borne (victor #29 x1.1), Slizzer (victor #30 x1.3), Phledgematic (victor #31 x1.3), Mentalol (victor #32 x1.3), Alue (victor #33 x1.3), Impowster (victor #34 x1.3), Vall (victor #35 x1.3), nutel (victor #36 x1.2), Syga (victor #37 x1.3), Frogsi (victor #38 x1.3), FDX (victor #39 x1.3), LaZyAzN (victor #40 x1.3), Voomen-_- (victor #41 x1.1), Jaguar (victor #42 x1.3), Misagi (victor #43 x1.3), Emerald Ages (victor #44 x1.1), MyAngelBoshyMan (victor #45 x1.3), minus (victor #46 x1.2) |
-| 948 | 6.08 | HoneyWorks feat. GUMI — Hatsukoi no Ehon [Vert's Extra] | HydeManRs (verified), Deleted_User401 (victor #1), Cao Tien Minh (victor #2), Virgo (victor #3), RESU (victor #4 x1.1), badplayer817 (victor #5), Hooni (victor #6), Sirek (victor #7 x1.1), Vizu (victor #8), everstagnating (victor #9 x1.2), sangmin0599 (victor #10 x1.3), Hachikuji Mayoi (victor #11), Kekai (victor #12), TUYU (victor #13 x1.3), misha awa (victor #14 x1.3), chungis (victor #15), fuyukiS (victor #16), DioShock (victor #17), Stealer-kun (victor #18 x1.1), JackPaX (victor #19), Sharqosity (victor #20 x1.1), Maklovitz (victor #21 x1.1), Prophet (victor #22 x1.2), perich (victor #23), Basherman (victor #24 x1.1), krb (victor #25 x1.1), Orangejuice (victor #26), Evangelion_guy (victor #27), frame lag (victor #28 x1.2), Izumi Hiyori (victor #29 x1.1), MiraiMoe (victor #30 x1.3), site0121 (victor #31 x1.3), Moneris (victor #32), ayazato (victor #33), I love Emilia (victor #34 x1.1), dyfivhdjvsibso (victor #35 x1.1), Restroom (victor #36), MrPotato (victor #37 x1.1), Snowio (victor #38 x1.3), Qualiqola (victor #39) |
-| 949 | 6.08 | Jun Kuroda + AAAA — Ultimate Fate [The Cube's Another] | Jayyhk (verified), Evamare (victor #1), Doomsday (victor #2), _Shield (victor #3), Name94 (victor #4), Woey (victor #5 x1.1), Epiphany (victor #6 x1.3), Dsan (victor #7) |
-| 950 | 6.08 | BUTAOTOME — Kyouen [Extra Stage] | sxl (verified x1.1), Garch (victor #1 x1.3), Wilchq (victor #2 x1.1), sriracha rice (victor #3 x1.3), DazzLE_Wind (victor #4 x1.1), Ween wao (victor #5 x1.1), Tanaka Hime (victor #6 x1.2), Spinesnight (victor #7 x1.1), Welter (victor #8 x1.3), Dailycare (victor #9 x1.1), garab1k (victor #10 x1.1), NO37 (victor #11 x1.1), Hardstuck 2 (victor #12 x1.1), Satellite (victor #13 x1.1), Cheesy (victor #14 x1.1), veiXyn (victor #15 x1.1), - Koshiin - (victor #16 x1.1), Varato (victor #17 x1.1), Trigonoculus (victor #18 x1.1), Cris- (victor #19 x1.1), kotomori_ (victor #20 x1.1), Chickenka (victor #21 x1.3), Kantai (victor #22 x1.1), 4k110sh1 (victor #23 x1.3), bgm16 (victor #24 x1.2), paradaisu (victor #25 x1.2), ozy (victor #26 x1.2), YuiYui (victor #27 x1.1), HaiiroHanekawa (victor #28 x1.1), MALISZEWSKI (victor #29 x1.3), IDan24 (victor #30 x1.1), CrimsonDonger (victor #31 x1.3), tung (victor #32 x1.1), Chicony (victor #33 x1.3), [ RoneKu ] (victor #34 x1.1) |
-| 951 | 6.08 | Nakamura Meiko — Core of Spark [Scintillation] | devilzhy (verified), Eevert (victor #1 x1.1), Kingling (victor #2), Chocombo (victor #3), NichoIas (victor #4 x1.1), Eirra (victor #5), Squeezie (victor #6), Wez (victor #7) |
-| 952 | 6.08 | hololive IDOL PROJECT — Kirameki Rider* [Shining Stars] | Lancien (verified x1.3), Rizer (victor #1 x1.3), Deppyforce (victor #2 x1.3), TrickMirror (victor #3 x1.1), wick (victor #4 x1.3), gusrua123 (victor #5 x1.3), yorumi (victor #6 x1.1), little Agile (victor #7 x1.1), Sagisawa Arisa (victor #8 x1.1), Hsin (victor #9 x1.2), Xyloz (victor #10 x1.3), Raby (victor #11 x1.1), Furina- (victor #12 x1.1), Fortuner (victor #13 x1.2), Qetto (victor #14 x1.3), nyrino (victor #15 x1.1), ChristieBell (victor #16 x1.3), Amasetic (victor #17 x1.2), Tosen Jordan (victor #18 x1.3), Recia (victor #19 x1.3), Tanaka Hime (victor #20 x1.2), Koob (victor #21 x1.1), dark on osu (victor #22 x1.3), valentDawn (victor #23 x1.1), Wilchq (victor #24 x1.1), dit (victor #25 x1.1), Shiho desu (victor #26 x1.3), ericqdog (victor #27 x1.1), Vandabe (victor #28 x1.3), Headdesking1 (victor #29 x1.3), SynchroHD (victor #30 x1.2), Cmajor7 (victor #31 x1.1), BadAimBoi (victor #32 x1.2), Stealer-kun (victor #33 x1.1), Lewiz (victor #34 x1.1), Ren-kun (victor #35 x1.1), nomod enjoyer (victor #36 x1.2), AuroraPhasmata (victor #37 x1.1), Petit (victor #38 x1.3), FlatPaper (victor #39 x1.2), Kudou Chitose (victor #40 x1.1), Alcadia (victor #41 x1.3) |
-| 953 | 6.08 | Zekk — D4NCE [Extra] | [ Nano ] (verified), Rlsc (victor #1), SadnessWillSear (victor #2), taku (victor #3), rinkon (victor #4), ddm (victor #5 x1.1), Prophet (victor #6), gusrua123 (victor #7 x1.1), larox Back2Form (victor #8), Fuma (victor #9), Furina- (victor #10), bananaman533 (victor #11), Wispy (victor #12), cmayN (victor #13), P r a h (victor #14), ARTIZIA (victor #15), Alleus (victor #16), hidden on osu (victor #17), WiMpN (victor #18), ZenithFlare (victor #19), up44 (victor #20) |
-| 954 | 6.08 | MY FIRST STORY — Smash Out!! [Slayed's Expert] | kafaN (verified x1.3), Rizer (victor #1 x1.3), [ AeonLust ] (victor #2 x1.3), benjacala (victor #3 x1.3), Stoof (victor #4 x1.3), Avenging_Goose (victor #5 x1.3), r0ck (victor #6 x1.3), ChristieBell (victor #7 x1.3), xaxreid (victor #8 x1.3), Recia (victor #9 x1.3), Tim Scam (victor #10 x1.3), Asion (victor #11 x1.3), 4mpy (victor #12 x1.3), Wilchq (victor #13 x1.3), gilmat (victor #14 x1.3), dasdwqdf (victor #15 x1.3), Dylson (victor #16 x1.3), kazamabc (victor #17 x1.3), mrekk114514 (victor #18 x1.3), Firebool (victor #19 x1.3), SlimeDrippy (victor #20 x1.3), Juhmall (victor #21 x1.3), Lexion (victor #22 x1.3), Eldera (victor #23 x1.3), SkunkPunk (victor #24 x1.3), -Electro- (victor #25 x1.3), Coreanmaluco (victor #26 x1.3), Koltay (victor #27 x1.3), [ Mystic ] (victor #28 x1.3), sk0 (victor #29 x1.3), gerom (victor #30 x1.3), Ceja (victor #31 x1.3), ReaL motion (victor #32 x1.3), sut_son (victor #33 x1.3), Big Z (victor #34 x1.3), Yellowl (victor #35 x1.3), IonJ (victor #36 x1.3), kodama (victor #37 x1.3), Alone (victor #38 x1.3), KyZzo (victor #39 x1.3), nekz (victor #40 x1.3), Jeans (victor #41 x1.3), Aver (victor #42 x1.3), kirby mix (victor #43 x1.3), SadnessWillSear (victor #44 x1.3), Lilily (victor #45 x1.3), Rafugapu (victor #46 x1.3), Djulus (victor #47 x1.3) |
-| 955 | 6.08 | ParagonX9 — Polar 240 [Tylerderp's Extra] | MarkoXDDD (verified x1.3), LoonW (victor #1 x1.3), tales (victor #2 x1.3), Fly777 (victor #3 x1.3), swake (victor #4 x1.3), Spotcicle (victor #5 x1.3), silverfishy (victor #6 x1.3), Dufi (victor #7 x1.3) |
-| 956 | 6.08 | Two Steps From Hell — Invincible [Extreme] | Rustyy (verified x1.3), Desumond (victor #1 x1.1), Duskyui (victor #2 x1.1), Worne (victor #3 x1.3), IMM0 (victor #4 x1.1), FreytagMorgan (victor #5 x1.1), idontlikecats (victor #6 x1.1), wavezz (victor #7 x1.2), Leftie (victor #8 x1.1), Brownsugar (victor #9 x1.1), tcmsmurf (victor #10 x1.1), Topoi (victor #11 x1.1), Rekinaja (victor #12 x1.1), Pokentos (victor #13 x1.1), owoKouoo (victor #14 x1.1), CeilingWaffle (victor #15 x1.3), chengEn-_- (victor #16 x1.1), 300pp (victor #17 x1.1), krio (victor #18 x1.1), Cl4wZ (victor #19 x1.1), cookiekiller100 (victor #20 x1.1), Denk (victor #21 x1.2), Nagi Seishiro (victor #22 x1.1), Alevari (victor #23 x1.3), karate (victor #24 x1.1), sxl (victor #25 x1.1), silly me (victor #26 x1.3), DaHuJka (victor #27 x1.2), girls hugging (victor #28 x1.1), Zigzy (victor #29 x1.3), akin123 (victor #30 x1.3), HawkWing (victor #31 x1.1), AstroFP (victor #32 x1.3), AMERIKA_SOSAT (victor #33 x1.1), Ang1l (victor #34 x1.3), Zoopasaurus (victor #35 x1.2), Kabonkers (victor #36 x1.1), Poyo (victor #37 x1.1), Arakii (victor #38), Moonlit111 (victor #39 x1.1), Mori Calliope (victor #40 x1.1), Hallsu (victor #41 x1.1) |
-| 957 | 6.08 | Cranky — Amanojaku [Expert] | Woofel (verified), -Machine- (victor #1 x1.1), Omgforz (victor #2), Woey (victor #3 x1.1), elsi (victor #4), Surpy (victor #5), Rayzent (victor #6), Markrum (victor #7 x1.1), Barometz (victor #8 x1.1), Timowoof (victor #9), Thundur (victor #10 x1.1), Carbone (victor #11 x1.1), Garden (victor #12), ThePooN (victor #13 x1.1), FLAVEN (victor #14), Sampo (victor #15), DJ EBAN (victor #16 x1.2), Ariu (victor #17), cezgru (victor #18 x1.1), Karuna (victor #19), [Romanos] (victor #20), HonourBound (victor #21), Rucker (victor #22), Mastasz (victor #23), DJ YOSHITAKA (victor #24), argweid (victor #25), Kaenoko (victor #26), Regou (victor #27), Willy (victor #28), Viveliam (victor #29), Furina- (victor #30), Suicune3 (victor #31 x1.1), waste- (victor #32), yip (victor #33), striFE36 (victor #34), krh (victor #35 x1.1), septembre-02 (victor #36 x1.3), Kingling (victor #37 x1.3), Leasurex (victor #38), Sirek (victor #39 x1.1), Emerald Ages (victor #40 x1.1), RAGINGDASHIEje (victor #41 x1.1) |
-| 958 | 6.08 | Never Dull — Gypsy In My Mind (Disco Rave Edit 2022) (Sped Up & Cut Ver.) [geiboi77's HI-SPEED EXTRA] | MyAngelVerxina (verified x1.3), stupid dog (victor #1 x1.1), Crystal (victor #2 x1.1), setoh_ (victor #3 x1.1), G G G G G (victor #4), RafaMat (victor #5 x1.3), effyl (victor #6), nwd (victor #7), MALISZEWSKI (victor #8 x1.3), an3 (victor #9), octik (victor #10), NO37 (victor #11 x1.1), Lantis (victor #12 x1.3), Stinkster (victor #13), ylitkas (victor #14), EEEEEEEEEEEEEEE (victor #15), - Alice (victor #16), GLICKSICK (victor #17), self[harm]ony (victor #18), RageMuffin (victor #19 x1.1), Sk8ter (victor #20), Jageko (victor #21 x1.3), -Spartan (victor #22 x1.3), klappy1 (victor #23 x1.3), lunarleaf (victor #24 x1.3), Chicony (victor #25 x1.2), Ralmbry (victor #26 x1.1), DzashikiVarashi (victor #27 x1.3), PreDexine (victor #28), snile (victor #29 x1.1), mochu24 (victor #30 x1.3), Pioter00000 (victor #31 x1.1), kris on osu (victor #32 x1.1), jahkon (victor #33), Spotify (victor #34), suenzy (victor #35 x1.3), PineFugger (victor #36 x1.3), ouffrobi (victor #37 x1.2), Wavewy (victor #38), [ Nano ] (victor #39 x1.1), Tymoteusz (victor #40), p1tich (victor #41), Vordi (victor #42 x1.2), povar (victor #43 x1.2), dyfivhdjvsibso (victor #44 x1.1), claux (victor #45 x1.3) |
-| 959 | 6.08 | Kawasaki Sakura (CV: Kanno Mai) — Mou Ii yo [song for you] | Amnesia Haze (verified), Selaph (victor #1 x1.3), badplayer817 (victor #2), kottEy (victor #3), Jossfr (victor #4), Sirek (victor #5), Naoiss (victor #6), amotrioxe (victor #7), UniserverCommon (victor #8), Sctoor (victor #9), dnomyar (victor #10 x1.1), DDBOT (victor #11), Ma Yuyu (victor #12), Arakii (victor #13), Spaek (victor #14 x1.1), Dragonsalt (victor #15), Leria (victor #16 x1.1), skyarc28 (victor #17), LarkuR (victor #18), I Am Atomic (victor #19), j6mafia (victor #20), Georgee (victor #21), Tidsoptimisten (victor #22), ivaks (victor #23), ThunderSnake05 (victor #24), Mlle Kelly (victor #25), Armosse (victor #26), tayeon (victor #27 x1.1), ferrero rocher (victor #28), Stanvord (victor #29), My Angel Nimi (victor #30), zKuhn (victor #31), Cuasou (victor #32), Roco Handa (victor #33), Chromatic (victor #34), -Shiku (victor #35), sungai tambang (victor #36), lennidary (victor #37), MadLad (victor #38), Avolucian (victor #39 x1.1), Spinesnight (victor #40 x1.1) |
-| 960 | 6.08 | Unlucky Morpheus — BPM210 no Shanghai Alice (Instrumental) [KILLIAN'S EXPERT] | GLASSY (verified x1.3), 1v9 (victor #1 x1.3), Laron (victor #2 x1.3), Spirito (victor #3 x1.3), Aus (victor #4 x1.3), Oguri Cap (victor #5 x1.3), Synalic (victor #6 x1.3), Neuling1842 (victor #7 x1.2), LLIaBKa (victor #8 x1.3), Rizer (victor #9 x1.3), thaibuy (victor #10 x1.3), Fexicon (victor #11 x1.3), Mizly (victor #12 x1.3), aeros (victor #13 x1.3), Cityyy (victor #14 x1.3), tRas0na (victor #15 x1.3), -Yoshika (victor #16 x1.3), Ndrea (victor #17 x1.3), [-Pure Ruby-] (victor #18 x1.3), DecayedNMN (victor #19 x1.3), PoMAH nuBoBAPoB (victor #20 x1.3), justicedude (victor #21 x1.3), site0121 (victor #22 x1.3), ozy (victor #23 x1.3), MountViper (victor #24 x1.3), - Warzone - (victor #25 x1.3), -BruTus (victor #26 x1.3), Sploid (victor #27 x1.3), Hydregon (victor #28 x1.3), maxhifi (victor #29 x1.3), [ K C E ] (victor #30 x1.3), Guyan (victor #31 x1.3), OneShotFox (victor #32 x1.3), Mason-_- (victor #33 x1.3), Storm_AT (victor #34 x1.3) |
-| 961 | 6.08 | Shinkai Masayo — Re:Create [Creators] | Sagisawa Arisa (verified x1.1), pizdunzaebal (victor #1 x1.3), Alfrah (victor #2 x1.3), misha awa (victor #3 x1.1), NeruNeru (victor #4 x1.2), puppy (victor #5 x1.3), Tzero (victor #6 x1.3), Lewiz (victor #7 x1.3), Kafuu Chino (victor #8 x1.1), little Agile (victor #9 x1.1), A N T O N I O (victor #10 x1.1), mint breeze (victor #11 x1.1), Kevelia (victor #12 x1.2), Shigeru22 (victor #13 x1.3), _Violence (victor #14 x1.3), Spinesnight (victor #15 x1.3), Atri - (victor #16 x1.2), SKaiBlue (victor #17 x1.3), SeeL (victor #18 x1.3), Maklovitz (victor #19 x1.3), Belfast (victor #20 x1.3), Rizer (victor #21 x1.3), Linears (victor #22 x1.3), Kuzuha (victor #23 x1.2), Deppyforce (victor #24 x1.3), Daitaku Helios (victor #25 x1.3), wamu (victor #26 x1.3), y0c (victor #27 x1.3), Chi ki (victor #28 x1.1), Benzi_LZK (victor #29 x1.3), Smarteyy (victor #30 x1.2), atsukow (victor #31 x1.3), Yurino Ayumi (victor #32 x1.3), -Burn- (victor #33 x1.3), Joon_ (victor #34 x1.3), Foussilin (victor #35 x1.3), hide (victor #36 x1.1), GSBlank (victor #37 x1.3), asdfghjkl (victor #38 x1.3), IasiS (victor #39 x1.3), Tommy315 (victor #40 x1.1), Ninyaya (victor #41 x1.1), Threegs (victor #42 x1.3), BobrowyDealer (victor #43 x1.1) |
-| 962 | 6.08 | Ironmouse & Camellia — Waifu Jam (osu! edit) [Rozemyne's Extra] | Rozemyne (verified x1.3), EZDT (victor #1 x1.1), overdrive (victor #2 x1.1), iPhong (victor #3 x1.1), -Cyno (victor #4 x1.3), BlackTexture (victor #5 x1.1), WiMpN (victor #6), Duskyui (victor #7 x1.1), Stormur (victor #8 x1.1), 9mahiru (victor #9 x1.3), Fleh (victor #10 x1.2), lefrutit228 (victor #11 x1.3), Woey (victor #12 x1.3), Reds (victor #13 x1.1), nwd (victor #14 x1.3), eddy (victor #15 x1.3), icetones (victor #16 x1.3), OnlyJacob (victor #17 x1.3), Kathalshame (victor #18 x1.3), Silent Rock (victor #19 x1.3), Evernight (victor #20 x1.2), haga1115 (victor #21 x1.3), Doomsday (victor #22), Mela Achichi (victor #23 x1.3), arctice (victor #24 x1.1), Aheo (victor #25 x1.3), Lilily (victor #26 x1.3), John ethken (victor #27 x1.3), wamu (victor #28 x1.3), USA-KEAK (victor #29), free cookies (victor #30 x1.1), dnomyar (victor #31 x1.1), Zureii (victor #32), Potenchill (victor #33 x1.2), varpihovsky (victor #34 x1.2), legendyeay (victor #35), DAZQ (victor #36), neophobia (victor #37 x1.1), manosaba (victor #38 x1.1), [ G h o s t ] (victor #39 x1.3), Zaibetsu (victor #40 x1.1), i suck at osu (victor #41 x1.1), SurvivorX4 (victor #42), AR8 (victor #43 x1.1), oTwinkle (victor #44), In the future (victor #45 x1.1), Delchoran (victor #46 x1.1) |
-| 963 | 6.08 | P4koo — Feelings of fake (feat. Tsuyuri Karin) [eINess' Extra] | - Kataomoi - (verified x1.3), rinkon (victor #1 x1.2), teashoe (victor #2 x1.1), Duskyui (victor #3 x1.1), Coreanmaluco (victor #4 x1.1), Fuma (victor #5 x1.1), LoidKun (victor #6 x1.1), domplayer (victor #7 x1.3), thaibuy (victor #8 x1.3), iMinimal (victor #9 x1.3), terry5344 (victor #10 x1.1), Teirin (victor #11 x1.1), vitoco (victor #12 x1.1), Dracu876 (victor #13 x1.3), Jloon (victor #14 x1.2), Ween wao (victor #15 x1.1), aevin (victor #16 x1.3), Thirty30 (victor #17 x1.1), _kaie (victor #18 x1.1), Spektre (victor #19 x1.1), theez (victor #20 x1.3), sxl (victor #21 x1.1), Chal (victor #22 x1.3), badfranky- (victor #23 x1.1), -Kameliy- (victor #24 x1.1), roq (victor #25 x1.2), Arue (victor #26 x1.3), Crazy_RU (victor #27 x1.1), chantat (victor #28 x1.1), Cielo Day (victor #29 x1.1), [MG]Lunar (victor #30 x1.3), Winter Empress (victor #31 x1.2), Yellowl (victor #32 x1.3), TheDarkness15 (victor #33 x1.1), LanWanouo (victor #34 x1.1), Zelq (victor #35 x1.2), joan flowaim (victor #36 x1.1), tiramisu (victor #37 x1.1), Oichi Nouhime (victor #38 x1.1), CrystalNugget (victor #39 x1.3), chocomint (victor #40 x1.1), Junjou (victor #41 x1.1), Zinkon (victor #42 x1.1), Arutairu (victor #43 x1.3), Nodal (victor #44 x1.3), Pezudos (victor #45 x1.3), Rizer (victor #46 x1.3), Leyley (victor #47 x1.1), vuinx (victor #48 x1.3) |
-| 964 | 6.08 | My Chemical Romance — Helena [Extreme] | MarthXT (verified x1.3), Piggey (victor #1 x1.3), NNAisle (victor #2 x1.3), puppy (victor #3 x1.3), Alumetri (victor #4 x1.3), GfMRT (victor #5 x1.3), Coreanmaluco (victor #6 x1.3), arth (victor #7 x1.3), badeu (victor #8 x1.3), kablaze (victor #9 x1.3), Sadotaku (victor #10 x1.3), Riot (victor #11 x1.3), Gasha (victor #12 x1.3), MrBooM (victor #13 x1.3), Umbre (victor #14 x1.3), Fjell (victor #15 x1.3), Maxe191 (victor #16 x1.3), Rupertion (victor #17 x1.3), marwin (victor #18 x1.3), NHarmonia (victor #19 x1.3), xootynator (victor #20 x1.3), -Lookz- (victor #21 x1.3), TutriS (victor #22 x1.3), Jason (victor #23 x1.3), im a fancy lad (victor #24 x1.3), Haadez (victor #25 x1.3), emilia (victor #26 x1.3), Gala (victor #27 x1.3), R3taliati0n (victor #28 x1.3), -Sizzle- (victor #29 x1.3), Zavarka (victor #30 x1.3), [MG]-Jugo- (victor #31 x1.3), Binninja (victor #32 x1.3), Hunteriwi (victor #33 x1.3), Daf0nz (victor #34 x1.3), csaba21123 (victor #35 x1.3), Alfrah (victor #36 x1.3), J1x (victor #37 x1.3), Stressed (victor #38 x1.3), 1v9 (victor #39 x1.3), savilju (victor #40 x1.3), Atsacity (victor #41 x1.3), flag (victor #42 x1.3), Rail (victor #43 x1.3), zoomiee (victor #44 x1.3) |
-| 965 | 6.08 | Aiobahn — resonance feat. KOCHO (KARUT Remix) [dual tone] | LouisD (verified x1.1), Ween wao (victor #1 x1.1), NO37 (victor #2 x1.1), bocchicookie (victor #3 x1.1), RAiMEi_BOTTliUM (victor #4 x1.1), A L E P H (victor #5 x1.3), maxim (victor #6 x1.3), Skyzie (victor #7), big snag (victor #8 x1.2) |
-| 966 | 6.08 | TOGENASHI TOGEARI — Emptiness and Catharsis [Memories] | mint breeze (verified x1.1), NaRiTA TaiShiN (victor #1 x1.2), pepe996 (victor #2 x1.3), -Kiichirou- (victor #3 x1.1), Arakii (victor #4), Take_Yutaka (victor #5), Atri - (victor #6 x1.2), Retixia (victor #7), YMD (victor #8 x1.3), GeneralSharkk (victor #9), Mirain (victor #10 x1.1), Netizz (victor #11 x1.2), Sirek (victor #12), wamu (victor #13 x1.3), Lunage (victor #14 x1.1), pedeko (victor #15 x1.1), lillipop (victor #16), ukasoh (victor #17 x1.1), met_0 (victor #18 x1.1), Mr C B (victor #19 x1.1), Dry_Noodle (victor #20), Zodi (victor #21), Asterlore (victor #22), Maxe191 (victor #23 x1.3), cerena (victor #24), Deleted_User401 (victor #25), Mandalorian123 (victor #26 x1.1), Vvn (victor #27), LevathiaN (victor #28), Pau (victor #29 x1.1), badplayer817 (victor #30), Niru-Desu (victor #31 x1.1), Buriaku (victor #32 x1.2), YeLing (victor #33 x1.3), KCS2 (victor #34), Miggie (victor #35 x1.1), RBDashy (victor #36 x1.1), Yomu_ (victor #37 x1.1), arm foot (victor #38 x1.1), iToxicShadow (victor #39 x1.1), Laurus (victor #40 x1.1), up44 (victor #41), Rahty (victor #42 x1.1), Jitterish (victor #43 x1.1), puffonxe (victor #44 x1.1), orca (victor #45 x1.1), Retoree (victor #46 x1.2), Meierr (victor #47 x1.1) |
-| 967 | 6.08 | Rise Against — Prayer of the Refugee [Dawn] | kablaze (verified x1.1), MouseEasy (victor #1 x1.1), Mitchi (victor #2 x1.1), Doomsday (victor #3 x1.3), Wilchq (victor #4 x1.3), GIDZ (victor #5 x1.1), Beafowl (victor #6 x1.1), Jaxfera (victor #7 x1.3), ArKeda (victor #8 x1.3), Malolat (victor #9 x1.3), Flask (victor #10 x1.3), WubWoofWolf (victor #11 x1.3), SlimeDrippy (victor #12 x1.3), Fenrir (victor #13 x1.3), badeu (victor #14 x1.3), Kix (victor #15 x1.1), ReaL motion (victor #16 x1.3), Sharfik (victor #17 x1.1), Spork Lover (victor #18 x1.3), csaba21123 (victor #19 x1.1), PAJWOJ (victor #20 x1.3), AmericanPenguin (victor #21 x1.1), Hranolka (victor #22 x1.1), Pengzy (victor #23 x1.1), Tikef (victor #24 x1.3), Kingling (victor #25 x1.3), Seat Ibiza TDI (victor #26 x1.3), Dolter (victor #27 x1.1), Victoor (victor #28 x1.3), [ScarletFang] (victor #29 x1.1), Errxr (victor #30 x1.1), Trail Mix (victor #31 x1.1), Juicy (victor #32 x1.2), Kert (victor #33 x1.2), Badewanne3 (victor #34 x1.1), brandwagen (victor #35 x1.1), Mysamine (victor #36 x1.3), SadnessWillSear (victor #37 x1.3), Nagi Seishiro (victor #38 x1.1), DerpyX_X (victor #39 x1.1), Wispy (victor #40 x1.3), Woey (victor #41 x1.3), RESU (victor #42 x1.1), BR00KLYN (victor #43 x1.1), Nitroz (victor #44 x1.3), lKepler (victor #45 x1.3), WinterPup (victor #46 x1.1) |
-| 968 | 6.08 | Melody's Echo Chamber — You Won't Be Missing That Part Of Me [Expert] | Aireu (verified x1.3), Topoi (victor #1 x1.3), Furina- (victor #2), Wispy (victor #3 x1.1), Moegi (victor #4 x1.1), POXUISTAS (victor #5), Nesnen (victor #6), lolol235 (victor #7), piklopedia (victor #8), nicki1324 (victor #9), up44 (victor #10), EliasGaming (victor #11), moonpoint (victor #12), waste- (victor #13), Lewiz (victor #14), JackPaX (victor #15 x1.1), My Angel Kyle (victor #16) |
-| 969 | 6.08 | Kon (CV: Hondo Kaede) — Deaete Yokatta [L1gHT & Rizia's Reunion] | creeperXP (verified), sui-vee (victor #1 x1.1), badplayer817 (victor #2), Wez (victor #3), _Dan (victor #4), zhuzhu19 (victor #5 x1.1), B A N K A I (victor #6), YMD (victor #7 x1.3), masiro (victor #8), Maklovitz (victor #9), Lunalight (victor #10 x1.1), adilkhan (victor #11), AlpiAz (victor #12 x1.1), pexium (victor #13 x1.1), Hoshik (victor #14 x1.1) |
-| 970 | 6.08 | aki — Clione no Akari [Flask's Extra] | _Shield (verified), Rizer (victor #1 x1.3), DazzLE_Wind (victor #2 x1.1), GfMRT (victor #3 x1.3), EEEEEEEEEEEEEEE (victor #4), badfranky- (victor #5 x1.1), Maklovitz (victor #6 x1.1), [Lucky] (victor #7), xasuma (victor #8 x1.1), ming0419 (victor #9), domplayer (victor #10 x1.2), Aizu- (victor #11 x1.1), I LOVE HONGKONG (victor #12), morix (victor #13 x1.3), DDBOT (victor #14 x1.2), Applause (victor #15 x1.1), Garden (victor #16), Ventus (victor #17), Chisayo (victor #18 x1.1), sdd2cxz (victor #19 x1.1), wukioh (victor #20 x1.2), Snow Ripple (victor #21 x1.1), bocchicookie (victor #22 x1.1), - VayKay - (victor #23 x1.2), _ Freedom _ (victor #24 x1.1), Lowfiee (victor #25 x1.1), lefray (victor #26 x1.1), Wilchq (victor #27 x1.1), FaZe_Terry (victor #28 x1.1), Caruma (victor #29), ericqdog (victor #30 x1.1), Phoimos (victor #31 x1.1), Foussilin (victor #32 x1.1), Make Music (victor #33), sh0nds (victor #34 x1.1), tiramisu (victor #35 x1.1), LethanAxeger (victor #36), perich (victor #37), okatimenko (victor #38 x1.1), Mori Calliope (victor #39 x1.1), I love Emilia (victor #40 x1.1), Geag (victor #41) |
-| 971 | 6.08 | Natsuiro Burning Love*Prim — Sore wa Hanabi no Youna Koi [IntegerTempest's Extra] | Trail Mix (verified x1.1), Cres (victor #1 x1.2), Foussilin (victor #2 x1.1), Maklovitz (victor #3 x1.1), Viveliam (victor #4 x1.3), Koide (victor #5 x1.1), Rizer (victor #6 x1.3), 5252 (victor #7 x1.2), Cheesy (victor #8 x1.1), daddywaffle (victor #9 x1.1), Klad (victor #10 x1.1), Tmunken (victor #11 x1.3), LittleBird- (victor #12 x1.1), i love manosaba (victor #13 x1.3), b0bas (victor #14 x1.3), Kamfret (victor #15 x1.1), Gwelawyr (victor #16 x1.2), darksoul1984 (victor #17 x1.1), OcklePod (victor #18 x1.1), Jet- (victor #19 x1.3), [ Erina ] (victor #20 x1.2), misha awa (victor #21 x1.1), plumerihne (victor #22 x1.3), Earnny (victor #23 x1.1), zzzbored (victor #24 x1.2), Wispy (victor #25 x1.1), Tzero (victor #26 x1.1), ChickenWings (victor #27 x1.2), arbusion (victor #28 x1.3), richp2k (victor #29 x1.1), methadone24 (victor #30 x1.1), ylitkas (victor #31 x1.2), Kaikirou (victor #32 x1.1), XopK (victor #33 x1.2), Def3nderFV (victor #34 x1.2), hubbawubba (victor #35 x1.1), Woey (victor #36 x1.1), ratcvnt_ (victor #37 x1.2), AuroraPhasmata (victor #38 x1.1), kodama (victor #39 x1.3), NewbieFirst (victor #40 x1.1), -Kamy (victor #41 x1.2), Snakeq (victor #42 x1.3) |
-| 972 | 6.08 | QWER — FAKE IDOL [FATE IDOL] | Emerald Ages (verified x1.1), Wez (victor #1), badplayer817 (victor #2), bratuha (victor #3 x1.1), Worsl (victor #4 x1.1), Ds-13- (victor #5), yodeston (victor #6 x1.3), ghostholding (victor #7 x1.1), Seox (victor #8 x1.1), Spinesnight (victor #9 x1.1), Darkxide (victor #10 x1.1), Cao Tien Minh (victor #11), NYASH (victor #12 x1.1), Excitedlord (victor #13), banhmi (victor #14 x1.1) |
-| 973 | 6.08 | bo en — My Time [flaz & karxy's moments passed] | koral (verified), Tacobaco (victor #1 x1.1), Mankichiro (victor #2), NO37 (victor #3 x1.1), Peti (victor #4), bobiak (victor #5), gnahus (victor #6 x1.3), azger (victor #7) |
-| 974 | 6.08 | Reol — No title -10 Years Later Edition- (Cut Ver.) [Extra] | DecoysIsBored (verified x1.1), LoonW (victor #1 x1.3), Homutan (victor #2 x1.3), badfranky- (victor #3 x1.1), shiratorxi (victor #4 x1.3), bocchicookie (victor #5 x1.1), Darkxide (victor #6 x1.3), BanG Dream (victor #7 x1.3), Angle_NorFy (victor #8 x1.3), Alicial (victor #9 x1.3), Squeezie (victor #10 x1.3), Minorsonek (victor #11 x1.1), Razekon (victor #12 x1.1), LDerpy (victor #13 x1.1), leeseung (victor #14), 1v9 (victor #15 x1.1), Jupiterium (victor #16 x1.2), alkolankor (victor #17 x1.1), User_16357858 (victor #18 x1.1), -Cyno (victor #19 x1.3), JACK NICOLSON (victor #20 x1.1), Antlion (victor #21 x1.1), Fazanz (victor #22 x1.1), Maklovitz (victor #23), ice9 (victor #24 x1.1), cyrosiax (victor #25 x1.1), _haru10 (victor #26 x1.1), Gloff228 (victor #27), MilaxaChannel (victor #28 x1.3), ylitkas (victor #29 x1.3), liminality (victor #30 x1.1), knoppens (victor #31), dede_aim (victor #32 x1.3), Turbel (victor #33 x1.1), DL_DAZE_YOO (victor #34), 1571 (victor #35 x1.2), Dana0 (victor #36 x1.1), Wriinkly (victor #37 x1.1), Mongdol_ (victor #38 x1.1), aeternaa (victor #39 x1.2) |
-| 975 | 6.08 | Halozy — K.O.K.O.R.O [Extra Stage] | Musa (verified x1.1), Sleya (victor #1 x1.3), Duskyui (victor #2 x1.1), SaikenAsukito (victor #3 x1.3), DazzLE_Wind (victor #4 x1.1), y0c (victor #5 x1.3), kyle (victor #6 x1.1), Luris (victor #7 x1.1), beeco (victor #8 x1.1), Fixr (victor #9 x1.3), Sagisawa Arisa (victor #10 x1.1), kirby mix (victor #11 x1.3), lestapekka67 (victor #12 x1.1), Belfast (victor #13 x1.3), Pezudos (victor #14 x1.3), -pare (victor #15 x1.3), UltimaticCatz (victor #16 x1.2), Maklovitz (victor #17 x1.3), MioMilo (victor #18 x1.1), Rizer (victor #19 x1.2), Nytus (victor #20 x1.1), Unibrick (victor #21 x1.1), Flask (victor #22 x1.1), [ Yozzied ] (victor #23 x1.3), Squams (victor #24 x1.2), Sakupen Circles (victor #25 x1.1), YAMADAAAAAAAAAA (victor #26 x1.3), NeTsune (victor #27 x1.2), I Love Debirun (victor #28 x1.3), big snag (victor #29 x1.2), Vandabe (victor #30 x1.3), tpri (victor #31 x1.1), ozy (victor #32 x1.2), Pixelz (victor #33 x1.3), Lee Jung Hyun (victor #34 x1.2), NO37 (victor #35 x1.1), Maxkem (victor #36 x1.1), McK (victor #37 x1.1), -Yoshika (victor #38 x1.1), shiori fangirl (victor #39 x1.3), sil boy (victor #40 x1.1), bocchicookie (victor #41 x1.1), Stealer-kun (victor #42 x1.1), agato (victor #43 x1.1), NeoUser (victor #44 x1.3), hard to freeze (victor #45 x1.3) |
-| 976 | 6.08 | gingus — homeswitcher [evilxmystyextreme] | chewycx (verified x1.1), Uchirrod (victor #1 x1.1), Lee Chong Wei (victor #2 x1.1), Neatral (victor #3 x1.1), MALISZEWSKI (victor #4 x1.3), Corwin (victor #5 x1.1), intiaz (victor #6 x1.1), Zucchiniii (victor #7 x1.1), Neia (victor #8 x1.1), Metal Pipe (victor #9 x1.3), KazakhstanTop1 (victor #10 x1.1), bogdanski (victor #11 x1.1), richp2k (victor #12 x1.1), Exarch (victor #13 x1.1), Another Guy (victor #14 x1.1), Dolter (victor #15 x1.1), Wispy (victor #16 x1.1), MyAimPeeps (victor #17 x1.1), ghostholding (victor #18 x1.1), kyle (victor #19 x1.2), thebeastjona (victor #20 x1.3), Peti (victor #21 x1.2), hivno (victor #22 x1.1), Koide (victor #23 x1.3), IcyBoat (victor #24 x1.1), bwa (victor #25 x1.1), Woey (victor #26 x1.1), Kingling (victor #27 x1.1), kirei_ (victor #28 x1.2), chepy (victor #29 x1.1), declained1 (victor #30 x1.1), Artsy (victor #31 x1.1), Jokupoika24 (victor #32 x1.1), Nairda_ (victor #33 x1.1), Kuchiki Rukia (victor #34 x1.1), Wilchq (victor #35 x1.1), gantu (victor #36 x1.1), Sorenthy (victor #37 x1.2), lilybannanas9 (victor #38 x1.1), Cheesy (victor #39 x1.1), fluvry (victor #40 x1.1), Jageko (victor #41 x1.1), trigon (victor #42), Emerald Ages (victor #43 x1.1), hawnig (victor #44 x1.1), Silent Rock (victor #45 x1.1), romario0010 (victor #46), devbeaver (victor #47 x1.1), wafflewild (victor #48 x1.1) |
-| 977 | 6.08 | ELFENSJoN — Hyousou wa Hakuen o Matoite [Extra] | Arue (verified x1.1), Jup3KW (victor #1 x1.3), gilherme boulos (victor #2 x1.2), kokiton (victor #3 x1.3), Belfast (victor #4 x1.3), Rizer (victor #5 x1.3), GfMRT (victor #6 x1.3), IITotsukaII (victor #7 x1.2), Rozpacz (victor #8 x1.3), BMP (victor #9 x1.2), ChristieBell (victor #10 x1.3), Moshu (victor #11 x1.3), Tatsua (victor #12 x1.2), wreket (victor #13 x1.2), Rammu (victor #14 x1.1), VOR4CITY (victor #15 x1.2), Izuko (victor #16 x1.3), DivineRose (victor #17 x1.2), wukioh (victor #18 x1.2), Lightedd (victor #19 x1.2), MikaXD (victor #20 x1.2), Floki (victor #21 x1.2), Arni (victor #22 x1.1), zados (victor #23 x1.3), Noobnari (victor #24 x1.3), Manasoy (victor #25 x1.2), THE GOAT (victor #26 x1.3), foodfruit (victor #27 x1.3), Jimin (victor #28 x1.2), Dumii (victor #29 x1.2), stacker (victor #30 x1.1), Atri - (victor #31 x1.2), Exarch (victor #32 x1.2), I x U (victor #33 x1.3), Reimu- (victor #34 x1.3), Michka (victor #35 x1.2), DeathHydra (victor #36 x1.2), Hinatsuru Ai (victor #37 x1.3), pepe996 (victor #38 x1.3), [Astro] (victor #39 x1.1), St3kiii (victor #40 x1.1), BananaEater (victor #41 x1.1), N5tty (victor #42 x1.3), Avilia (victor #43 x1.3), VVi11iam (victor #44 x1.2), YuiYui (victor #45 x1.3), Irithyll (victor #46 x1.3), Comatose (victor #47 x1.1) |
-| 978 | 6.08 | Shibayan feat. nachi — Kenja no Kyokuhoku (Nhato Remix) [Collab Lunatic] | Pristine (verified), Zenith (victor #1 x1.1), lilybannanas9 (victor #2 x1.1), willy0214 (victor #3), ming0328ming (victor #4), vdc (victor #5 x1.1) |
-| 979 | 6.08 | amazarashi — Sora ni Utaeba [Guan's Extra] | Garden (verified), respektive (victor #1), Maklovitz (victor #2), bocchicookie (victor #3 x1.1), up44 (victor #4), Bek Bek (victor #5 x1.1), Piper (victor #6 x1.3), Cocoamallows (victor #7 x1.1), DarkScrap (victor #8), [ Sparkywolf ] (victor #9), zwii (victor #10 x1.1), Furina- (victor #11), Duskyui (victor #12 x1.1), undefined (victor #13), Kingling (victor #14), kokomi armpit (victor #15), - Sugoi Sugoi - (victor #16), perich (victor #17), tamespy (victor #18), LolForest (victor #19), SSD (victor #20), badplayer817 (victor #21) |
-| 980 | 6.08 | Sou — Sekai o Inuite (TV Size) [Cellina's Extra] | Quinten (verified), cosmospice (victor #1), [Bau] (victor #2), bocchicookie (victor #3 x1.1), Query (victor #4), MwaCestTom (victor #5), MALISZEWSKI (victor #6 x1.3), Maklovitz (victor #7), SoulThief Void (victor #8), Juicy (victor #9 x1.2), Welter (victor #10 x1.3), UniserverCommon (victor #11), Sinorn (victor #12), corvus- (victor #13), crazycoyote (victor #14), Stinkster (victor #15), Tam- (victor #16), gasanww (victor #17) |
-| 981 | 6.08 | F9 — Kagaribito [Extra feat. Satellite] | tellmico (verified), EEEEEEEEEEEEEEE (victor #1), Hobeeyz (victor #2), Tsumikiri (victor #3), kotomori_ (victor #4 x1.1), Maklovitz (victor #5), Duskyui (victor #6 x1.1), NeNe_GoShyuJiN (victor #7), Vega- (victor #8), xXChokgamerXx (victor #9 x1.3), mcipo (victor #10), suppdoto (victor #11), striFE36 (victor #12 x1.2), Wispy (victor #13), GalaxyGaming (victor #14), Levesile (victor #15), Nate Bait (victor #16), big snag (victor #17 x1.3), wtfitshard (victor #18), ZaBoo (victor #19), davequin (victor #20), pelsta (victor #21 x1.1), emile- (victor #22), SecretlyShiro (victor #23 x1.1), Mir (victor #24), zekr3t (victor #25) |
-| 982 | 6.08 | CHiCO with HoneyWorks — Hikari Shoumeiron (TV Size) [Kalibe's Extra] | Sampo (verified x1.1), Trail Mix (victor #1 x1.3), pizdunzaebal (victor #2 x1.3), CoLouRed GlaZeE (victor #3), beeco (victor #4), K0R34Z (victor #5 x1.1), Zucchiniii (victor #6 x1.1), emile- (victor #7 x1.3), chests (victor #8 x1.1), Maklovitz (victor #9 x1.1), GalaxySkys (victor #10 x1.1), Mentalol (victor #11 x1.3), y0c (victor #12 x1.3), setori (victor #13 x1.1), NeoZap (victor #14 x1.1), big snag (victor #15 x1.2), up44 (victor #16), Metal Pipe (victor #17 x1.3), YuugureUmi (victor #18), OrekiHoutarou (victor #19), nekz (victor #20 x1.3), Trepsed (victor #21 x1.1), kyle (victor #22 x1.2), Phoimos (victor #23 x1.1), hdl (victor #24), kallax (victor #25 x1.3), wreket (victor #26 x1.2), Hallsu (victor #27 x1.1), EloreTheOne (victor #28 x1.2), Arakii (victor #29), Dzccc (victor #30 x1.1), tenseproduct (victor #31), egaSyeliR (victor #32 x1.1), Pastelish (victor #33), [ baka 3b ] (victor #34 x1.3), Bajan Canadian (victor #35), _mokichi (victor #36 x1.1), Niali (victor #37 x1.1), solasi (victor #38 x1.3), melwem (victor #39), CrimsonDonger (victor #40 x1.3), lilybannanas9 (victor #41 x1.1), Unibrick (victor #42 x1.1), RyonMusic (victor #43 x1.1), ayenull (victor #44 x1.1), WebTijger (victor #45), Mori Calliope (victor #46 x1.1), Mr C B (victor #47 x1.3), OneApplause (victor #48 x1.3) |
-| 983 | 6.08 | yuki — Into Gray [I miss.] | Sayama Kaede (verified), Garden (victor #1), Rizer (victor #2 x1.2), EEEEEEEEEEEEEEE (victor #3), Duskyui (victor #4 x1.1), Bubon_ (victor #5), up44 (victor #6), Trail Mix (victor #7 x1.3) |
-| 984 | 6.08 | Sentire — Arcadia (Short Ver.) [HH's Extra] | EthantrixV3 (verified x1.1), Trail Mix (victor #1 x1.3), est (victor #2 x1.1), JackPaX (victor #3), kukuri (victor #4), nwd (victor #5 x1.1) |
-| 985 | 6.08 | Ceui — Sympathia [LasseMyMommy's Compassion] | Garden (verified), EEEEEEEEEEEEEEE (victor #1), hhj233 (victor #2), [ Nano ] (victor #3), GiGA_0of (victor #4), Minos with qsc (victor #5), RemyKo (victor #6), Rizer (victor #7 x1.3), CoLouRed GlaZeE (victor #8), Furina- (victor #9), GfMRT (victor #10 x1.3), ckbruin13 (victor #11), cookiekiller100 (victor #12), NichoIas (victor #13), everless (victor #14), badplayer817 (victor #15), Sunrize- (victor #16), Alcadia (victor #17 x1.3) |
-| 986 | 6.08 | Yorushika — Bubble (TV Size) [Wildcard] | -Spartan (verified x1.1), chantarazu (victor #1 x1.3), -Kedama (victor #2 x1.3), puffonxe (victor #3 x1.1), Name94 (victor #4), Keke Tang (victor #5 x1.1), Furamun (victor #6 x1.2), wamu (victor #7 x1.3), jan glin (victor #8 x1.2), Wez (victor #9), dsa (victor #10 x1.3), Serra (victor #11 x1.1), vo_ine (victor #12 x1.2), ImMyyrh (victor #13 x1.1), Saya-Honmei (victor #14), Ketsui (victor #15), HuanRoseVN (victor #16 x1.2), Maklovitz (victor #17), abbye (victor #18 x1.1), shwq (victor #19 x1.2), m_iqbal_21 (victor #20 x1.3), pyrhon (victor #21 x1.3), Will Stetson (victor #22 x1.1), spondes (victor #23), NoodleX2 (victor #24), bogdanski (victor #25 x1.1), do9ut (victor #26 x1.1), Ameshima (victor #27 x1.1), Jeon (victor #28), Riquiria (victor #29 x1.3), Zainy (victor #30 x1.1), NeruNeru (victor #31 x1.2), MrPotato (victor #32), Yhju90 (victor #33 x1.1), tori4643 (victor #34), SkyNOXed (victor #35), Shima Rin Dango (victor #36 x1.3), kuzu222 (victor #37 x1.3), Raine Shimizu (victor #38 x1.2), NotXenogenesis (victor #39), P_F_C_PRO (victor #40), OldnessAss (victor #41 x1.1), Ween wao (victor #42 x1.1), Bonc (victor #43), Usadabegora (victor #44), kden (victor #45) |
-| 987 | 6.08 | Akira Complex — Odyssey (Au5 Remix) [Excursion] | Mazzerin (verified), Mitchi (victor #1 x1.1), Tetla (victor #2), Rohulk (victor #3 x1.3), Xilver15 (victor #4 x1.2), Beafowl (victor #5 x1.3), mrzomb (victor #6 x1.1), Wilchq (victor #7 x1.1), BTMC (victor #8), Viveliam (victor #9 x1.1), teashoe (victor #10 x1.1), CPUGeek (victor #11), mook (victor #12 x1.1), [ScarletFang] (victor #13 x1.1), Santeri (victor #14), GHAngeloid (victor #15), witchi (victor #16 x1.2), Suicune3 (victor #17 x1.1), Aoi Kiseki (victor #18), cavoeboy (victor #19), Pengrio (victor #20 x1.1), PemiX (victor #21 x1.1), depressedclouds (victor #22), TheKid217 (victor #23 x1.2), Furina- (victor #24), WhiteCookies (victor #25 x1.1), VowsTheFool (victor #26 x1.1), TheOmyNomy (victor #27), Sakurauchi Riko (victor #28 x1.3), SL1PER (victor #29), Sowisty (victor #30), Teppi (victor #31 x1.1), lestapekka67 (victor #32 x1.1), waste- (victor #33 x1.1), noodlie (victor #34), Nacrus (victor #35), Intex (victor #36), hallowatcher (victor #37 x1.3), calculus (victor #38), Dessiderium (victor #39), RESU (victor #40 x1.1), Crankii (victor #41 x1.1), araran (victor #42), Eirra (victor #43), MarianCap [AR] (victor #44 x1.3), Blight-kun (victor #45), Rane_ (victor #46) |
-| 988 | 6.08 | Rafutsuri feat. Gekiyaku — Basileia [Domination] | Meniwa (verified), pelsta (victor #1 x1.1), Dripster1 (victor #2), Fejlan (victor #3), vin (victor #4 x1.1), Allegrissimo (victor #5 x1.1), Suzuha (victor #6), Shircals (victor #7 x1.1), soft bunny (victor #8) |
-| 989 | 6.08 | capsule — Teleportation [Eternal] | EEEEEEEEEEEEEEE (verified), elsi (victor #1), Teppi (victor #2), Kingling (victor #3 x1.3), welt (victor #4 x1.1), huue (victor #5), Akamatsu (victor #6 x1.3), Trail Mix (victor #7 x1.3), Lane (victor #8 x1.3), Kulche (victor #9), ericqdog (victor #10 x1.1), ZaboX (victor #11), zzzbored (victor #12 x1.2), Maxe191 (victor #13 x1.1), macabea (victor #14 x1.1), fieryrage (victor #15), EzChock (victor #16), -lion (victor #17 x1.1), Tosen Jordan (victor #18 x1.2), REFANTAZIO (victor #19 x1.3), wukioh (victor #20 x1.2), Saryi (victor #21 x1.3), W A R P A T H (victor #22 x1.2) |
-| 990 | 6.08 | cYsmix — Tear Rain feat. Emmy (Cut Ver.) [Under The Downpour of Light] | misha awa (verified x1.1), elsi (victor #1), shadevr (victor #2 x1.1), Pristine (victor #3), Woey (victor #4 x1.1), kioxu (victor #5 x1.1), wali (victor #6), vlad0808 (victor #7) |
-| 991 | 6.08 | Freezer feat. Kiichigo — Berry Go!! [Liyuchi's Extra!!] | mcy4 (verified x1.3), 4k110sh1 (victor #1 x1.3), ThangGaming (victor #2), misha awa (victor #3 x1.3), Disposable (victor #4), Trail Mix (victor #5 x1.3) |
-| 992 | 6.08 | Kaneko Chiharu — Lachryma<Re:Queen'M> [EXHAUST] | FrostiDrinks (verified), seegii (victor #1), chezbananas (victor #2 x1.1), _Shield (victor #3), Woey (victor #4 x1.1), puppy (victor #5 x1.3), Wilchq (victor #6 x1.1), jms8721 (victor #7), iska (victor #8 x1.1), Karthy (victor #9 x1.3), xPikachu (victor #10 x1.1), LoidKun (victor #11), Doomsday (victor #12), Aricin (victor #13 x1.2), xidorn (victor #14), HardLifeNH (victor #15 x1.2), EEEEEEEEEEEEEEE (victor #16), NathanRam1918 (victor #17), Pancho (victor #18), Flashback9 (victor #19 x1.1), Lunacy_ (victor #20 x1.1), kirby mix (victor #21 x1.3), Bairechuu (victor #22), Kushper (victor #23), luciano (victor #24 x1.3), Dolter (victor #25 x1.3), Crazy_RU (victor #26 x1.1), kevvy (victor #27), dirty sprite (victor #28 x1.2), Shokobear (victor #29), Sagisawa Arisa (victor #30 x1.1), up44 (victor #31), Plasma (victor #32 x1.3), DigitalHypno (victor #33 x1.1), Maxkem (victor #34 x1.1), Basherman (victor #35 x1.1), boblint (victor #36 x1.3), Ace4896 (victor #37), EZChamp (victor #38), Zinkon (victor #39 x1.3), Lantis (victor #40 x1.1), RESU (victor #41 x1.1), nwd (victor #42 x1.1), RemiriaCute (victor #43), shouponpon (victor #44), Atsorko (victor #45) |
-| 993 | 6.08 | Takeru Kanazaki feat. Caro — Hresvelg no Shoujo ~Fuuka Setsugetsu~ [Noble] | TUYU (verified x1.3), Toileri (victor #1), 6539ac (victor #2), Sayama Kaede (victor #3), Nescafe Classic (victor #4 x1.1), wamu (victor #5 x1.3), Cao Tien Minh (victor #6), Foussilin (victor #7 x1.1), AquaRua (victor #8), bazzyy (victor #9), Furamun (victor #10 x1.2), John ethken (victor #11 x1.1), zodiaack (victor #12), Arakii (victor #13), ming0328ming (victor #14), Nsn (victor #15), Nimsaa (victor #16), NeruNeru (victor #17 x1.2), Mori Calliope (victor #18 x1.1), badplayer817 (victor #19), Sunnys1de-up (victor #20), Leria (victor #21 x1.1), Zetuh (victor #22), lighthana (victor #23), THE GOAT (victor #24 x1.1), Reimu-Pafi (victor #25) |
-| 994 | 6.08 | San-Z — BITE! [Acno's Flash Freeze Extra] | Woey (verified x1.1), tung (victor #1) |
-| 995 | 6.08 | Jakarta Funk Brothers — INSOMNIA [LCFC's Extreme] | _Shield (verified), gusrua123 (victor #1 x1.1), StellaFox (victor #2), Spinesnight (victor #3 x1.1), GSBlank (victor #4 x1.2), Trail Mix (victor #5 x1.1), EzChock (victor #6 x1.1), Wispy (victor #7 x1.3), SKaiBlue (victor #8), Wilchq (victor #9 x1.1), Amuro (victor #10 x1.2), Lilily (victor #11), CutPaper (victor #12 x1.1), Maklovitz (victor #13), Heilia (victor #14 x1.1), Ketsui (victor #15), REFANTAZIO (victor #16), F2X (victor #17), THE IDOLMASTER (victor #18 x1.2), parlophone (victor #19 x1.1), -Dokko Imaguri- (victor #20), SmurfQT (victor #21), Bouquetdor (victor #22 x1.1), Maxkem (victor #23 x1.1), wreket (victor #24 x1.2), Aaaaaaalex (victor #25), WiMpN (victor #26), Romspeed (victor #27), Rikuima (victor #28), up44 (victor #29), Michni (victor #30 x1.3), Welter (victor #31 x1.3), MALISZEWSKI (victor #32 x1.3), IRONMOUSE (victor #33 x1.3), Jerma985 (victor #34 x1.1), NichoIas (victor #35 x1.3), VoiD_Matterr (victor #36), Alfiu (victor #37), Vell Durn (victor #38), Joyi (victor #39), Mezwial (victor #40) |
-| 996 | 6.08 | Co shu Nie — who are you? [memory] | polkip (verified x1.1), eating rocks (victor #1), Marquez (victor #2), hivno (victor #3 x1.1), Hakumo Shiro (victor #4), Felrion (victor #5 x1.3), Lightningfox (victor #6 x1.3), LouisD (victor #7 x1.1), bonekeyl (victor #8), Razekon (victor #9 x1.1), Konetto (victor #10 x1.2), KriO-O (victor #11 x1.2), Jacob (victor #12), Demi (victor #13), tsuhikari (victor #14), Pristine (victor #15), Scaryz (victor #16), mendaco (victor #17), Calcium (victor #18), aidinth (victor #19), Romspeed (victor #20), Cyxn (victor #21), yukiszwa (victor #22), yallasm (victor #23 x1.3), Ezipie (victor #24), Kataru (victor #25), DIO I (victor #26 x1.1), Dripster1 (victor #27), tsaritsa_repa (victor #28), GeKa_Z (victor #29), Rolhalovich (victor #30 x1.3), Sweets (victor #31), Moyyba (victor #32 x1.3), cosiek (victor #33), SytHam (victor #34 x1.1) |
-| 997 | 6.08 | nano — Bull's Eye (TV Size) [Scarlet] | PikaPwn (verified x1.3), Yellowl (victor #1 x1.3), Kix (victor #2 x1.3), Rizer (victor #3 x1.3), Wario (victor #4 x1.3), Tanaka Hime (victor #5 x1.3), Skill (victor #6 x1.3), Hasuki (victor #7 x1.3), IonJ (victor #8 x1.3), MioMilo (victor #9 x1.3), Liliana (victor #10 x1.3), Hellbeak (victor #11 x1.3), Nadir (victor #12 x1.3), [ Hyung ] (victor #13 x1.3), argila (victor #14 x1.3), Carbone (victor #15 x1.3), GfMRT (victor #16 x1.3), swake (victor #17 x1.3), zados (victor #18 x1.3), Piper (victor #19 x1.3), ricecustomer (victor #20 x1.3), DeZpair (victor #21 x1.3), Alfrah (victor #22 x1.3), iberius (victor #23 x1.3), Nico Nico Nii (victor #24 x1.3), Sifonez (victor #25 x1.3), Kaslana (victor #26 x1.3), wamu (victor #27 x1.3), RESU (victor #28 x1.3), -Akihi (victor #29 x1.3), Koide (victor #30 x1.3), rozukke (victor #31 x1.3), Trepsed (victor #32 x1.3), vAgue57 (victor #33 x1.3), OldSecreT (victor #34 x1.3), Luk4sz (victor #35 x1.3), le pauvre bil (victor #36 x1.3), [ Nano ] (victor #37 x1.3), DazzLE_Wind (victor #38 x1.3), OneApplause (victor #39 x1.3), dyl (victor #40 x1.3), Eriror (victor #41 x1.3), KNa- (victor #42 x1.3) |
-| 998 | 6.08 | THREE LIGHTS DOWN KINGS — NEVER SAY NEVER [Akitachi's Eternity] | Rohulk (verified x1.3), 872316468 (victor #1 x1.2), Saku- (victor #2 x1.1), Rizer (victor #3 x1.3), sk0 (victor #4 x1.3), Regal (victor #5 x1.3), Emperorpenguin83 (victor #6 x1.3), Flonka (victor #7 x1.3), puppy (victor #8 x1.3), Astrafe (victor #9 x1.3), Tikef (victor #10 x1.2), Nagi Seishiro (victor #11 x1.1), kablaze (victor #12 x1.1), Firebool (victor #13 x1.1), Villdjack (victor #14 x1.2), Ji2zie (victor #15 x1.3), browiec (victor #16 x1.1), GirlInterrupted (victor #17 x1.1), - Kataomoi - (victor #18 x1.3), Senjuro (victor #19 x1.1), Mastasz (victor #20 x1.3), Dislike12574 (victor #21 x1.2), Rlsc (victor #22 x1.3), Potla (victor #23 x1.3), Baechuu (victor #24 x1.1), Kingling (victor #25 x1.3), FlightlessAz (victor #26 x1.1), bocchicookie (victor #27 x1.1), Duskyui (victor #28 x1.1), TomoChen (victor #29 x1.1), ToshiroKen (victor #30 x1.1), Qrestu (victor #31 x1.3), Dinh (victor #32 x1.2), RYPSON (victor #33 x1.1), Fastestmaster (victor #34 x1.1), Kehest (victor #35 x1.3), NichoIas (victor #36 x1.3), Mano Aloe (victor #37 x1.1), Sakura Airi (victor #38 x1.1), JeffGamingYT (victor #39 x1.2), RESU (victor #40 x1.1), AstroFP (victor #41 x1.3), rosedash (victor #42 x1.1), Massimo99 (victor #43 x1.3), Fraye (victor #44 x1.3) |
-| 999 | 6.08 | Minatsu Eru — Kessen [Lyvai's Expert] | Rizer (verified x1.3), creeperXP (victor #1), Saya-Honmei (victor #2 x1.1), Wez (victor #3), Arakii (victor #4), Maklovitz (victor #5), bratuha (victor #6), bubuo (victor #7 x1.1), lfte (victor #8), Mahlzeit (victor #9 x1.2) |
-| 1000 | 6.08 | Joyce Manor — NBTSA [Parad0xa's Extra] | GLASSY (verified x1.3), ozy (victor #1 x1.2), TruXa (victor #2 x1.1), Harumiii (victor #3 x1.1), slapshot (victor #4 x1.3), NuwaTsuki (victor #5 x1.2), Atsacity (victor #6 x1.3), Koletis100 (victor #7 x1.2), Yeocha (victor #8 x1.2), Cigan (victor #9 x1.2), harve (victor #10 x1.2), Jupiterium (victor #11 x1.2), michal72 (victor #12 x1.2), Joyi (victor #13 x1.3), RenYoshiko (victor #14 x1.3), RaiN0 (victor #15 x1.3), Cocoamallows (victor #16 x1.1) |
+| 870 | 7.81 | Minorti & HAGISOPH — Cruciv [Extreme] | Doomsday fanboy (verified) |
+| 871 | 7.81 | NH22 — Isolation (Official LIMBO Remix) [Labyrinth] | Approach Rate (verified), JGLF (victor #1), AA_Raiden_MK (victor #2 x1.1), kt09- (victor #3 x1.1) |
+| 872 | 7.81 | MetaHumanBoi — Solar Strike [Timevid's Sun Strike Extreme] | bibidibabidiboo (verified), Kluchen (victor #1 x1.2), sephy (victor #2), willy0214 (victor #3), suntanCTM (victor #4), treyarch (victor #5 x1.2), Bubbleman (victor #6), CIash of Clans (victor #7), miah1 (victor #8), Satsukiiii (victor #9), Xqeer (victor #10), Mrkotikgg (victor #11), MineFrostID (victor #12), FetherFall (victor #13), NINERIK (victor #14), gheanfoil (victor #15 x1.1), shinomontaj (victor #16), ArkShadow (victor #17), nooneloves (victor #18), lolol235 (victor #19), Dri3x (victor #20), Chicony (victor #21), Dever (victor #22), Hellotomlol225 (victor #23), mihail pikulev (victor #24), moar (victor #25), Alfiu (victor #26), Monko2k (victor #27), scylla (victor #28), doxxsan_ (victor #29) |
+| 873 | 7.80 | Kabocha — Draw me a map, Let me feel the tap [Extreme] | MALISZEWSKI (verified x1.1), badeu (victor #1), willy0214 (victor #2), Dumb-Andy (victor #3) |
+| 874 | 7.80 | 1914 — FN .380 ACP#19074 [DOBRODOSLI U SARAJEVO] | BTMC (verified x1.2), Gurbzy (victor #1 x1.2), Raspigaous (victor #2), mrekk (victor #3 x1.2), nobully (victor #4), Jesse Pinkman (victor #5), [ Zane ] (victor #6 x1.2), Mlaw (victor #7 x1.2), Risiing (victor #8), Winfly (victor #9), Mac (victor #10), gamer228666 (victor #11 x1.2), NaPiii_ (victor #12 x1.2), ASecretBox (victor #13 x1.3), bunnylikemoney (victor #14 x1.2), hvke (victor #15), Norlain (victor #16), Ryugia (victor #17), IcyBoat (victor #18 x1.1), ratbutbuff (victor #19), sarboggly (victor #20 x1.2), _Twent (victor #21), ceil (victor #22), xep (victor #23), saiyku (victor #24 x1.2), Bajan Canadian (victor #25), maxim (victor #26), Aerora (victor #27 x1.1), Azertyran (victor #28 x1.2), 1v9 (victor #29), WooperFan1 (victor #30), MineFrostID (victor #31 x1.2), yary (victor #32 x1.2), gusrua123 (victor #33 x1.1), saewon (victor #34 x1.1) |
+| 875 | 7.80 | Kawada Mami — Serment [DepthFlame's Eternal Blaze] | Tommy315 (verified), Tile (victor #1), savilju (victor #2), [Karcher] (victor #3), A21 (victor #4 x1.1), Doomsday fanboy (victor #5), ywd (victor #6), Ebutenim (victor #7), MALISZEWSKI (victor #8 x1.1), Jordan The Bear (victor #9 x1.1), Lantis (victor #10 x1.1), ka1rskiy (victor #11), vozte (victor #12), Suyung_ (victor #13), maxbireo (victor #14), kyojaku (victor #15), Arz3 (victor #16) |
+| 876 | 7.80 | Charlie Darker & Far Too Loud — Nail Gun [fumo] | 815 (verified x1.1) |
+| 877 | 7.80 | ONE OK ROCK — American Girls (Juztan Remix) [Mekadon's American Girl Fantasy] | VerreDeCafe (verified x1.2), manosaba (victor #1 x1.1), danib0k (victor #2 x1.1), fallenbtw (victor #3 x1.3), MALISZEWSKI (victor #4 x1.3), Alfrah (victor #5 x1.3), 3uma (victor #6 x1.1), Forsit (victor #7 x1.1), Chechill (victor #8 x1.1), Tom PearI (victor #9 x1.1), Carbone (victor #10 x1.3), DecoysIsBored (victor #11 x1.3), BobrowyDealer (victor #12 x1.1), -Legoshi- (victor #13 x1.2), huyanh68 (victor #14 x1.2), ianski (victor #15 x1.1), splenty (victor #16 x1.3), -Rigel- (victor #17 x1.1), Fadi (victor #18 x1.2), Atsacity (victor #19 x1.3), See (victor #20 x1.1), CFGiel (victor #21 x1.3), -Spec (victor #22 x1.1), treyarch (victor #23 x1.1), kolic (victor #24 x1.1), SakurajimaMai_ (victor #25 x1.2), ikuyokita (victor #26 x1.3), thu4der (victor #27 x1.1), 488mm (victor #28 x1.2), NHarmonia (victor #29 x1.2), pii (victor #30 x1.2), janituls (victor #31 x1.1), kaiser1337 (victor #32 x1.2) |
+| 878 | 7.80 | DragonForce — Cry Thunder [Unholy Darkness] | Mlaw (verified), follon (victor #1), Wakson (victor #2), idke (victor #3 x1.2), Umbre (victor #4), Karuna (victor #5), etn (victor #6), xootynator (victor #7 x1.1), Dolter (victor #8 x1.1), gamer228666 (victor #9), Zydan (victor #10), Viveliam (victor #11), Thundur (victor #12 x1.1), Rebo (victor #13), wuhua (victor #14 x1.1), luciano (victor #15), ruirui (victor #16), -pare (victor #17 x1.1), bunnylikemoney (victor #18), _Twent (victor #19), synoxa (victor #20), [Karcher] (victor #21 x1.2), Vivaru (victor #22), worst hr player (victor #23), rektygon (victor #24 x1.2), Sunwraith (victor #25), Bazingasdead (victor #26), deit (victor #27 x1.1), runnysunny (victor #28), Nekoyase (victor #29 x1.1), somethingcooll (victor #30), fireblaze3028 (victor #31), bocchicookie (victor #32 x1.1), Petirabi (victor #33), MALISZEWSKI (victor #34 x1.2), Lantic (victor #35), orngoos (victor #36 x1.2), ASecretBox (victor #37 x1.3), chicken_67 (victor #38), WooperFan1 (victor #39), Washu (victor #40), tomadoi (victor #41), Loom (victor #42 x1.1), Moonlit111 (victor #43), Zentoro (victor #44 x1.2) |
+| 879 | 7.80 | ELFENSJoN — Gensou wa Aoki Tsuki to Narite [Luminus] | eruhar (verified), Chicony (victor #1), Sh4rq_ (victor #2), saiyku (victor #3), Smarteyy (victor #4) |
+| 880 | 7.80 | Rish feat. Choko — Punai Punai Gensou ~Punai Punai in Wonderland~ [Punai Punai] | Mathi (verified), Varvalian (victor #1), Doomsday fanboy (victor #2), PinkEyeFan2013 (victor #3), Lineu (victor #4), Melvr (victor #5), misha awa (victor #6 x1.1), 4k110sh1 (victor #7) |
+| 881 | 7.80 | DragonForce — Ring of Fire [Love is a Burning Thing] | idke (verified), Andros (victor #1), iamVill (victor #2), WhiteCat (victor #3), wuhua (victor #4 x1.1), Daisuke Narotan (victor #5), Sh4rq_ (victor #6), gusniki (victor #7), MegaMK (victor #8), mcy4 (victor #9), Nayro (victor #10), bunnylikemoney (victor #11), xep (victor #12), [RanYakumo] (victor #13), Tutel (victor #14), Kama (victor #15), HikkaSka (victor #16), z9a (victor #17) |
+| 882 | 7.80 | Kardashev — Between Sea and Sky [Planet's Edge] | Epes (verified), SL1PER (victor #1), EZChamp (victor #2), xoxyl (victor #3), Deeline (victor #4) |
+| 883 | 7.80 | Dylan Wyatt Gordon Beats — Squidward Yell [SQUOG IS BEATING SPONGEGAR WITH A STICK WTFFF!!?!?!?!?] | bored yes (verified x1.2), HYPERKAT (victor #1), NeliNyan (victor #2), creator (victor #3 x1.1), EZChamp (victor #4 x1.1), JackPaX (victor #5), MyAngelVerxina (victor #6 x1.3), desuqe (victor #7 x1.3), Ayamaki (victor #8), milktea0019 (victor #9 x1.2), BTMC (victor #10), toybot (victor #11 x1.1), Crystal (victor #12), badeu (victor #13), Satsukiiii (victor #14), Losorto (victor #15), robotonic (victor #16), TTv_UFO (victor #17 x1.1), oPixay (victor #18 x1.3), ecca (victor #19 x1.2), calebshucks (victor #20 x1.1), Dumb-Andy (victor #21), nooneloves (victor #22), lilybannanas9 (victor #23 x1.1), NO37 (victor #24 x1.1), flayy (victor #25 x1.2), orngoos (victor #26 x1.1), thebeastjona (victor #27 x1.3) |
+| 884 | 7.80 | Kaneko Chiharu — Yuki Onna [TEMPEST] | chocomint (verified x1.1), onetabby (victor #1), HandsomeMe (victor #2), Vaxei (victor #3) |
+| 885 | 7.80 | Omoi — Snow Drive(01.23) [Arigatou] | AxewB (verified x1.1), Varvalian (victor #1 x1.2), Chrona 4G (victor #2), Woofel (victor #3), dench (victor #4), rektygon (victor #5 x1.2), Norlain (victor #6), mrekk (victor #7 x1.2), ReusoL (victor #8), MouseEasy (victor #9), Raikouhou (victor #10), Mathi (victor #11), SakuraSunset (victor #12), awawa (victor #13), bunnylikemoney (victor #14), L4plus1 (victor #15 x1.1), Hakui Koyori (victor #16 x1.1), bocchicookie (victor #17 x1.1), zonelouise (victor #18), xootynator (victor #19 x1.3), treyarch (victor #20 x1.2), Kamensh1k (victor #21 x1.1), ASecretBox (victor #22 x1.3), AlfredTheSalmon (victor #23), lil bread (victor #24), mabayu (victor #25), Sherbet (victor #26 x1.1), A21 (victor #27 x1.2), LonixOSU (victor #28), leancat (victor #29 x1.2), Lawndred (victor #30) |
+| 886 | 7.80 | S3RL feat Harri Rush — Nostalgic (Nightcore Mix) [Posthumous] | idke (verified), Vaxei (victor #1), rektygon (victor #2), MALISZEWSKI (victor #3), bsm (victor #4), misha awa (victor #5 x1.1) |
+| 887 | 7.80 | Release Hallucination — Deus ex Machina [Corrupt] | bunnylikemoney (verified), Sh4rq_ (victor #1), Kotsik (victor #2) |
+| 888 | 7.80 | System Of A Down — Toxicity [Disorder] | mrekk (verified), badeu (victor #1), A21 (victor #2), Suyung_ (victor #3), EthantrixV3 (victor #4 x1.1), rektygon (victor #5), Ole (victor #6) |
+| 889 | 7.80 | Wagakki Band — Tengaku [The Petals of a Now Fully Bloomed Look of Madness Adorn the World] | Aristia (verified), Andros (victor #1), WhiteCat (victor #2 x1.1), KoaLeahq (victor #3), i love manosaba (victor #4 x1.1), rng_ (victor #5), L4plus1 (victor #6), [KOR]Kosaki (victor #7 x1.1), Lolu (victor #8), coughing baby (victor #9), Daf0nz (victor #10), DecoysIsBored (victor #11), Tommy315 (victor #12), Deeto (victor #13), sakuraskip (victor #14), ming0328ming (victor #15), VoProSSoFF (victor #16 x1.2), Taylan_ (victor #17), Rushio (victor #18), SaintSFT (victor #19), Bajan Canadian (victor #20), GabiBoltZ (victor #21), Hexikey (victor #22), Wanderio (victor #23), BioTyC (victor #24), BabyScylla (victor #25 x1.1), WiggleCalt (victor #26), Ebutenim (victor #27) |
+| 890 | 7.80 | Brymir — Herald of Aegir [Sh4rq_'s Torrential Desecration] | Deeline (verified), NaPiii_ (victor #1), LordGabriel (victor #2), elsi (victor #3), Isak- (victor #4), Fjell (victor #5), monte (victor #6), Saymel (victor #7), mcy4 (victor #8), Mizeree (victor #9), Fleh (victor #10), bocchicookie (victor #11 x1.1), Pain (victor #12), maxbireo (victor #13), xep (victor #14), GodRoPoNiKa (victor #15), DarthInvaderZim (victor #16), tsuniko (victor #17), Ayden2008k (victor #18), onetabby (victor #19), Lightedd (victor #20), FINGERLOCK (victor #21), wuhua (victor #22 x1.1), vljoy209 (victor #23), murim (victor #24), fireblaze3028 (victor #25), NOUMEN BREAK (victor #26), Gurbzy (victor #27), Zanzabar (victor #28), calebshucks (victor #29), chaotic_turtle (victor #30), hvke (victor #31), everless (victor #32), zonamu (victor #33), Kamensh1k (victor #34 x1.1), fisskill (victor #35) |
+| 891 | 7.80 | Yooh — salvation [Desire] | desuqe (verified) |
+| 892 | 7.80 | Dark PHOENiX — Hiroari Kechou o Iru Koto [Extra Stage] | _Shield (verified), zmecha (victor #1), vljoy209 (victor #2), Fleh (victor #3), Azer (victor #4 x1.1), Wanderio (victor #5 x1.1), Hifkil (victor #6), NeliNyan (victor #7 x1.1), calebshucks (victor #8), Nekore (victor #9 x1.2), KevDawg (victor #10), tfge (victor #11 x1.1) |
+| 893 | 7.79 | MYUKKE. — Beta Snow [Hoarfrost] | xootynator (verified x1.1) |
+| 894 | 7.79 | AngelMaker — A Dark Omen [Demonic Colossus] | lightwine (verified), Rlsc (victor #1), Umbre (victor #2 x1.1), Fobxx (victor #3 x1.1), Rupertion (victor #4 x1.3), Raspigaous (victor #5), 4k110sh1 (victor #6 x1.2), [ Zane ] (victor #7 x1.2), Ryugia (victor #8), Apostol (victor #9 x1.2), AxewB (victor #10 x1.3), Topoi (victor #11 x1.2), Edviskrc (victor #12), nobully (victor #13), NaPiii_ (victor #14 x1.2), Kokuban (victor #15 x1.3), wudci (victor #16 x1.2), suly (victor #17 x1.1), NYASH (victor #18), sarboggly (victor #19), Jakson (victor #20), Taterazay (victor #21 x1.3), marzey (victor #22), Joyi (victor #23 x1.1), Bajan Canadian (victor #24), durex (victor #25 x1.1), iisobeyan (victor #26 x1.1), Pablohh (victor #27 x1.2), obkatiekat (victor #28 x1.2), origin_ (victor #29 x1.3), zonelouise (victor #30 x1.2), 1v9 (victor #31 x1.3), robotonic (victor #32), badeu (victor #33 x1.2), Azertyran (victor #34), Jmeeeh (victor #35), gusrua123 (victor #36 x1.1), A L E P H (victor #37 x1.3), Woey (victor #38 x1.1), maxim (victor #39 x1.2) |
+| 895 | 7.79 | MAX MAXIMIZER vs. DJ TOTTO — Rebellio [OUTRAGE] | Dustice (verified), okinamo (victor #1 x1.1), Red_Pixel (victor #2), FlyingTuna (victor #3), Varvalian (victor #4), Vaxei (victor #5 x1.2), Skyrovania (victor #6), roliy (victor #7), Aoi Kiseki (victor #8), _Shield (victor #9), Riot (victor #10), Mathi (victor #11), haruchi (victor #12), Kamensh1k (victor #13), etn (victor #14), zonelouise (victor #15), AxewB (victor #16 x1.1), MineFrostID (victor #17), MALISZEWSKI (victor #18 x1.3), Diaostrophism (victor #19), cihp (victor #20), baoo (victor #21), Allegrissimo (victor #22), Pablohh (victor #23), ruirui (victor #24), oPixay (victor #25 x1.1), scylla (victor #26 x1.1), FDX (victor #27), lil bread (victor #28), [Karcher] (victor #29), Penguo (victor #30 x1.1), Ivaxa (victor #31 x1.1), MadLad (victor #32) |
+| 896 | 7.79 | xi — over the top [astronic's transcending dimensions] | RageMuffin (verified), SL1PER (victor #1), Nameless Player (victor #2 x1.1), Mathi (victor #3), ozy (victor #4), A N T O N I O (victor #5), Tutel (victor #6), elsi (victor #7), BlancPur (victor #8), Toesu (victor #9), --April (victor #10), Akuma no Tenshi (victor #11), BTMC (victor #12), DanFi (victor #13), miah1 (victor #14), PinkEyeFan2013 (victor #15) |
+| 897 | 7.79 | In Flames — Take This Life [End Me] | Aoi Kiseki (verified), Bubbleman (victor #1), nicki1324 (victor #2), Mathi (victor #3), puppy (victor #4 x1.2), desuqe (victor #5), Mastasz (victor #6), z9a (victor #7 x1.2), CIash of Clans (victor #8), bunnylikemoney (victor #9), Tutel (victor #10), scylla (victor #11), Moonlit111 (victor #12), cloppit (victor #13 x1.3) |
+| 898 | 7.79 | aytanner — Mondaymania [garf] | MALISZEWSKI (verified x1.3), miah1 (victor #1 x1.2), NathanRam1918 (victor #2 x1.2), criller (victor #3 x1.2), Raikouhou (victor #4 x1.2), GabberSS (victor #5), Bubbleman (victor #6), Chicony (victor #7 x1.2), ZaNy_ (victor #8 x1.1), LUNAISTABBY (victor #9 x1.1), Skrowell (victor #10 x1.2) |
+| 899 | 7.79 | Toromaru — Uncharted Sky [In The Clouds] | Allegrissimo (verified) |
+| 900 | 7.79 | Linkin Park — Guilty All The Same (feat. Rakim) [Humiliation] | MALISZEWSKI (verified x1.1), HikkaSka (victor #1), bocchicookie (victor #2 x1.1), Rammu (victor #3 x1.1), Kosiarek (victor #4), littleguy397658 (victor #5), perich (victor #6), EZChamp (victor #7), Just2Gud (victor #8), fragranceofpage (victor #9 x1.1), Maru (victor #10), yencis (victor #11), Sh4rq_ (victor #12), hlanden (victor #13), Charles Leclerc (victor #14), lersad (victor #15) |
+| 901 | 7.79 | Satyr — Levitator [Zetera's Expert] | miah1 (verified), Kurumiw (victor #1) |
+| 902 | 7.79 | Bodom After Midnight — Paint the Sky with Blood [Post Mortem] | Lantis (verified) |
+| 903 | 7.79 | Kabocha — EmbryO [Taeyang's Ultra] | rektygon (verified), Vaxei (victor #1), Aricin (victor #2), Hatted (victor #3), [Karcher] (victor #4), Raikouhou (victor #5), Tommy315 (victor #6), Rampax (victor #7 x1.2), Kenny McCormick (victor #8 x1.1), Bomilk (victor #9), Alfiu (victor #10), Another Guy (victor #11) |
+| 904 | 7.79 | Dragon Guardian — Uragiri no Yuria [God, Wherefore Must This Miserable Spirit Be Ravaged by the Mirage of Darkness?] | SL1PER (verified), trigon (victor #1), KevDawg (victor #2), Sh4rq_ (victor #3), sybau technique (victor #4), monte (victor #5), Kotsik (victor #6), ASecretBox (victor #7 x1.3), My Angel Kita (victor #8), Saymel (victor #9), chaotic_turtle (victor #10), Exxotl (victor #11), gamer228666 (victor #12 x1.1), Evernight (victor #13), Tutel (victor #14), Binninja (victor #15), MumeiLover (victor #16), SuWaLanPha (victor #17) |
+| 905 | 7.79 | Iyowa feat. KAFU — Kyu-kurarin [Kyrian's Heartache] | _Shield (verified), wuhua (victor #1 x1.1), Rammu (victor #2 x1.1), MALISZEWSKI (victor #3 x1.1), justman (victor #4), kuzu222 (victor #5), ruirui (victor #6), Melvr (victor #7), gamer228666 (victor #8), mcy4 (victor #9 x1.1), koral (victor #10), Hatted (victor #11), Trail Mix (victor #12), Mastasz (victor #13), Suyung_ (victor #14), fedoragoose (victor #15), MineFrostID (victor #16), Arnold24x24 (victor #17 x1.1), vljoy209 (victor #18), DarthInvaderZim (victor #19), Orkay (victor #20), toybot (victor #21 x1.1), Rykic (victor #22), Woofel (victor #23), NeliNyan (victor #24 x1.1), fragranceofpage (victor #25 x1.2), [ Master ] (victor #26), Yuichi (victor #27), -Mahiro (victor #28), Mathi (victor #29) |
+| 906 | 7.79 | Lost Horizon — Highlander (The One) [The Final Journey] | MALISZEWSKI (verified) |
+| 907 | 7.79 | GLORYHAMMER — Infernus Ad Astra / Rise Of The Chaos Wizards [1992: The Astral Age of Triton and Zargothrax] | elsi (verified), Frane (victor #1), Viveliam (victor #2), Mlaw (victor #3), MALISZEWSKI (victor #4 x1.1), Nameless Player (victor #5 x1.1), Mastasz (victor #6), SadnessWillSear (victor #7), Dolter (victor #8 x1.1), murim (victor #9), kent (victor #10), bunnylikemoney (victor #11), [Karcher] (victor #12 x1.2), Isak- (victor #13), OctopuSSX (victor #14), Kingling (victor #15), vljoy209 (victor #16), Toilet Player (victor #17), fedoragoose (victor #18 x1.1), runnysunny (victor #19 x1.2), Jarran (victor #20), zonelouise (victor #21), dantedel221 (victor #22), sybau technique (victor #23), BlaakCat (victor #24), RAFUNA (victor #25), Hifkil (victor #26), Ryuzaki (victor #27), Homutan (victor #28), monte (victor #29), Thundur (victor #30 x1.1), Peterbot (victor #31), yadon (victor #32 x1.1) |
+| 908 | 7.79 | 15 Voices — Non-breath oblige [no buresu] | worst hr player (verified), Plasma (victor #1), mrekk (victor #2), JackPaX (victor #3), badeu (victor #4) |
+| 909 | 7.79 | Aoi feat. Sennzai — Bloody Garden [AGTeru's Endless Blazing] | MALISZEWSKI (verified) |
+| 910 | 7.79 | t+pazolite — cheatreal [Extra] | yodeston (verified), uminekl (victor #1), Azer (victor #2 x1.1), W A R P A T H (victor #3), A21 (victor #4 x1.1), L4plus1 (victor #5), ka1rskiy (victor #6) |
+| 911 | 7.79 | Thousand Leaves — Kissing the Tears [Acquiescence] | ChillierPear (verified), Oosha (victor #1), Pancho (victor #2), Rlsc (victor #3), Zpinxx (victor #4), EzChock (victor #5), Gurbzy (victor #6), Mac (victor #7), -pare (victor #8 x1.1), DaHuJka (victor #9), boleks (victor #10 x1.1), Rizer (victor #11), nightlywind (victor #12), mniminwoo (victor #13 x1.1), -Karu (victor #14 x1.1), lil bread (victor #15), RYPSON (victor #16), Hagawobla (victor #17 x1.1), kent (victor #18), GSBlank (victor #19), twennity (victor #20), EyesNeverOpen (victor #21 x1.1), Zever (victor #22), Sandron (victor #23), sharytory (victor #24 x1.1), Alina Gray (victor #25), Sh4rq_ (victor #26 x1.2), Stoof (victor #27 x1.2), TomoChen (victor #28 x1.1), rektygon (victor #29), [RyuTell] (victor #30 x1.2), toybot (victor #31 x1.1), [Eclipse] (victor #32 x1.1), Kotsik (victor #33 x1.2), paulthebest (victor #34 x1.2), Antaanar (victor #35), Uzumaki (victor #36), Darnix (victor #37), ozy (victor #38 x1.2), Umatza (victor #39) |
+| 912 | 7.79 | goreshit — semantics: the benzo chronicles, part 2 [a ray of hope in this temporary world] | bunnylikemoney (verified), MALISZEWSKI (victor #1 x1.1), murim (victor #2), Tutel (victor #3), Trail Mix (victor #4), Sh4rq_ (victor #5), NathanRam1918 (victor #6), Crystal (victor #7), rafal (victor #8), honbae (victor #9), 4k110sh1 (victor #10), lolol235 (victor #11), Exarch (victor #12 x1.1), everless (victor #13), fedoragoose (victor #14), lovetap (victor #15), SadnessWillSear (victor #16), desuqe (victor #17 x1.2), Lesperry (victor #18), EthantrixV3 (victor #19 x1.1), MiMiTooU (victor #20), GodRoPoNiKa (victor #21), anizaka (victor #22), pawb (victor #23) |
+| 913 | 7.79 | Billain & Vorso — Transhumanist [*.] | MALISZEWSKI (verified x1.1), desuqe (victor #1 x1.1), GodRoPoNiKa (victor #2), Nekore (victor #3), love katagiri (victor #4) |
+| 914 | 7.79 | Sabadu — A Very Polish Christmas [Feel the Wrath of Polish Santa] | desuqe (verified), EZChamp (victor #1), VizerX (victor #2 x1.1), Finney (victor #3), criller (victor #4), HandsomeMe (victor #5), GabiBoltZ (victor #6), Hibiki (victor #7 x1.1), fragranceofpage (victor #8 x1.1), -Atour- (victor #9), Tutel (victor #10), Dugyy (victor #11), yodeston (victor #12), murim (victor #13), koshatina1 (victor #14), Fametime (victor #15 x1.1), Ui chan (victor #16) |
+| 915 | 7.79 | gmtn. (witch's slave) — furioso melodia (2017 VIP) [Extra] | NathanRam1918 (verified) |
+| 916 | 7.79 | DragonForce — Soldiers of the Wasteland [Legend] | Abyssal (verified), BTMC (victor #1), nicki1324 (victor #2), im a fancy lad (victor #3), Aoi Kiseki (victor #4), Saymel (victor #5), gamer228666 (victor #6), DazzLE_Wind (victor #7), [Karcher] (victor #8), 4k110sh1 (victor #9), Viveliam (victor #10), _Kaczek_ (victor #11), MegaMK (victor #12), bunnylikemoney (victor #13), ChillierPear (victor #14), MrNobady (victor #15), murim (victor #16), Sh4rq_ (victor #17), criller (victor #18 x1.1), elsi (victor #19), NOUMEN BREAK (victor #20), Suyong_ (victor #21), NathanRam1918 (victor #22), MineFrostID (victor #23), Juicy (victor #24), wuhua (victor #25 x1.1), EZChamp (victor #26) |
+| 917 | 7.78 | Teminite & MDK — Space Invaders [Dimensional Virtual Arcade] | Zeklewa (verified), WhiteCat (victor #1 x1.1), badeu (victor #2), a12456 (victor #3), MoeYandere (victor #4), rektygon (victor #5), I LOVE HONGKONG (victor #6), -Masta- (victor #7), SrChispa (victor #8 x1.1), Akolibed (victor #9 x1.1), tsumiya (victor #10), bunnylikemoney (victor #11), criller (victor #12), V0Lc4No (victor #13), yencis (victor #14), Ghossert (victor #15), Kosiarek (victor #16), xootynator (victor #17), mrekk (victor #18) |
+| 918 | 7.78 | Pratanallis feat. Tsuyuri Karin — Ren'ai Fantasy [Illusion] | Librarian (verified), shion (victor #1), Meniwa (victor #2), Lolu (victor #3), 6Nusu9 (victor #4), Kurumiw (victor #5), MALISZEWSKI (victor #6 x1.3), rng_ (victor #7), PikaPwn (victor #8 x1.1), Mathi (victor #9), Wanderio (victor #10), HeyCat_ (victor #11), EzChock (victor #12), SinqNM (victor #13), Ghossert (victor #14) |
+| 919 | 7.78 | BLANKFIELD — THE WORLD REVOLVING [Ultimate] | _Shield (verified), willy0214 (victor #1), Dugyy (victor #2), -Solar- (victor #3), mcy4 (victor #4 x1.2), RiceShower (victor #5), anjroo (victor #6), sephy (victor #7), z9a (victor #8), David Seymour (victor #9), Hibiki (victor #10 x1.1), LogiDASH (victor #11), -Mahiro (victor #12), mats on osu (victor #13), Namotzu (victor #14), Bajan Canadian (victor #15), Chakrami (victor #16), pr1mary (victor #17), Name94 (victor #18), Fmi (victor #19), Bubbleman (victor #20), Netsuzou (victor #21), bananachi (victor #22 x1.1), JeadIng (victor #23), Kamensh1k (victor #24 x1.3), MblLO (victor #25), Adrean (victor #26), pizzouilleee (victor #27), Joyi (victor #28), ProPlaysForMe (victor #29), sareemaa (victor #30), SlicedAvocado (victor #31), Reimedd (victor #32), paxyh (victor #33), Alfiu (victor #34), miah1 (victor #35), Seamie (victor #36), Kyori (victor #37), Tommy315 (victor #38 x1.2), Filizanowski (victor #39), KevDawg (victor #40), tortelliniii (victor #41) |
+| 920 | 7.78 | Asriel — Raison D'etre [EXist] | puppy (verified), xootynator (victor #1 x1.1), Shima Rin Dango (victor #2), bsm (victor #3), MALISZEWSKI (victor #4 x1.1) |
+| 921 | 7.78 | Imperial Circus Dead Decadence — Danzai No Honoo To Koibito-Tachi No Rondo [Someday they will meet again.] | Mizeree (verified), Kluchen (victor #1), parkrat (victor #2), Rizer (victor #3), shouponpon (victor #4), i love manosaba (victor #5 x1.1), ozy (victor #6), Musty (victor #7 x1.1), murim (victor #8), yodeston (victor #9), HikkaSka (victor #10), Meower (victor #11), GodRoPoNiKa (victor #12), Xemtin (victor #13), rumii (victor #14 x1.1), SadnessWillSear (victor #15), macabea (victor #16), defii (victor #17) |
+| 922 | 7.78 | Kalmah — Swamphell [Possession] | worst hr player (verified), EZChamp (victor #1) |
+| 923 | 7.78 | Minatsu Eru — Kessen [THE FINAL] | treyarch (verified), EvilGamings (victor #1) |
+| 924 | 7.78 | Dragon Guardian — Shikkoku no Shogun Regius [The Corrupted Fate of a Saint, Burning Rain Washing Away the Decaying Souls] | wuhua (verified x1.1), yodeston (victor #1), Sh4rq_ (victor #2), Hifkil (victor #3), [ Zane ] (victor #4), Toesu (victor #5), monte (victor #6), Zanzabar (victor #7), Rebo (victor #8), murim (victor #9), killer2007 (victor #10), raffytaffy (victor #11), ASecretBox (victor #12 x1.3), lil bread (victor #13), vljoy209 (victor #14), Isak- (victor #15), EzChock (victor #16), -Hatsune Miku (victor #17), MumeiLover (victor #18), PikaPwn (victor #19 x1.1), RAFUNA (victor #20), Traz (victor #21), ValueOrBluff (victor #22), Dextrol (victor #23), le pauvre bil (victor #24), Binninja (victor #25), Bry (victor #26), Nature angel (victor #27) |
+| 925 | 7.78 | sokoninaru — Tenohira de odoru [Dancer] | Mlaw (verified), Aoi Kiseki (victor #1), Varvalian (victor #2), azr8 (victor #3), KoaLeahq (victor #4), Woofel (victor #5), Unexpected (victor #6), ruirui (victor #7), Mathi (victor #8), Karuna (victor #9), Saymel (victor #10), Rupertion (victor #11 x1.1), decaten (victor #12 x1.1), xep (victor #13), MegaMK (victor #14), cavoeboy (victor #15), Melvr (victor #16), bsm (victor #17), justman (victor #18), chocomint (victor #19 x1.1), VoProSSoFF (victor #20), POMAH (victor #21 x1.1), supernoob2018 (victor #22), z9a (victor #23), gnahus (victor #24 x1.1), Mastasz (victor #25), MALISZEWSKI (victor #26 x1.1), Nymphe (victor #27), Zpinxx (victor #28), Daisuke Narotan (victor #29 x1.1), Tim Kackner (victor #30), xootynator (victor #31 x1.3), AmaoTchoupi (victor #32), Antolions (victor #33), Hellotomlol225 (victor #34), Zucchiniii (victor #35 x1.1), Ethermeral (victor #36), desuqe (victor #37 x1.1), Zentoro (victor #38 x1.1) |
+| 926 | 7.78 | Void_Chords feat. Yui Mugino — LIES & TIES [Deception] | yencis (verified), Sherbet (victor #1 x1.1), MALISZEWSKI (victor #2 x1.1) |
+| 927 | 7.78 | U1 overground — Dopamine [C8H11NO2] | Suyung_ (verified), puppy (victor #1) |
+| 928 | 7.78 | bye2 — Wheel of Fate [Unlucky] | Moonlit111 (verified) |
+| 929 | 7.78 | kessoku band — Guitar to Kodoku to Aoi Hoshi (Hayakou Bootleg) [Auriga's Ultra] | fleuphy (verified x1.1), CpxG (victor #1), duerpv4 (victor #2), Cossin (victor #3), Leasurex (victor #4), Mariskiy Modnik (victor #5), verfex (victor #6), HandsomeMe (victor #7 x1.1), A21 (victor #8) |
+| 930 | 7.78 | Shade — Ontology [Brutal King] | Aricin (verified x1.2), cavoeboy (victor #1), Arnold24x24 (victor #2 x1.1), Varvalian (victor #3 x1.2), FlyingTuna (victor #4), jixxi (victor #5), Viveliam (victor #6), nicki1324 (victor #7), _Shield (victor #8), SeeL (victor #9), Apostol (victor #10 x1.2), wudci (victor #11 x1.2), im a fancy lad (victor #12 x1.1), puppy (victor #13 x1.2), KonKonKinakoN (victor #14), kodama (victor #15 x1.3), kurtis- (victor #16 x1.2), MegaMK (victor #17 x1.1), F2X (victor #18), R1cho (victor #19), AlmightyDoor (victor #20 x1.2), Myonpaku (victor #21), ArmaniDilbo (victor #22), scylla (victor #23), I LOVE HONGKONG (victor #24), Zeisen Udongein (victor #25 x1.1), nejzha (victor #26), gnahus (victor #27 x1.1), cihp (victor #28 x1.2), 4k110sh1 (victor #29 x1.2), Tartis (victor #30 x1.2), eddy (victor #31 x1.2), calebshucks (victor #32 x1.1), lil bread (victor #33), Tim Kackner (victor #34), Etfard (victor #35), Tutel (victor #36), ricoel (victor #37 x1.1), pawb (victor #38 x1.2), Another Guy (victor #39 x1.2), Flemes (victor #40) |
+| 931 | 7.78 | sasakure.UK — Hisekai Harmonize feat. Kagamine Rin [Harmonize] | VilaZ (verified), Maiaz (victor #1), YuuSakku (victor #2), Fleh (victor #3), Failing (victor #4), SurvivorX4 (victor #5), sharytory (victor #6), FlyingTuna (victor #7 x1.1), Lesperry (victor #8), AllyrD (victor #9 x1.1), xootynator (victor #10 x1.3), yencis (victor #11), BTMC (victor #12), WiggleCalt (victor #13), Kamensh1k (victor #14 x1.1), NYASH (victor #15 x1.1) |
+| 932 | 7.78 | SICK HACK — Watashi dake Yuurei [drunk] | MALISZEWSKI (verified x1.2), worst hr player (victor #1), Shiox (victor #2 x1.2), EZChamp (victor #3) |
+| 933 | 7.78 | Tohsaka Yura — -Vol- [Knowledge's Extreme] | [Karcher] (verified x1.1) |
+| 934 | 7.78 | Ponchi feat. haxchi — Nyanderful <3 Summer!! [Everyday <3 Summer~!!] | Zucchiniii (verified x1.1), [Karcher] (victor #1 x1.1), bunnylikemoney (victor #2), Pablohh (victor #3) |
+| 935 | 7.78 | Memme — Plasma Gun [LMT's Obliteration] | MAREK MARUCHA (verified), Woey (victor #1 x1.1), criller (victor #2 x1.1), i love manosaba (victor #3 x1.1), AlmightyDoor (victor #4), razorfruit (victor #5), Kenny McCormick (victor #6 x1.1), Dropinx (victor #7), mcy4 (victor #8), UberFazz (victor #9 x1.1), dench (victor #10 x1.2), Pancho (victor #11), Taldux (victor #12), wuhua (victor #13 x1.1), Dsan (victor #14), MALISZEWSKI (victor #15 x1.3), CutPaper (victor #16 x1.1), worst hr player (victor #17 x1.3), Daf0nz (victor #18), Bouquetdor (victor #19), orngoos (victor #20), EthantrixV3 (victor #21 x1.1), Gonzah (victor #22 x1.1), k4rnu1 (victor #23 x1.1), Tutel (victor #24), nooneloves (victor #25), Ivaxa (victor #26 x1.1), Pipipupu997 (victor #27), nwd (victor #28 x1.1) |
+| 936 | 7.78 | Musealcal Eggscrements — EGGS!!! III - back from ze grave [JEFF'S EGGSTREME] | trumpatino69 (verified), gilgamesh815 (victor #1), HaSappy (victor #2), AlefGdxD (victor #3 x1.1) |
+| 937 | 7.77 | GALNERYUS — DESTINY [A THOUSAND WISHES] | MidC (verified), NaPiii_ (victor #1), Pablohh (victor #2), bunnylikemoney (victor #3), Dessiderium (victor #4), Xemtin (victor #5), yodeston (victor #6), Saymel (victor #7), Mathi (victor #8), Sh4rq_ (victor #9), trumpatino69 (victor #10) |
+| 938 | 7.77 | Nekomata Master+ — encounter [Disarray] | chocomint (verified x1.1), decaten (victor #1), suntanCTM (victor #2), Lantis (victor #3), EthantrixV3 (victor #4 x1.1), ZaNy_ (victor #5 x1.1), Mr Wang (victor #6) |
+| 939 | 7.77 | ShinRa-Bansho — Dramatic Hizakurige [Athy's Endless Dream] | Vaxei (verified), Bubbleman (victor #1), DazzLE_Wind (victor #2), [Karcher] (victor #3), MALISZEWSKI (victor #4 x1.1), Mathi (victor #5), SL1PER (victor #6), EzChock (victor #7), Melvr (victor #8), Tutel (victor #9) |
+| 940 | 7.77 | Suzaku vs. Genbu — Himiko [Makii's BLACK ANOTHER+] | everless (verified) |
+| 941 | 7.77 | Sakuzyo — Lantagraph [Impressionism] | criller (verified) |
+| 942 | 7.77 | Crimson Shadows — Rise Of The Fallen Souls [The Undying Oath] | Dugyy (verified) |
+| 943 | 7.77 | BABYMETAL — Road of Resistance [Determined] | ASecretBox (verified x1.1), Mathi (victor #1), etn (victor #2), Umbre (victor #3), Rupertion (victor #4), MrNobady (victor #5), Risiing (victor #6), justman (victor #7), Varvalian (victor #8), KyoouN (victor #9), nicki1324 (victor #10), Reedkatt (victor #11), Pablohh (victor #12), dench (victor #13), MALISZEWSKI (victor #14 x1.1), aimbotcone (victor #15), AxewB (victor #16 x1.1), Thundur (victor #17 x1.1), Warinn (victor #18), Mastasz (victor #19), Mlaw (victor #20), bunnylikemoney (victor #21), -Karu (victor #22 x1.1), taro (victor #23), rektygon (victor #24 x1.2), VoProSSoFF (victor #25), [Karcher] (victor #26 x1.2), PikaPwn (victor #27 x1.1), bocchicookie (victor #28 x1.1), Stoof (victor #29), Tim Kackner (victor #30), Arakii (victor #31), Xemtin (victor #32), NeliNyan (victor #33), fireblaze3028 (victor #34), Exxotl (victor #35), wuhua (victor #36 x1.1), yodeston (victor #37), TheNexusGamer (victor #38), zonelouise (victor #39), Rebo (victor #40), uatzap (victor #41), monte (victor #42), RAFUNA (victor #43), lil bread (victor #44), gronekkk (victor #45) |
+| 944 | 7.77 | Mrs. GREEN APPLE — Ao to Natsu (katagiri Bootleg) (Sped Up Ver.) [quantumvortex's Extreme] | yencis (verified), splenty (victor #1), Leasurex (victor #2), Ruyaya (victor #3), exen47 (victor #4), Bajan Canadian (victor #5), fallenbtw (victor #6 x1.2), Nymphe (victor #7) |
+| 945 | 7.77 | -45 — Kuina [When They Cry] | xootynator (verified x1.3), yencis (victor #1), HandsomeMe (victor #2), EvilGamings (victor #3) |
+| 946 | 7.77 | Camellia — Exit This Earth's Atomosphere [Evolution] | worst hr player (verified), mcy4 (victor #1), badeu (victor #2), EZChamp (victor #3), MALISZEWSKI (victor #4 x1.1) |
+| 947 | 7.77 | Street — Hestia [Mir's Pyrtaneum] | chocomint (verified x1.1), im a fancy lad (victor #1), Kenny McCormick (victor #2 x1.1), MALISZEWSKI (victor #3 x1.1), I LOVE HONGKONG (victor #4), mcy4 (victor #5), yumenoshima (victor #6), Chicony (victor #7), Allegrissimo (victor #8), HandsomeMe (victor #9), 6Nusu9 (victor #10), ruyu (victor #11 x1.1), k4rnu1 (victor #12), Alfiu (victor #13 x1.1), badeu (victor #14), trigon (victor #15), misha awa (victor #16), criller (victor #17), noncycle (victor #18) |
+| 948 | 7.77 | Mutsuhiko Izumi — Tengoku to Jigoku [Ultra] | EZChamp (verified) |
+| 949 | 7.77 | BABYMETAL — Arkadia [Extreme] | [Karcher] (verified x1.2), adomeium (victor #1), Umbre (victor #2 x1.1), elsi (victor #3), Exarch (victor #4 x1.1), Vespirit (victor #5), sarboggly (victor #6), PikaPwn (victor #7 x1.1), Sh4rq_ (victor #8 x1.2), NaPiii_ (victor #9 x1.2), Ekoro (victor #10), Yoo Da Hee (victor #11 x1.1), NathanRam1918 (victor #12 x1.1), samuele (victor #13), Nev- (victor #14 x1.1), bunnylikemoney (victor #15 x1.2), Sturvos (victor #16), _Twent (victor #17), MyAngelVerxina (victor #18 x1.1), Toma 2 (victor #19), BlancPur (victor #20 x1.2), Suyung_ (victor #21 x1.2), DonnieGG (victor #22), minefieldsurfer (victor #23), pawb (victor #24), MALISZEWSKI (victor #25 x1.1), bocchicookie (victor #26 x1.1), lil bread (victor #27), mcy4 (victor #28 x1.3), Tutel (victor #29 x1.2), 4 Fun Gaymer (victor #30 x1.1), WooperFan1 (victor #31), rlsc1109 (victor #32), Saymel (victor #33 x1.2), monte (victor #34 x1.2), uatzap (victor #35), 13roil (victor #36), ASecretBox (victor #37 x1.3), MALESHEVSKI (victor #38), Impowster (victor #39 x1.1), meowpressYS (victor #40 x1.1) |
+| 950 | 7.77 | Camellia ft. Yukacco — Be Wild [Inspiration] | Raikouhou (verified) |
+| 951 | 7.76 | Yousei Teikoku — Kuusou Mesorogiwi [Prophecy] | _Shield (verified), TWOJA STARA (victor #1), Mathi (victor #2), A21 (victor #3), Aoi Kiseki (victor #4), DazzLE_Wind (victor #5), tekkito (victor #6 x1.1), Daisuke Narotan (victor #7 x1.1), big snag (victor #8), lovetap (victor #9), My Angel Anzu (victor #10 x1.1), MegaMK (victor #11), Bajan Canadian (victor #12), Polle (victor #13), I LOVE HONGKONG (victor #14), chocomint (victor #15 x1.1), Spektre (victor #16), ZeitFrost (victor #17), Nayro (victor #18), 13roil (victor #19), NovatoKing (victor #20), Fleh (victor #21), wuhua (victor #22 x1.1), Jakson (victor #23), MALISZEWSKI (victor #24 x1.3), monte (victor #25), Mekeyo (victor #26), yodeston (victor #27), WiggleCalt (victor #28), ka1rskiy (victor #29) |
+| 952 | 7.76 | Laser Imouto — Prismatix [Angelic Beauty] | PikaPwn (verified x1.1), fedoragoose (victor #1 x1.1), mcy4 (victor #2 x1.3), bunnylikemoney (victor #3 x1.2), Nekkid (victor #4 x1.1), fragranceofpage (victor #5 x1.2), ASecretBox (victor #6 x1.3), tsumiya (victor #7 x1.2), Niali (victor #8 x1.1), mrekk (victor #9 x1.3), etn (victor #10 x1.2), misha awa (victor #11 x1.1), Midarna (victor #12 x1.1), EZChamp (victor #13 x1.2), Saskatchewan (victor #14 x1.1), Saymel (victor #15 x1.2), Alfrah (victor #16 x1.1), wuhua (victor #17 x1.3), papercandle (victor #18 x1.2), NaPiii_ (victor #19 x1.2), Rebo (victor #20 x1.2), chaotic_turtle (victor #21 x1.2), orngoos (victor #22 x1.2), monte (victor #23 x1.2), smozhen (victor #24 x1.2), z9a (victor #25 x1.2), Suyung_ (victor #26 x1.2), LordGabriel (victor #27 x1.2), MineFrostID (victor #28 x1.2), MALISZEWSKI (victor #29 x1.3), Raikouhou (victor #30 x1.2), miah1 (victor #31 x1.2), Hifkil (victor #32 x1.2), runnysunny (victor #33 x1.3), Fleh (victor #34 x1.2), Chipori (victor #35 x1.2), ChocoPafe (victor #36 x1.3), GALNERYUS (victor #37 x1.2), def (victor #38 x1.2), killer2007 (victor #39 x1.2), Exxotl (victor #40 x1.2), Umbre (victor #41 x1.3), Aerora (victor #42 x1.1), argweid (victor #43 x1.2), MioMilo (victor #44 x1.1), Moonlit111 (victor #45 x1.2), Zentoro (victor #46 x1.2), Nekoyase (victor #47 x1.1), yodeston (victor #48 x1.2) |
+| 953 | 7.76 | Unleash The Archers — Soulbound [Inseverable] | Umbre (verified), Sh4rq_ (victor #1), Skellers (victor #2), XenoPenguino (victor #3), Suyung_ (victor #4 x1.2) |
+| 954 | 7.76 | Chroma — Destroy, Destroy, Destroy The Happy End [...] | MALISZEWSKI (verified x1.1) |
+| 955 | 7.76 | Imperial Circus Dead Decadence — Hyakki Yakou -Pandemonic Night Parade- [Youkai] | mcy4 (verified), Saymel (victor #1), toon (victor #2), AdonisXVIII (victor #3), Tutel (victor #4), Rammu (victor #5 x1.1), Nekore (victor #6), Orkay (victor #7), NOUMEN BREAK (victor #8), misha awa (victor #9 x1.1), Zentoro (victor #10), -Solar- (victor #11), Nevzz (victor #12) |
+| 956 | 7.76 | Ado — USSEEWA [?] | _Shield (verified), Red_Pixel (victor #1), Woey (victor #2 x1.1), Deeto (victor #3), Suyung_ (victor #4), Bonk (victor #5 x1.2), L4plus1 (victor #6), willy0214 (victor #7), mcy4 (victor #8), Daf0nz (victor #9), worst hr player (victor #10 x1.1), MALISZEWSKI (victor #11 x1.3), Vivaru (victor #12), A21 (victor #13 x1.1), SinqNM (victor #14), Alfiu (victor #15) |
+| 957 | 7.76 | RD-Sounds feat. Meramipop — enemy of the society [Sin] | Bubbleman (verified), xootynator (victor #1 x1.1), fedoragoose (victor #2) |
+| 958 | 7.76 | tn-shi — the wind's final wish [Crescendo] | saiyku (verified x1.2), ozy (victor #1), Victoor (victor #2), Rinyeki (victor #3), Hifkil (victor #4), uatzap (victor #5), lil bread (victor #6), ASecretBox (victor #7 x1.3), Mekeyo (victor #8), Sunwraith (victor #9 x1.1), zfire (victor #10), Kotsik (victor #11), bunnylikemoney (victor #12), monte (victor #13), Bry (victor #14), konjihi (victor #15), Gurbzy (victor #16), -Hatsune Miku (victor #17), Minecraft s (victor #18), Dumb-Andy (victor #19), [Karcher] (victor #20 x1.2), VLADYSLAV (victor #21), katalashka son (victor #22) |
+| 959 | 7.76 | steelplus — Skywired Beatscape [Alteristia (ft. Megafan)] | JackPaX (verified), MALISZEWSKI (victor #1 x1.1), FlyingTuna (victor #2), Wanderio (victor #3) |
+| 960 | 7.76 | Risk Junk — quaver (Cut Ver.) [Ditzy Doo's Expert+] | desuqe (verified x1.1) |
+| 961 | 7.76 | kamome sano Electric Orchestra — FIN4LE ~Shuushisen no Kanata e~ [AyyLazy's GR4VITY] | Bubbleman (verified), Kenny McCormick (victor #1 x1.1), waste- (victor #2), MALISZEWSKI (victor #3 x1.1), Twilight (victor #4) |
+| 962 | 7.76 | TEARS OF TRAGEDY — Epitaph [Poem] | bunnylikemoney (verified), nicki1324 (victor #1), SL1PER (victor #2), wuhua (victor #3 x1.1), Pablohh (victor #4), MALISZEWSKI (victor #5 x1.1), MineFrostID (victor #6), Zpinxx (victor #7), KOCT9H (victor #8), PinkEyeFan2013 (victor #9) |
+| 963 | 7.76 | Falcom Sound Team jdk — Belief [LMT's Extra] | NathanRam1918 (verified) |
+| 964 | 7.76 | naotyu- — Her Majesty [Majesty] | ncrohawk (verified), MALISZEWSKI (victor #1 x1.1), Eurenel (victor #2) |
+| 965 | 7.76 | t+pazolite — Gumbarlzo! [Don't mind her, she is a bit silly] | Suyung_ (verified), NeliNyan (victor #1), desuqe (victor #2 x1.1), GabberSS (victor #3), Mizeree (victor #4) |
+| 966 | 7.76 | PinocchioP — Reincarnation Apple feat. Hatsune Miku [Horsace's Favorite Apple] | gnahus (verified x1.1), puppy (victor #1), fragranceofpage (victor #2), Raikouhou (victor #3), Allegrissimo (victor #4), Plasma (victor #5), Mathi (victor #6) |
+| 967 | 7.75 | Camellia — Stealth-Dash [Expanse] | MALISZEWSKI (verified) |
+| 968 | 7.75 | Kokoko Hachikyu — Chocooo [Extreme] | yadon (verified), z9a (victor #1), argweid (victor #2), MiMiTooU (victor #3), Jerma985 (victor #4), Exxotl (victor #5), JackPaX (victor #6), MineFrostID (victor #7), Akolibed (victor #8 x1.1), NeliNyan (victor #9 x1.1), john kukubird (victor #10), Zralf (victor #11), Moonlit111 (victor #12), xeb (victor #13) |
+| 969 | 7.75 | xi — Ascension to Heaven [Before the Final Moment] | FreeDom (verified), _Twent (victor #1), Risiing (victor #2), Aoi Kiseki (victor #3), Mathi (victor #4), Utami (victor #5 x1.1), MrPotato (victor #6), Varvalian (victor #7), BoshyMan741 (victor #8), Rizer (victor #9), Woofel (victor #10), wuhua (victor #11 x1.1), Zpinxx (victor #12), sarboggly (victor #13), zonelouise (victor #14), -Karu (victor #15 x1.1), Victoor (victor #16), decaten (victor #17), TWOJA STARA (victor #18), Ryugia (victor #19), PikaPwn (victor #20 x1.1), dench (victor #21 x1.1), LoidKun (victor #22 x1.1), Hexikey (victor #23), -Ke15 (victor #24), ssubinism (victor #25), Raidd (victor #26), MALISZEWSKI (victor #27 x1.1), Gurbzy (victor #28), Stecki (victor #29), nobully (victor #30), monte (victor #31), vljoy209 (victor #32), fedoragoose (victor #33) |
+| 970 | 7.75 | Oxalis — Senuere [Sacred Lake] | Flameztear (verified) |
+| 971 | 7.75 | GALNERYUS — HEAVENLY PUNISHMENT [ETERNAL DAMNATION] | Viveliam (verified), theez (victor #1), Varvalian (victor #2), Thundur (victor #3 x1.1), etn (victor #4), BoshyMan741 (victor #5), mrekk (victor #6 x1.2), Mathi (victor #7), MALISZEWSKI (victor #8), yiyi (victor #9), Rebo (victor #10), mniminwoo (victor #11), [Karcher] (victor #12 x1.2), Rizer (victor #13), Lexalia (victor #14), murim (victor #15), Xemtin (victor #16), worst hr player (victor #17), Tutel (victor #18 x1.2), rektygon (victor #19 x1.2), -Karu (victor #20 x1.1), Cheyne (victor #21 x1.2), everless (victor #22), Remyuu (victor #23), sarboggly (victor #24), bunnylikemoney (victor #25 x1.2), vljoy209 (victor #26), Sh4rq_ (victor #27), Gurbzy (victor #28), saiyku (victor #29 x1.2), Kosiarek (victor #30), Dessiderium (victor #31), Sobu (victor #32), mcy4 (victor #33 x1.2), yip (victor #34), Penguo (victor #35), argweid (victor #36 x1.2) |
+| 972 | 7.75 | Camellia — #1f1e33 (#00102g version) [Violetta] | Michni (verified), Suyung_ (victor #1), mcy4 (victor #2), Azer (victor #3 x1.1) |
+| 973 | 7.75 | penoreri — Reverenced Flower [lu^3's VIVID] | Trail Mix (verified) |
+| 974 | 7.75 | Kuroneko Dungeon — Lilieze to Enryuu Laevateinn [Melltigedig] | Welter (verified), MineFrostID (victor #1), _Twent (victor #2), Bubbleman (victor #3), Rebo (victor #4), Kenny McCormick (victor #5 x1.1), Kamensh1k (victor #6), NeliNyan (victor #7) |
+| 975 | 7.75 | TUYU — Daemonisch [Cacodemon] | willy0214 (verified), criller (victor #1 x1.1), BoshyMan741 (victor #2), Aricin (victor #3), Varvalian (victor #4), suntanCTM (victor #5 x1.1), chocomint (victor #6 x1.1), LaBron Jayms (victor #7), Kariyu (victor #8), NathanRam1918 (victor #9), Zeisen Udongein (victor #10 x1.1), Npoolyim (victor #11), Hakui Koyori (victor #12 x1.1), Razei (victor #13 x1.1), razorfruit (victor #14 x1.2), Wanderio (victor #15), MALISZEWSKI (victor #16 x1.3), Bronya (victor #17), -Petar (victor #18), AllyrD (victor #19), Guyan (victor #20), zmecha (victor #21), NOUMEN BREAK (victor #22), KevDawg (victor #23), Hexikey (victor #24), lizzzil (victor #25), murim (victor #26), Bubbleman (victor #27), Mathi (victor #28) |
+| 976 | 7.75 | litmus* — Dizzolve [nivis] | worst hr player (verified x1.1), WindowLife (victor #1), MALISZEWSKI (victor #2) |
+| 977 | 7.75 | xi-on — Reichi no Taiyou Shinkou ~ Nuclear Fusion [Belief in Sun] | Emchi (verified), 47w47 (victor #1) |
+| 978 | 7.75 | gmtn. (witch's slave) — furioso melodia [Wrath] | chocomint (verified x1.3), firebat92 (victor #1), im a fancy lad (victor #2), kablaze (victor #3), A21 (victor #4), BTMC (victor #5), wudci (victor #6), bsm (victor #7), [Karcher] (victor #8), Dustice (victor #9), Failing (victor #10), okinamo (victor #11 x1.1), MegaMK (victor #12), EZChamp (victor #13), MALISZEWSKI (victor #14 x1.1), supernoob2018 (victor #15), NathanRam1918 (victor #16), Nongsa (victor #17 x1.1), mcy4 (victor #18), 6Nusu9 (victor #19), CharleLee (victor #20), Lesperry (victor #21), Kamensh1k (victor #22 x1.1), Raikouhou (victor #23), EthantrixV3 (victor #24 x1.1), rng_ (victor #25), JGLF (victor #26), yencis (victor #27), NeliNyan (victor #28), PikaPwn (victor #29 x1.1), miah1 (victor #30), desuqe (victor #31), fragranceofpage (victor #32 x1.2), ordinary (victor #33), RafaMat (victor #34), Alfiu (victor #35 x1.1), Murzikk (victor #36) |
+| 979 | 7.75 | Release Hallucination — Chronostasis [Vibrant Petals Flutter in The Air] | desuqe (verified x1.1), bocchicookie (victor #1 x1.1), mcy4 (victor #2 x1.1), NathanRam1918 (victor #3) |
+| 980 | 7.75 | Linkin Park — A Line In The Sand [Betrayal] | MALISZEWSKI (verified x1.1), GamerPro3000 (victor #1), BioTyC (victor #2), SHONGLIFAN (victor #3 x1.1) |
+| 981 | 7.75 | AAAA — Hazukashigariya no Toy Soldier [Brave Toy Soldier] | lovetap (verified), mcy4 (victor #1), Kingling (victor #2), conradmittn (victor #3), MALISZEWSKI (victor #4 x1.1), Lightningfox (victor #5), Welter (victor #6), xymbii (victor #7), TTv_UFO (victor #8 x1.1), [Karcher] (victor #9), -Kedama (victor #10 x1.1) |
+| 982 | 7.75 | Jea — snows ~Soshite Kiseki~ [Last Regrets] | A N T O N I O (verified x1.1), willy0214 (victor #1), Yuichi (victor #2), Pablohh (victor #3), zubs (victor #4 x1.1), ozy (victor #5), RAFUNA (victor #6), misha awa (victor #7 x1.1), Gurbzy (victor #8), spray- (victor #9), MALISZEWSKI (victor #10 x1.2), SL1PER (victor #11), Mastasz (victor #12), ASecretBox (victor #13 x1.3), mcy4 (victor #14 x1.3), fedoragoose (victor #15), criller (victor #16 x1.1), Homutan (victor #17), Welter (victor #18), ur cute (victor #19 x1.1), fruit cup (victor #20), lil bread (victor #21), killer2007 (victor #22 x1.1), Hagawobla (victor #23 x1.1), AlexusChristus (victor #24), GodRoPoNiKa (victor #25), yutro (victor #26), yadon (victor #27 x1.1), Darnix (victor #28), ricoel (victor #29 x1.1), puffonxe (victor #30 x1.1), Hober38 (victor #31), Thundur (victor #32 x1.1), Rizer (victor #33), KEKW_ (victor #34), AstroVnz (victor #35 x1.1), WooperFan1 (victor #36 x1.1), fij (victor #37), Rupertion (victor #38 x1.1), Ryuzaki (victor #39), NathanRam1918 (victor #40), i love manosaba (victor #41 x1.1), worst hr player (victor #42 x1.1) |
+| 983 | 7.75 | Ado — Show [Minna de Utai ma Show!!] | lovetap (verified), I LOVE HONGKONG (victor #1), criller (victor #2 x1.1), HikkaSka (victor #3), fragranceofpage (victor #4 x1.1), CharleLee (victor #5), Michni (victor #6), AllyrD (victor #7), Stixe (victor #8), nicebroccoli (victor #9), Jitterish (victor #10), Srr (victor #11), ILX (victor #12), shwq (victor #13), flowering (victor #14), vin (victor #15) |
+| 984 | 7.75 | Cranky — R176 [Short Edit] [ULTRA] | BoshyMan741 (verified), MALISZEWSKI (victor #1) |
+| 985 | 7.75 | Getty vs. DJ DiA — Ops:Code -Rapture- [Stealth Operation] | Karuna (verified), ruyu (victor #1 x1.1), AllyrD (victor #2), HandsomeMe (victor #3), FlyingTuna (victor #4 x1.1) |
+| 986 | 7.75 | Camellia — Kono Hoshi de.... (20th Anniversary Remake) [Loli's Extreme] | ZaNy_ (verified x1.1) |
+| 987 | 7.75 | Ado — Vivarium [Even the Most Withered Petals Still Yearn to Bloom] | kablaze (verified) |
+| 988 | 7.74 | Ouse Akira — Sacrifice [After Checkmate] | [Karcher] (verified x1.2), Regou (victor #1), seegii (victor #2), Alfrah (victor #3 x1.1), rektygon (victor #4 x1.2), Varvalian (victor #5), MALISZEWSKI (victor #6 x1.2), i love manosaba (victor #7 x1.1), Rupertion (victor #8 x1.3), Kariyu (victor #9), Sieu Phan Dong (victor #10), lifeline (victor #11), Rlsc (victor #12), minefieldsurfer (victor #13), -pare (victor #14 x1.1), MarilBee (victor #15), Crystal (victor #16), AllyrD (victor #17 x1.1), LoidKun (victor #18 x1.1), Ahrome (victor #19), Timur (victor #20), bocchicookie (victor #21 x1.1), Suyung_ (victor #22 x1.2), Tommy315 (victor #23 x1.2), Clarity (victor #24), calebshucks (victor #25 x1.1), Hellotomlol225 (victor #26), tfge (victor #27 x1.1), Mathi (victor #28 x1.1), Nayro (victor #29), Niali (victor #30 x1.1), Sh4rq_ (victor #31 x1.2), monte (victor #32), yadon (victor #33), im a VSPO Guy (victor #34), Sherbet (victor #35 x1.1), justman (victor #36 x1.2), bunnylikemoney (victor #37), AmaoTchoupi (victor #38), Mornis (victor #39), rumii (victor #40 x1.1), ricoel (victor #41 x1.1), Rizer (victor #42), Tikkanen (victor #43), Tutel (victor #44 x1.2), Ramlethal (victor #45) |
+| 989 | 7.74 | BUTAOTOME — Trauma Recorder [Pain] | MALISZEWSKI (verified x1.1), toybot (victor #1 x1.1), manosaba (victor #2 x1.1), suntanCTM (victor #3 x1.1), Mathi (victor #4), BruhMoment (victor #5 x1.1), Suyung_ (victor #6 x1.2), Teacchyyy (victor #7), EthantrixV3 (victor #8 x1.1), Zucchiniii (victor #9 x1.1), rng_ (victor #10 x1.3), Yuichi (victor #11), Dugyy (victor #12), yencis (victor #13 x1.1), hidden on osu (victor #14 x1.1), Tim Kackner (victor #15), Alfiu (victor #16 x1.1), criller (victor #17 x1.1), Moonlit111 (victor #18), Sh4rq_ (victor #19 x1.1), Allegrissimo (victor #20), kr__ (victor #21), Lex_Al (victor #22), blobnom (victor #23), Lawndred (victor #24), kuzu222 (victor #25), EvilGamings (victor #26), SHONGLIFAN (victor #27 x1.1), LyeRR (victor #28) |
+| 990 | 7.74 | The Flashbulb — Chik Habit [Inhuman] | TrickyPugster (verified), bunnylikemoney (victor #1), CRIMEA (victor #2), tomadoi (victor #3 x1.1), Alyra (victor #4), -Shrek (victor #5), Mastasz (victor #6), Hober38 (victor #7), ChaiPhukChep (victor #8), JAPRON (victor #9) |
+| 991 | 7.74 | philo — God-ish [brain exe's Extreme] | Mike Tyson (verified), EthantrixV3 (victor #1 x1.1), LoidKun (victor #2) |
+| 992 | 7.74 | GALNERYUS — RAISE MY SWORD [A THOUSAND SWORDS] | sybau technique (verified), Exalon (victor #1), Raidd (victor #2), Lightedd (victor #3), Def3nderFV (victor #4), MiMiTooU (victor #5), Wez (victor #6), gamer228666 (victor #7 x1.2), Rebo (victor #8), ASecretBox (victor #9 x1.3), paulthebest (victor #10), GodRoPoNiKa (victor #11), Spacus (victor #12), -Hatsune Miku (victor #13), fireblaze3028 (victor #14), bunnylikemoney (victor #15), RAFUNA (victor #16), Gurbzy (victor #17), bobiak (victor #18), AstroVnz (victor #19), Ryuzaki (victor #20), ChocoPafe (victor #21 x1.1), Meraxei (victor #22), Zanzabar (victor #23), ur cutee (victor #24), Zever (victor #25), Tayco (victor #26), Remyuu (victor #27), zfire (victor #28), Nekkid (victor #29 x1.1), Rizer (victor #30), Gulerod (victor #31), Zonii (victor #32), NaPiii_ (victor #33 x1.2), [Karcher] (victor #34 x1.2), Froinks (victor #35), SadnessWillSear (victor #36), bocchicookie (victor #37 x1.1), Duklet (victor #38), cannibox (victor #39), will smith (victor #40) |
+| 993 | 7.74 | ShinRa-Bansho — Pink Kurage to, Sotto, Kiss o Shita. [I gently kissed the pink jellyfish.] | Rizer (verified), Flask (victor #1), i love manosaba (victor #2 x1.1), 4a463a77de8f1b5 (victor #3 x1.1), Thorfinn (victor #4), El Condor Pasa (victor #5), Mathi (victor #6), Big Z (victor #7), AstroFP (victor #8), Saymel (victor #9), chocomint (victor #10 x1.1), DazzLE_Wind (victor #11), Chrona 4G (victor #12), MALISZEWSKI (victor #13 x1.1), Razei (victor #14), mcy4 (victor #15), Enumi (victor #16), Sh4rq_ (victor #17), criller (victor #18 x1.1), resto druid (victor #19), [Karcher] (victor #20 x1.2), worst hr player (victor #21 x1.2), I LOVE HONGKONG (victor #22), Nekoyase (victor #23 x1.1), Riquiria (victor #24), rng_ (victor #25), Rammu (victor #26 x1.1), Nekkid (victor #27 x1.1), NeliNyan (victor #28), toybot (victor #29 x1.1), yukinasimp (victor #30), EthantrixV3 (victor #31 x1.1), Jakson (victor #32), Freak Fantome (victor #33 x1.1), puffonxe (victor #34 x1.1), Ruyaya (victor #35), misha awa (victor #36 x1.1), murim (victor #37), Moonlit111 (victor #38), wuhua (victor #39 x1.1), AARONGAMER1 (victor #40), ZaNy_ (victor #41 x1.1) |
+| 994 | 7.74 | yax03 — 17 yo silly EDM artist from Japan vs. the World [19 yo silly osu! mapper from Canada vs. the World] | MALISZEWSKI (verified x1.1), FlyingTuna (victor #1 x1.1) |
+| 995 | 7.74 | Fractal Dreamers — Songs Compilation [Empyreal Dreamland] | Mastasz (verified) |
+| 996 | 7.74 | MYUKKE. — Mach Roger [Maharaja] | EthantrixV3 (verified x1.1), MALISZEWSKI (victor #1 x1.3), mcy4 (victor #2), Chicony (victor #3), badeu (victor #4), mrekk (victor #5 x1.1), GabberSS (victor #6), tfge (victor #7 x1.1), ZaNy_ (victor #8 x1.1), saim (victor #9 x1.1), shwq (victor #10), Trail Mix (victor #11 x1.1), Ethan2222 (victor #12), Melvr (victor #13) |
+| 997 | 7.74 | TEARS OF TRAGEDY — Epitaph [Elegy] | Mastasz (verified x1.2), sophills (victor #1 x1.2), bunnylikemoney (victor #2 x1.2), Raikouhou (victor #3 x1.2), rektygon (victor #4 x1.2), Reedkatt (victor #5 x1.2), runnysunny (victor #6 x1.2), EZChamp (victor #7 x1.2), mrekk (victor #8 x1.3), desuqe (victor #9 x1.2), nicki1324 (victor #10 x1.2), Suyong_ (victor #11 x1.2), argweid (victor #12 x1.2), NaPiii_ (victor #13 x1.2), sarboggly (victor #14 x1.2), Utami (victor #15 x1.2), Camberos (victor #16 x1.2), Andros (victor #17 x1.2), ASecretBox (victor #18 x1.3), MALISZEWSKI (victor #19 x1.2), LordGabriel (victor #20 x1.2), orngoos (victor #21 x1.2), gamer228666 (victor #22 x1.2), saiyku (victor #23 x1.2), mcy4 (victor #24 x1.3), Tutel (victor #25 x1.2), NYASH (victor #26 x1.2), [Karcher] (victor #27 x1.3), Fobxx (victor #28 x1.2), Homutan (victor #29 x1.2), MineFrostID (victor #30 x1.2), RafaMat (victor #31 x1.2), Mike Tyson (victor #32 x1.2), kyojaku (victor #33 x1.2), MoJIHu9I_MaKcuM (victor #34 x1.2), monte (victor #35 x1.2), adomeium (victor #36 x1.2), Tikkanen (victor #37 x1.2), Exxotl (victor #38 x1.2), Umbre (victor #39 x1.3), Mathi (victor #40 x1.2), Zentoro (victor #41 x1.2) |
+| 998 | 7.74 | sokoninaru — Shinsekai Yori [ShotZ5's Extreme] | Jyuifty (verified x1.2), Eurenel (victor #1) |
+| 999 | 7.74 | Demetori — Native Faith ~ Memory of a Free Festival [Extra Stage] | Sh4rq_ (verified), MALISZEWSKI (victor #1 x1.1) |
+| 1000 | 7.74 | Utsu-P — I thought I was an angel [Ultra] | BTMC (verified), justman (victor #1), Varvalian (victor #2), xootynator (victor #3 x1.3), Hakui Koyori (victor #4 x1.1), Suyung_ (victor #5 x1.1), seegii (victor #6), Jordan The Bear (victor #7 x1.1), Frane (victor #8 x1.1), gnahus (victor #9 x1.1), Sh4rq_ (victor #10 x1.1), Hagawobla (victor #11 x1.1), Teacchyyy (victor #12 x1.1), ming0328ming (victor #13), Enumi (victor #14), murim (victor #15), nyrino (victor #16 x1.1), baoo (victor #17), Tommy315 (victor #18), Rammu (victor #19 x1.1), AdonisXVIII (victor #20), Hibiki (victor #21 x1.1), Hera_ (victor #22 x1.1), Mathi (victor #23), - Phantasma - (victor #24), Lesperry (victor #25), WiggleCalt (victor #26), lolol235 (victor #27 x1.1), Deeto (victor #28), Hober38 (victor #29), Aoi Kiseki (victor #30), yadon (victor #31 x1.1), northsign (victor #32), zeta (victor #33), Chicony (victor #34), Miisted (victor #35), kaoshii (victor #36), Rebo (victor #37), yary (victor #38 x1.1), yodeston (victor #39) |
 
 ## Points leaderboard
 
 | Rank | Player | Points |
 | --- | --- | --- |
-| 1 | mrekk | 8351.288 |
-| 2 | MALISZEWSKI | 4975.380 |
-| 3 | EZChamp | 2604.452 |
-| 4 | Kamensh1k | 2370.788 |
-| 5 | z9a | 2030.191 |
-| 6 | Raikouhou | 1916.033 |
-| 7 | NaPiii_ | 1879.088 |
-| 8 | Zentoro | 1767.376 |
-| 9 | [Karcher] | 1714.047 |
-| 10 | ASecretBox | 1666.153 |
-| 11 | worst hr player | 1584.343 |
-| 12 | willy0214 | 1480.548 |
-| 13 | Akolibed | 1478.980 |
-| 14 | Suyung_ | 1413.918 |
-| 15 | bunnylikemoney | 1372.005 |
-| 16 | Utami | 1279.217 |
-| 17 | saiyku | 1262.793 |
-| 18 | Fleh | 1260.712 |
-| 19 | MineFrostID | 1201.860 |
-| 20 | mcy4 | 1148.895 |
-| 21 | Kenny McCormick | 1096.550 |
-| 22 | xootynator | 1095.120 |
-| 23 | WhiteCat | 1083.940 |
-| 24 | gamer228666 | 1076.710 |
-| 25 | rektygon | 1070.365 |
-| 26 | Chicony | 1043.250 |
-| 27 | Mathi | 1033.299 |
-| 28 | Bubbleman | 1014.082 |
-| 29 | WindowLife | 918.057 |
-| 30 | Vaxei | 900.507 |
-| 31 | PinkEyeFan2013 | 864.787 |
-| 32 | RafaMat | 854.258 |
-| 33 | chocomint | 823.067 |
-| 34 | criller | 815.919 |
-| 35 | Abyssal | 750.905 |
-| 36 | 4k110sh1 | 743.642 |
-| 37 | EthantrixV3 | 720.845 |
-| 38 | yary | 708.030 |
-| 39 | FlyingTuna | 696.919 |
-| 40 | Zylice | 686.617 |
-| 41 | killer2007 | 685.117 |
+| 1 | mrekk | 8359.486 |
+| 2 | MALISZEWSKI | 5003.622 |
+| 3 | EZChamp | 2613.016 |
+| 4 | Kamensh1k | 2377.060 |
+| 5 | z9a | 2035.563 |
+| 6 | Raikouhou | 1922.547 |
+| 7 | NaPiii_ | 1886.330 |
+| 8 | Zentoro | 1770.644 |
+| 9 | [Karcher] | 1726.559 |
+| 10 | ASecretBox | 1677.879 |
+| 11 | worst hr player | 1592.832 |
+| 12 | willy0214 | 1484.912 |
+| 13 | Akolibed | 1480.541 |
+| 14 | Suyung_ | 1422.793 |
+| 15 | bunnylikemoney | 1390.337 |
+| 16 | Utami | 1280.482 |
+| 17 | saiyku | 1267.369 |
+| 18 | Fleh | 1264.275 |
+| 19 | MineFrostID | 1210.436 |
+| 20 | mcy4 | 1161.365 |
+| 21 | xootynator | 1103.863 |
+| 22 | Kenny McCormick | 1100.414 |
+| 23 | WhiteCat | 1086.994 |
+| 24 | gamer228666 | 1083.175 |
+| 25 | rektygon | 1080.587 |
+| 26 | Mathi | 1047.998 |
+| 27 | Chicony | 1046.681 |
+| 28 | Bubbleman | 1021.281 |
+| 29 | WindowLife | 918.648 |
+| 30 | Vaxei | 905.480 |
+| 31 | PinkEyeFan2013 | 867.497 |
+| 32 | RafaMat | 854.618 |
+| 33 | chocomint | 827.780 |
+| 34 | criller | 823.866 |
+| 35 | Abyssal | 751.773 |
+| 36 | 4k110sh1 | 741.563 |
+| 37 | EthantrixV3 | 726.714 |
+| 38 | yary | 709.899 |
+| 39 | FlyingTuna | 701.328 |
+| 40 | killer2007 | 687.370 |
+| 41 | Zylice | 686.617 |
 | 42 | Jemzsee | 664.638 |
-| 43 | maxim | 643.391 |
-| 44 | calebshucks | 632.188 |
-| 45 | nooneloves | 619.887 |
-| 46 | monte | 593.710 |
-| 47 | NINERIK | 582.308 |
+| 43 | maxim | 644.899 |
+| 44 | calebshucks | 636.732 |
+| 45 | nooneloves | 622.851 |
+| 46 | monte | 602.960 |
+| 47 | NINERIK | 583.440 |
 | 48 | Cymango | 582.170 |
-| 49 | NathanRam1918 | 570.036 |
+| 49 | NathanRam1918 | 574.345 |
 | 50 | aknzx | 560.944 |
-| 51 | Welter | 524.639 |
-| 52 | desuqe | 507.738 |
+| 51 | Welter | 523.092 |
+| 52 | desuqe | 516.903 |
 | 53 | Shyot73 | 505.512 |
-| 54 | Dever | 502.543 |
+| 54 | Dever | 503.675 |
 | 55 | Rafis | 496.822 |
-| 56 | okinamo | 490.376 |
-| 57 | trumpatino69 | 487.715 |
+| 56 | okinamo | 490.911 |
+| 57 | trumpatino69 | 489.244 |
 | 58 | Zyntex | 481.715 |
-| 59 | Topoi | 476.595 |
+| 59 | Topoi | 472.966 |
 | 60 | reimia | 468.481 |
-| 61 | sharytory | 450.992 |
-| 62 | PikaPwn | 444.875 |
-| 63 | Suyong_ | 441.100 |
-| 64 | _Shield | 435.921 |
-| 65 | MyAngelVerxina | 430.472 |
-| 66 | Melvr | 429.987 |
-| 67 | fragranceofpage | 418.096 |
-| 68 | Ekoro | 417.752 |
-| 69 | smozhen | 414.708 |
-| 70 | thank you | 411.702 |
-| 71 | Exxotl | 408.653 |
-| 72 | misha awa | 408.505 |
-| 73 | Tutel | 406.130 |
-| 74 | BTMC | 402.496 |
-| 75 | Arnold24x24 | 395.305 |
+| 61 | sharytory | 452.723 |
+| 62 | PikaPwn | 448.451 |
+| 63 | Suyong_ | 442.583 |
+| 64 | _Shield | 434.274 |
+| 65 | Melvr | 434.086 |
+| 66 | MyAngelVerxina | 431.710 |
+| 67 | fragranceofpage | 423.895 |
+| 68 | Ekoro | 418.458 |
+| 69 | Tutel | 417.712 |
+| 70 | smozhen | 415.539 |
+| 71 | Exxotl | 412.390 |
+| 72 | thank you | 411.702 |
+| 73 | BTMC | 408.076 |
+| 74 | misha awa | 405.435 |
+| 75 | Arnold24x24 | 397.117 |
 | 76 | LightsOut | 391.763 |
 | 77 | milosz | 386.793 |
-| 78 | ChocoPafe | 384.668 |
-| 79 | runnysunny | 369.665 |
-| 80 | cloppit | 368.605 |
-| 81 | Jakson | 360.283 |
-| 82 | Varvalian | 359.958 |
-| 83 | Dempsey | 359.511 |
-| 84 | vljoy209 | 356.289 |
-| 85 | tekkito | 351.657 |
+| 78 | ChocoPafe | 385.298 |
+| 79 | runnysunny | 373.346 |
+| 80 | cloppit | 369.834 |
+| 81 | Varvalian | 367.716 |
+| 82 | Jakson | 362.500 |
+| 83 | vljoy209 | 362.215 |
+| 84 | Dempsey | 359.511 |
+| 85 | tekkito | 352.388 |
 | 86 | My Angle Okayu | 347.817 |
-| 87 | VoProSSoFF | 343.721 |
-| 88 | zonelouise | 342.167 |
-| 89 | Bonk | 341.372 |
-| 90 | badeu | 330.111 |
-| 91 | Doomsday fanboy | 329.324 |
-| 92 | bsm | 326.391 |
-| 93 | Pezz | 325.751 |
-| 94 | velcro shoes | 325.377 |
-| 95 | treyarch | 321.658 |
-| 96 | Ledeau_Fox | 318.827 |
+| 87 | zonelouise | 347.664 |
+| 88 | VoProSSoFF | 346.504 |
+| 89 | Bonk | 342.181 |
+| 90 | badeu | 336.645 |
+| 91 | Doomsday fanboy | 331.505 |
+| 92 | bsm | 329.685 |
+| 93 | treyarch | 326.259 |
+| 94 | Pezz | 325.751 |
+| 95 | velcro shoes | 325.377 |
+| 96 | Ledeau_Fox | 317.847 |
 | 97 | big_tatik | 310.780 |
-| 98 | BossPlays | 308.235 |
-| 99 | puppy | 304.056 |
-| 100 | 1v9 | 300.006 |
-| 101 | NeliNyan | 298.709 |
-| 102 | wuhua | 295.467 |
-| 103 | ka1rskiy | 295.082 |
-| 104 | Mastasz | 294.727 |
-| 105 | NieTheDie | 293.632 |
-| 106 | argweid | 293.575 |
-| 107 | tsumiya | 293.117 |
-| 108 | Hexikey | 290.737 |
-| 109 | gnahus | 287.277 |
-| 110 | rng_ | 285.754 |
-| 111 | milktea0019 | 271.669 |
-| 112 | NYASH | 271.496 |
-| 113 | nicki1324 | 270.204 |
-| 114 | TTv_UFO | 266.783 |
-| 115 | lil bread | 262.981 |
-| 116 | Ivaxa | 262.136 |
-| 117 | Alfiu | 260.520 |
+| 98 | BossPlays | 307.484 |
+| 99 | NeliNyan | 304.420 |
+| 100 | wuhua | 304.280 |
+| 101 | puppy | 302.272 |
+| 102 | Mastasz | 299.036 |
+| 103 | ka1rskiy | 297.792 |
+| 104 | 1v9 | 295.412 |
+| 105 | tsumiya | 294.811 |
+| 106 | argweid | 294.600 |
+| 107 | NieTheDie | 293.632 |
+| 108 | Hexikey | 292.017 |
+| 109 | rng_ | 289.428 |
+| 110 | gnahus | 287.050 |
+| 111 | nicki1324 | 274.217 |
+| 112 | NYASH | 273.297 |
+| 113 | milktea0019 | 272.942 |
+| 114 | lil bread | 269.276 |
+| 115 | TTv_UFO | 268.497 |
+| 116 | Alfiu | 264.273 |
+| 117 | Ivaxa | 263.983 |
 | 118 | Dreamz | 257.944 |
-| 119 | -Hirata | 251.407 |
-| 120 | sarboggly | 250.081 |
-| 121 | Chipori | 248.965 |
-| 122 | lifeline | 248.681 |
-| 123 | Dumb-Andy | 244.048 |
-| 124 | awesome sauce | 242.836 |
-| 125 | Pablohh | 240.194 |
-| 126 | etn | 239.697 |
-| 127 | miah1 | 239.576 |
-| 128 | Mekeyo | 236.850 |
-| 129 | yodeston | 235.322 |
-| 130 | Tommy315 | 234.211 |
+| 119 | sarboggly | 254.967 |
+| 120 | -Hirata | 251.407 |
+| 121 | Chipori | 249.795 |
+| 122 | lifeline | 248.077 |
+| 123 | Dumb-Andy | 246.899 |
+| 124 | miah1 | 246.071 |
+| 125 | Pablohh | 244.786 |
+| 126 | etn | 243.952 |
+| 127 | awesome sauce | 242.836 |
+| 128 | Mekeyo | 238.213 |
+| 129 | Tommy315 | 237.985 |
+| 130 | yodeston | 237.935 |
 | 131 | Remiyuu | 234.135 |
 | 132 | 315 | 231.559 |
 | 133 | fedotoff | 229.976 |
-| 134 | sytho | 227.954 |
-| 135 | nicebroccoli | 226.133 |
-| 136 | AxewB | 225.598 |
-| 137 | Aricin | 225.443 |
-| 138 | LyeRR | 225.301 |
-| 139 | Kama | 224.446 |
+| 134 | AxewB | 229.756 |
+| 135 | sytho | 227.954 |
+| 136 | Aricin | 227.298 |
+| 137 | nicebroccoli | 226.697 |
+| 138 | LyeRR | 225.842 |
+| 139 | Kama | 225.519 |
 | 140 | Flaro | 222.403 |
-| 141 | LordGabriel | 215.774 |
-| 142 | Hagawobla | 210.475 |
-| 143 | Ryugia | 210.242 |
-| 144 | M1nTe4 | 209.425 |
-| 145 | Umbre | 209.086 |
-| 146 | Andros | 208.223 |
-| 147 | onetabby | 206.560 |
-| 148 | bored yes | 206.457 |
-| 149 | ruirui | 202.620 |
-| 150 | papercandle | 201.545 |
-| 151 | reused | 197.607 |
-| 152 | aimbotcone | 196.328 |
-| 153 | def | 195.375 |
-| 154 | RAFUNA | 195.237 |
-| 155 | I LOVE HONGKONG | 194.670 |
-| 156 | jahkon | 194.634 |
-| 157 | suly | 194.277 |
-| 158 | Toy0Ta | 193.200 |
-| 159 | CyberOni | 193.183 |
-| 160 | tfge | 192.570 |
-| 161 | 6Nusu9 | 192.232 |
-| 162 | WooperFan1 | 191.185 |
+| 141 | LordGabriel | 218.237 |
+| 142 | Umbre | 214.095 |
+| 143 | Ryugia | 212.973 |
+| 144 | Hagawobla | 211.403 |
+| 145 | Andros | 209.984 |
+| 146 | M1nTe4 | 209.425 |
+| 147 | onetabby | 207.841 |
+| 148 | bored yes | 207.729 |
+| 149 | ruirui | 206.450 |
+| 150 | papercandle | 202.376 |
+| 151 | RAFUNA | 197.883 |
+| 152 | reused | 197.607 |
+| 153 | aimbotcone | 197.062 |
+| 154 | def | 196.206 |
+| 155 | suly | 195.320 |
+| 156 | I LOVE HONGKONG | 195.167 |
+| 157 | tfge | 194.739 |
+| 158 | WooperFan1 | 194.698 |
+| 159 | 6Nusu9 | 194.388 |
+| 160 | Toy0Ta | 193.200 |
+| 161 | CyberOni | 193.183 |
+| 162 | jahkon | 192.754 |
 | 163 | Toji_fushiguro_ | 190.414 |
-| 164 | Binninja | 188.254 |
-| 165 | origin_ | 187.303 |
-| 166 | R1cho | 185.021 |
-| 167 | gusrua123 | 184.775 |
-| 168 | scylla | 181.532 |
-| 169 | Egor | 181.424 |
-| 170 | elsi | 178.661 |
-| 171 | NOUMEN BREAK | 178.641 |
-| 172 | OnlyHadley | 178.547 |
-| 173 | murim | 177.891 |
-| 174 | Tonnisdk | 176.874 |
-| 175 | Spacus | 176.681 |
+| 164 | Binninja | 189.209 |
+| 165 | origin_ | 188.554 |
+| 166 | murim | 186.368 |
+| 167 | R1cho | 185.817 |
+| 168 | gusrua123 | 183.928 |
+| 169 | scylla | 183.405 |
+| 170 | NOUMEN BREAK | 181.801 |
+| 171 | Egor | 181.424 |
+| 172 | elsi | 179.212 |
+| 173 | OnlyHadley | 178.547 |
+| 174 | Spacus | 177.211 |
+| 175 | Tonnisdk | 176.874 |
 | 176 | nevergrace | 175.502 |
-| 177 | Rizer | 175.426 |
-| 178 | gakuw | 173.351 |
-| 179 | kurtis- | 172.568 |
-| 180 | AdrianLabubu67 | 168.623 |
-| 181 | Toesu | 167.731 |
-| 182 | Raspigaous | 165.488 |
-| 183 | synoxa | 163.175 |
-| 184 | FGSky | 162.868 |
-| 185 | Reedkatt | 162.714 |
-| 186 | Ethan2222 | 162.062 |
-| 187 | matcha | 161.522 |
-| 188 | suntanCTM | 160.116 |
+| 177 | Sh4rq_ | 173.999 |
+| 178 | kurtis- | 173.523 |
+| 179 | gakuw | 172.071 |
+| 180 | Toesu | 169.539 |
+| 181 | AdrianLabubu67 | 167.727 |
+| 182 | Raspigaous | 167.600 |
+| 183 | synoxa | 164.267 |
+| 184 | Reedkatt | 164.063 |
+| 185 | suntanCTM | 163.199 |
+| 186 | FGSky | 162.868 |
+| 187 | Ethan2222 | 162.578 |
+| 188 | matcha | 161.522 |
 | 189 | WhiteWoofWoolf | 160.059 |
-| 190 | Sh4rq_ | 159.562 |
-| 191 | ozy | 158.009 |
-| 192 | Xaver | 156.475 |
-| 193 | Riot | 155.862 |
-| 194 | MegaMK | 154.172 |
-| 195 | kyojaku | 153.617 |
-| 196 | yadon | 153.177 |
-| 197 | -Din- | 152.655 |
-| 198 | Equidimensional | 152.592 |
-| 199 | MiMiTooU | 150.386 |
-| 200 | A21 | 149.756 |
-| 201 | Akuma no Tenshi | 148.392 |
-| 202 | Nekore | 146.421 |
-| 203 | ZaNy_ | 145.755 |
-| 204 | superi0r | 145.718 |
-| 205 | MALTESER | 145.134 |
-| 206 | ur cute | 144.916 |
-| 207 | Rupertion | 144.434 |
+| 190 | MegaMK | 159.051 |
+| 191 | Xaver | 156.475 |
+| 192 | yadon | 156.432 |
+| 193 | Riot | 156.042 |
+| 194 | kyojaku | 154.078 |
+| 195 | A21 | 153.871 |
+| 196 | -Din- | 152.655 |
+| 197 | Equidimensional | 152.592 |
+| 198 | MiMiTooU | 152.430 |
+| 199 | Akuma no Tenshi | 149.373 |
+| 200 | ZaNy_ | 149.243 |
+| 201 | Nekore | 149.191 |
+| 202 | Rizer | 149.088 |
+| 203 | ozy | 148.550 |
+| 204 | Rupertion | 146.622 |
+| 205 | superi0r | 145.718 |
+| 206 | ur cute | 145.512 |
+| 207 | MALTESER | 145.134 |
 | 208 | Invoker | 142.729 |
-| 209 | polski1 | 142.532 |
-| 210 | bananachi | 138.779 |
-| 211 | xep | 138.606 |
-| 212 | Washu | 134.706 |
-| 213 | luciano | 131.726 |
-| 214 | Wanderio | 131.520 |
-| 215 | khz | 131.372 |
-| 216 | KPOBYIIIKA | 130.684 |
-| 217 | Lesperry | 130.164 |
-| 218 | minefieldsurfer | 129.809 |
-| 219 | Tim Kackner | 128.681 |
-| 220 | Norlain | 127.334 |
-| 221 | Red_Pixel | 126.929 |
-| 222 | rudj | 126.363 |
-| 223 | MYKEYBOARD | 123.936 |
-| 224 | splenty | 122.674 |
-| 225 | Aheo | 122.048 |
-| 226 | Gurbzy | 121.014 |
-| 227 | GodRoPoNiKa | 117.778 |
-| 228 | oPixay | 115.558 |
-| 229 | ceil | 115.332 |
-| 230 | Epes | 114.631 |
-| 231 | Zanzabar | 114.131 |
-| 232 | Victoor | 114.077 |
-| 233 | ZeitFrost | 114.035 |
-| 234 | thaibuy | 113.930 |
+| 209 | xep | 142.637 |
+| 210 | polski1 | 142.532 |
+| 211 | bananachi | 139.675 |
+| 212 | Washu | 135.798 |
+| 213 | Wanderio | 135.713 |
+| 214 | Lesperry | 132.931 |
+| 215 | luciano | 132.150 |
+| 216 | Tim Kackner | 131.574 |
+| 217 | khz | 131.372 |
+| 218 | minefieldsurfer | 131.060 |
+| 219 | KPOBYIIIKA | 130.684 |
+| 220 | Norlain | 129.500 |
+| 221 | Red_Pixel | 128.590 |
+| 222 | Gurbzy | 127.264 |
+| 223 | rudj | 126.363 |
+| 224 | splenty | 124.787 |
+| 225 | MYKEYBOARD | 123.936 |
+| 226 | GodRoPoNiKa | 121.625 |
+| 227 | Aheo | 120.059 |
+| 228 | oPixay | 117.930 |
+| 229 | Zanzabar | 116.505 |
+| 230 | ceil | 116.450 |
+| 231 | Epes | 115.698 |
+| 232 | ZeitFrost | 114.732 |
+| 233 | Cossin | 113.515 |
+| 234 | Victoor | 113.357 |
 | 235 | DONCARLITOS | 113.235 |
-| 236 | Cossin | 112.714 |
-| 237 | karate | 111.235 |
-| 238 | Hober38 | 110.541 |
-| 239 | gronekkk | 109.282 |
-| 240 | Mlaw | 108.281 |
-| 241 | Com Gang Dua Bo | 108.065 |
-| 242 | huyanh68 | 107.769 |
-| 243 | plee | 106.373 |
-| 244 | Rafugapu | 106.261 |
-| 245 | Shiox | 105.884 |
-| 246 | supernoob2018 | 105.869 |
-| 247 | Juh | 105.140 |
-| 248 | grog on osu | 105.087 |
-| 249 | idke | 103.715 |
-| 250 | BoshyMan741 | 103.091 |
-| 251 | Impowster | 102.385 |
-| 252 | centrux | 101.681 |
-| 253 | HeyCat_ | 101.042 |
-| 254 | Cheyne | 100.477 |
-| 255 | Yuichi | 100.079 |
+| 236 | Mlaw | 113.189 |
+| 237 | Hober38 | 112.149 |
+| 238 | thaibuy | 110.953 |
+| 239 | karate | 110.527 |
+| 240 | gronekkk | 110.016 |
+| 241 | huyanh68 | 109.087 |
+| 242 | Com Gang Dua Bo | 108.065 |
+| 243 | supernoob2018 | 107.274 |
+| 244 | idke | 107.140 |
+| 245 | Shiox | 106.827 |
+| 246 | plee | 106.373 |
+| 247 | BoshyMan741 | 105.478 |
+| 248 | Juh | 105.140 |
+| 249 | grog on osu | 105.087 |
+| 250 | Rafugapu | 104.292 |
+| 251 | Impowster | 102.226 |
+| 252 | Yuichi | 102.117 |
+| 253 | HeyCat_ | 101.900 |
+| 254 | centrux | 101.681 |
+| 255 | Cheyne | 101.211 |
 | 256 | Weetab | 99.199 |
-| 257 | -Petar | 98.082 |
-| 258 | NichoIas | 97.841 |
-| 259 | goga89 | 95.936 |
-| 260 | Plasma | 95.192 |
-| 261 | Woey | 94.869 |
-| 262 | Endura | 94.645 |
-| 263 | Thundur | 94.002 |
-| 264 | David Seymour | 93.990 |
-| 265 | aurora on osu | 93.378 |
-| 266 | saim | 93.061 |
-| 267 | SL1PER | 92.621 |
-| 268 | ecca | 92.615 |
-| 269 | John Aim | 92.464 |
-| 270 | yamss | 92.199 |
+| 257 | -Petar | 98.677 |
+| 258 | Thundur | 97.418 |
+| 259 | SL1PER | 97.024 |
+| 260 | Plasma | 96.068 |
+| 261 | goga89 | 95.936 |
+| 262 | Kotsik | 95.747 |
+| 263 | David Seymour | 94.842 |
+| 264 | ecca | 93.888 |
+| 265 | Endura | 93.642 |
+| 266 | saim | 93.603 |
+| 267 | aurora on osu | 93.378 |
+| 268 | John Aim | 92.464 |
+| 269 | yamss | 92.199 |
+| 270 | NichoIas | 92.106 |
 | 271 | shimon | 92.038 |
-| 272 | Kotsik | 92.036 |
-| 273 | Hakui Koyori | 91.370 |
-| 274 | YMD | 91.132 |
-| 275 | Nazuna Nanakusa | 90.216 |
-| 276 | Alyra | 89.821 |
-| 277 | Rammu | 89.722 |
-| 278 | Reisen-Desu | 87.720 |
-| 279 | AC_ | 87.720 |
-| 280 | netraena | 87.720 |
-| 281 | -NS | 87.720 |
-| 282 | Chibi Maruko | 87.720 |
+| 272 | Alyra | 90.358 |
+| 273 | Nazuna Nanakusa | 90.216 |
+| 274 | Rammu | 89.832 |
+| 275 | Hakui Koyori | 89.736 |
+| 276 | i love manosaba | 89.726 |
+| 277 | Reisen-Desu | 87.720 |
+| 278 | AC_ | 87.720 |
+| 279 | netraena | 87.720 |
+| 280 | -NS | 87.720 |
+| 281 | Chibi Maruko | 87.720 |
+| 282 | Zpinxx | 87.549 |
 | 283 | Yseri | 87.342 |
-| 284 | Trail Mix | 87.055 |
-| 285 | Furamun | 86.799 |
-| 286 | i love manosaba | 86.005 |
-| 287 | Jerma985 | 85.831 |
-| 288 | Zpinxx | 85.444 |
-| 289 | oyuii5460 | 85.221 |
+| 284 | decaten | 87.056 |
+| 285 | Tartis | 85.669 |
+| 286 | -Legoshi- | 85.397 |
+| 287 | Jesse Pinkman | 85.267 |
+| 288 | oyuii5460 | 85.221 |
+| 289 | Jerma985 | 85.103 |
 | 290 | zivxare | 85.099 |
-| 291 | decaten | 84.816 |
-| 292 | Tartis | 84.714 |
+| 291 | Hifkil | 84.808 |
+| 292 | YMD | 84.780 |
 | 293 | rngdle | 84.596 |
 | 294 | Sorae | 84.451 |
-| 295 | Jesse Pinkman | 84.148 |
-| 296 | marwin | 84.085 |
-| 297 | -Legoshi- | 84.078 |
-| 298 | bocchicookie | 83.628 |
-| 299 | Gameroft | 83.264 |
-| 300 | Meraxei | 82.885 |
-| 301 | bern1sh | 81.605 |
-| 302 | Kluchen | 80.965 |
-| 303 | Hellotomlol225 | 80.945 |
-| 304 | Amasetic | 80.933 |
-| 305 | Hifkil | 80.562 |
-| 306 | Allegrissimo | 80.515 |
-| 307 | Apostol | 79.677 |
-| 308 | everless | 79.053 |
-| 309 | Dustice | 78.845 |
-| 310 | ciru | 78.769 |
-| 311 | 975250450 | 78.722 |
-| 312 | Coreanmaluco | 78.288 |
-| 313 | Cocali | 77.897 |
-| 314 | HikkaSka | 77.378 |
-| 315 | Crestive | 76.934 |
-| 316 | ProPlaysForMe | 76.851 |
-| 317 | MR JEFFERY | 76.609 |
-| 318 | will smith | 75.914 |
-| 319 | shwq | 75.653 |
-| 320 | Aireu | 75.580 |
-| 321 | Evernight | 74.085 |
-| 322 | szedis | 73.274 |
-| 323 | fallenbtw | 73.073 |
-| 324 | adomeium | 72.869 |
-| 325 | Flameztear | 72.854 |
-| 326 | Flyer | 72.294 |
-| 327 | fedoragoose | 70.417 |
-| 328 | Woofel | 70.244 |
-| 329 | haga1115 | 69.929 |
-| 330 | Ephix | 69.223 |
-| 331 | shouponpon | 68.829 |
-| 332 | AstroVnz | 68.586 |
-| 333 | Kageno | 68.562 |
-| 334 | Lewis Hamilton | 68.004 |
-| 335 | Joyi | 67.902 |
-| 336 | Daisuke Narotan | 67.806 |
-| 337 | Tsfury | 67.589 |
-| 338 | Good Boyy | 67.575 |
-| 339 | JeadIng | 67.364 |
-| 340 | VineOpoly | 67.247 |
-| 341 | iryl | 67.143 |
-| 342 | Bazingasdead | 66.972 |
-| 343 | Tikkanen | 66.965 |
-| 344 | Asckar | 66.942 |
-| 345 | Saymel | 66.834 |
-| 346 | haruchi | 66.432 |
-| 347 | CBarAM06uJlb | 66.348 |
-| 348 | kemsi | 65.886 |
-| 349 | Jxir | 65.621 |
-| 350 | towren | 65.373 |
-| 351 | EzChock | 65.063 |
-| 352 | Mizeree | 64.812 |
-| 353 | ricoel | 64.490 |
-| 354 | Karthy | 64.295 |
+| 295 | Hellotomlol225 | 83.444 |
+| 296 | Meraxei | 83.416 |
+| 297 | Gameroft | 83.264 |
+| 298 | Kluchen | 83.166 |
+| 299 | Allegrissimo | 82.596 |
+| 300 | Woey | 82.456 |
+| 301 | Apostol | 81.824 |
+| 302 | bern1sh | 81.605 |
+| 303 | marwin | 80.934 |
+| 304 | HikkaSka | 80.815 |
+| 305 | Dustice | 80.415 |
+| 306 | Amasetic | 79.235 |
+| 307 | Furamun | 79.013 |
+| 308 | ciru | 78.769 |
+| 309 | 975250450 | 78.722 |
+| 310 | everless | 78.338 |
+| 311 | Cocali | 77.897 |
+| 312 | ProPlaysForMe | 77.703 |
+| 313 | bocchicookie | 77.253 |
+| 314 | Crestive | 76.934 |
+| 315 | MR JEFFERY | 76.609 |
+| 316 | shwq | 76.070 |
+| 317 | fedoragoose | 75.784 |
+| 318 | fallenbtw | 75.333 |
+| 319 | will smith | 75.178 |
+| 320 | Aireu | 74.794 |
+| 321 | Evernight | 74.241 |
+| 322 | adomeium | 74.190 |
+| 323 | Flameztear | 73.470 |
+| 324 | Coreanmaluco | 73.454 |
+| 325 | Saymel | 73.379 |
+| 326 | szedis | 73.274 |
+| 327 | Woofel | 71.058 |
+| 328 | Flyer | 70.885 |
+| 329 | Daisuke Narotan | 70.474 |
+| 330 | AstroVnz | 69.713 |
+| 331 | Ephix | 69.223 |
+| 332 | shouponpon | 69.141 |
+| 333 | Trail Mix | 68.614 |
+| 334 | Kageno | 68.562 |
+| 335 | JeadIng | 68.217 |
+| 336 | Tikkanen | 68.125 |
+| 337 | Bazingasdead | 68.064 |
+| 338 | Lewis Hamilton | 68.004 |
+| 339 | Tsfury | 67.589 |
+| 340 | Good Boyy | 67.575 |
+| 341 | haruchi | 67.419 |
+| 342 | Mizeree | 67.307 |
+| 343 | VineOpoly | 67.247 |
+| 344 | iryl | 67.143 |
+| 345 | haga1115 | 67.071 |
+| 346 | Asckar | 66.942 |
+| 347 | Joyi | 66.665 |
+| 348 | ricoel | 66.495 |
+| 349 | CBarAM06uJlb | 66.348 |
+| 350 | EzChock | 66.141 |
+| 351 | kemsi | 65.886 |
+| 352 | Jxir | 65.621 |
+| 353 | AlmightyDoor | 64.920 |
+| 354 | towren | 64.181 |
 | 355 | Aotoleen | 63.993 |
-| 356 | AlmightyDoor | 63.983 |
-| 357 | HaSappy | 63.131 |
-| 358 | Ui chan | 62.562 |
-| 359 | Calideon | 62.520 |
-| 360 | Okinari | 62.178 |
-| 361 | Azertyran | 61.624 |
-| 362 | larox Back2Form | 61.528 |
-| 363 | RageMuffin | 61.493 |
-| 364 | Mike Tyson | 61.269 |
-| 365 | Persona John | 60.991 |
-| 366 | nobully | 60.770 |
-| 367 | humane_007 | 60.613 |
-| 368 | Zecks | 60.574 |
-| 369 | Unexpected | 60.524 |
-| 370 | [ Zane ] | 60.210 |
-| 371 | Kyros_ | 60.119 |
-| 372 | goold | 59.707 |
-| 373 | razorfruit | 57.974 |
-| 374 | talala | 57.964 |
-| 375 | Gonzah | 57.723 |
-| 376 | maxbireo | 57.488 |
-| 377 | Deeto | 56.827 |
-| 378 | ESCRUPULILLO | 56.686 |
-| 379 | Rykic | 56.355 |
-| 380 | Exarch | 55.998 |
-| 381 | Dwagon | 55.952 |
-| 382 | eloj | 55.952 |
-| 383 | RJbyM | 55.952 |
-| 384 | Mac | 55.755 |
-| 385 | justman | 55.190 |
-| 386 | SkunkPunk | 55.151 |
-| 387 | DarthInvaderZim | 54.910 |
-| 388 | Demonical | 54.854 |
-| 389 | penguinplay | 54.677 |
-| 390 | kinoshita fuyou | 54.122 |
-| 391 | e z | 53.662 |
-| 392 | kr__ | 53.417 |
-| 393 | Mornis | 53.379 |
-| 394 | C-L | 53.296 |
-| 395 | dadawn2 | 53.202 |
-| 396 | Moonlit111 | 53.166 |
-| 397 | Bajan Canadian | 53.160 |
-| 398 | ChaiPhukChep | 52.884 |
-| 399 | Zeisen Udongein | 52.786 |
-| 400 | Niali | 52.746 |
-| 401 | Viveliam | 52.417 |
-| 402 | yip | 52.415 |
-| 403 | Xqeer | 51.630 |
-| 404 | Demegozi | 51.278 |
-| 405 | MoJIHu9I_MaKcuM | 50.994 |
-| 406 | LoidKun | 50.135 |
-| 407 | Slenderman | 50.088 |
-| 408 | L1ssak | 49.552 |
-| 409 | fireblaze3028 | 49.467 |
-| 410 | -Kedama | 49.390 |
-| 411 | Wario | 48.938 |
-| 412 | Jitterish | 48.792 |
-| 413 | Sherbet | 48.701 |
-| 414 | eruhar | 48.247 |
-| 415 | FujiwaraNoMokou | 48.208 |
-| 416 | AmaoTchoupi | 48.066 |
-| 417 | dench | 47.952 |
-| 418 | Penguo | 47.481 |
-| 419 | Alfrah | 47.393 |
-| 420 | Mitage | 47.296 |
-| 421 | onokari123 | 47.247 |
-| 422 | cheeeeto | 46.752 |
-| 423 | viet soin tech | 46.084 |
-| 424 | nyachik | 45.961 |
-| 425 | rafal | 45.717 |
-| 426 | CUPSIZEFAN | 45.675 |
-| 427 | Azer | 45.545 |
-| 428 | Satsukiiii | 45.378 |
-| 429 | Rlsc | 45.263 |
-| 430 | EPIC GAMBLING | 44.968 |
-| 431 | Dugyy | 44.959 |
-| 432 | Aminati | 44.925 |
-| 433 | Luszer | 44.925 |
-| 434 | ImOyZo | 44.553 |
-| 435 | KonKonKinakoN | 44.161 |
-| 436 | shinomontaj | 44.103 |
-| 437 | Marjus | 43.775 |
-| 438 | Meniwa | 42.887 |
-| 439 | Spazza17 | 42.785 |
-| 440 | Kummeli | 42.785 |
-| 441 | ianski | 42.785 |
-| 442 | MarianCap [AR] | 41.779 |
-| 443 | juujep | 41.706 |
-| 444 | nightlywind | 41.629 |
-| 445 | Tenjun | 41.505 |
-| 446 | BR00KLYN | 41.490 |
+| 356 | Azertyran | 63.959 |
+| 357 | HaSappy | 63.897 |
+| 358 | nobully | 63.501 |
+| 359 | Karthy | 62.552 |
+| 360 | Calideon | 62.520 |
+| 361 | Mike Tyson | 62.418 |
+| 362 | [ Zane ] | 62.313 |
+| 363 | Okinari | 62.178 |
+| 364 | RageMuffin | 61.774 |
+| 365 | Ui chan | 61.380 |
+| 366 | Unexpected | 61.345 |
+| 367 | Persona John | 60.991 |
+| 368 | larox Back2Form | 60.840 |
+| 369 | Zecks | 60.574 |
+| 370 | Kyros_ | 60.119 |
+| 371 | goold | 59.707 |
+| 372 | maxbireo | 59.617 |
+| 373 | razorfruit | 59.460 |
+| 374 | justman | 58.830 |
+| 375 | Gonzah | 58.533 |
+| 376 | humane_007 | 58.451 |
+| 377 | Bajan Canadian | 58.006 |
+| 378 | Mac | 57.769 |
+| 379 | Deeto | 57.768 |
+| 380 | Rykic | 57.284 |
+| 381 | talala | 57.006 |
+| 382 | Moonlit111 | 56.874 |
+| 383 | DarthInvaderZim | 56.857 |
+| 384 | Dwagon | 55.952 |
+| 385 | eloj | 55.952 |
+| 386 | RJbyM | 55.952 |
+| 387 | ESCRUPULILLO | 55.631 |
+| 388 | Exarch | 55.351 |
+| 389 | Demonical | 54.854 |
+| 390 | penguinplay | 54.677 |
+| 391 | Zeisen Udongein | 54.247 |
+| 392 | kr__ | 53.958 |
+| 393 | Mornis | 53.925 |
+| 394 | e z | 53.662 |
+| 395 | ChaiPhukChep | 53.422 |
+| 396 | C-L | 53.296 |
+| 397 | dadawn2 | 53.202 |
+| 398 | fireblaze3028 | 52.840 |
+| 399 | Xqeer | 52.762 |
+| 400 | Niali | 52.489 |
+| 401 | yip | 52.356 |
+| 402 | SkunkPunk | 52.242 |
+| 403 | MoJIHu9I_MaKcuM | 51.609 |
+| 404 | kinoshita fuyou | 51.605 |
+| 405 | dench | 51.309 |
+| 406 | Demegozi | 51.278 |
+| 407 | Sherbet | 51.231 |
+| 408 | Viveliam | 50.150 |
+| 409 | Slenderman | 50.088 |
+| 410 | L1ssak | 49.552 |
+| 411 | AmaoTchoupi | 49.433 |
+| 412 | eruhar | 49.333 |
+| 413 | -Kedama | 49.294 |
+| 414 | LoidKun | 48.827 |
+| 415 | Jitterish | 48.692 |
+| 416 | FujiwaraNoMokou | 48.208 |
+| 417 | Satsukiiii | 47.570 |
+| 418 | Mitage | 47.296 |
+| 419 | onokari123 | 47.247 |
+| 420 | Azer | 47.173 |
+| 421 | Dugyy | 47.124 |
+| 422 | Wario | 47.115 |
+| 423 | cheeeeto | 46.752 |
+| 424 | rafal | 46.607 |
+| 425 | viet soin tech | 46.084 |
+| 426 | Penguo | 45.996 |
+| 427 | nyachik | 45.961 |
+| 428 | CUPSIZEFAN | 45.675 |
+| 429 | Alfrah | 45.661 |
+| 430 | _Twent | 45.521 |
+| 431 | shinomontaj | 45.234 |
+| 432 | KonKonKinakoN | 44.957 |
+| 433 | Aminati | 44.925 |
+| 434 | Luszer | 44.925 |
+| 435 | ImOyZo | 44.553 |
+| 436 | Rebo | 44.385 |
+| 437 | ianski | 43.939 |
+| 438 | Marjus | 43.775 |
+| 439 | Meniwa | 43.200 |
+| 440 | EPIC GAMBLING | 42.785 |
+| 441 | Spazza17 | 42.785 |
+| 442 | Kummeli | 42.785 |
+| 443 | nightlywind | 42.525 |
+| 444 | obkatiekat | 41.891 |
+| 445 | Sobu | 41.832 |
+| 446 | Tenjun | 41.505 |
 | 447 | cr4shz1 | 41.487 |
-| 448 | _Twent | 41.385 |
-| 449 | Pregnancy | 41.306 |
-| 450 | DuZGLOL | 41.306 |
-| 451 | Sobu | 41.221 |
-| 452 | gugahu | 40.970 |
-| 453 | obkatiekat | 40.700 |
-| 454 | doctor mojo | 39.994 |
-| 455 | A L E P H | 39.909 |
-| 456 | InBefore | 39.542 |
-| 457 | Jyuifty | 39.440 |
-| 458 | Mrkotikgg | 39.290 |
-| 459 | -Solar- | 39.282 |
-| 460 | Rebo | 38.659 |
-| 461 | Thuya | 38.490 |
-| 462 | RiceShower | 38.378 |
-| 463 | Zayn08 | 38.378 |
-| 464 | mimitaya | 38.378 |
-| 465 | -Levi- | 38.378 |
-| 466 | katalashka son | 38.378 |
-| 467 | Cpk - The Wolf | 38.378 |
-| 468 | Wakson | 38.107 |
-| 469 | Julla | 37.808 |
-| 470 | Lawndred | 37.756 |
-| 471 | KNa- | 37.678 |
-| 472 | kuzu222 | 37.622 |
-| 473 | baoo | 37.420 |
-| 474 | palr | 37.259 |
-| 475 | Stixe | 37.197 |
-| 476 | blobnom | 37.108 |
-| 477 | tortelliniii | 37.073 |
-| 478 | lolol235 | 36.732 |
-| 479 | Wez | 36.574 |
-| 480 | Sawada | 36.552 |
-| 481 | kodama | 36.515 |
-| 482 | MAREK MARUCHA | 36.449 |
-| 483 | EvilGamings | 36.357 |
-| 484 | Lefy | 36.197 |
-| 485 | Ex Merami | 36.086 |
-| 486 | Nederland | 36.086 |
-| 487 | [Q] | 36.086 |
-| 488 | TacosCordoba | 36.086 |
-| 489 | wooting | 36.086 |
-| 490 | NeruNeru | 35.943 |
-| 491 | Exalon | 35.555 |
-| 492 | Yoo Da Hee | 35.493 |
-| 493 | yencis | 35.394 |
-| 494 | My Angel Kita | 35.336 |
-| 495 | dearyou | 35.159 |
-| 496 | dsa | 34.999 |
+| 448 | Pregnancy | 41.306 |
+| 449 | gugahu | 40.970 |
+| 450 | juujep | 40.880 |
+| 451 | BR00KLYN | 40.830 |
+| 452 | -Solar- | 40.813 |
+| 453 | yencis | 40.708 |
+| 454 | A L E P H | 40.359 |
+| 455 | DuZGLOL | 40.100 |
+| 456 | Jyuifty | 40.051 |
+| 457 | doctor mojo | 39.994 |
+| 458 | Rlsc | 39.645 |
+| 459 | InBefore | 39.542 |
+| 460 | Mrkotikgg | 39.510 |
+| 461 | RiceShower | 39.231 |
+| 462 | Wakson | 39.200 |
+| 463 | katalashka son | 39.044 |
+| 464 | Thuya | 38.490 |
+| 465 | EvilGamings | 38.455 |
+| 466 | Zayn08 | 38.378 |
+| 467 | MarianCap [AR] | 38.378 |
+| 468 | mimitaya | 38.378 |
+| 469 | -Levi- | 38.378 |
+| 470 | Cpk - The Wolf | 38.378 |
+| 471 | Top1Hunter | 38.378 |
+| 472 | Lawndred | 38.231 |
+| 473 | tortelliniii | 37.926 |
+| 474 | Julla | 37.808 |
+| 475 | Stixe | 37.761 |
+| 476 | kuzu222 | 37.616 |
+| 477 | orngoos | 37.611 |
+| 478 | baoo | 37.574 |
+| 479 | palr | 37.259 |
+| 480 | MAREK MARUCHA | 37.220 |
+| 481 | blobnom | 36.860 |
+| 482 | Sawada | 36.552 |
+| 483 | My Angel Kita | 36.271 |
+| 484 | Yoo Da Hee | 36.234 |
+| 485 | Lefy | 36.197 |
+| 486 | Ex Merami | 36.086 |
+| 487 | Nederland | 36.086 |
+| 488 | [Q] | 36.086 |
+| 489 | TacosCordoba | 36.086 |
+| 490 | wooting | 36.086 |
+| 491 | Exalon | 36.085 |
+| 492 | Aoi Kiseki | 36.056 |
+| 493 | lolol235 | 35.826 |
+| 494 | xoxyl | 35.815 |
+| 495 | -pare | 35.796 |
+| 496 | im a fancy lad | 35.140 |
 | 497 | xapgoc | 34.995 |
-| 498 | Kokuban | 34.979 |
-| 499 | xoxyl | 34.748 |
-| 500 | Yellow cat | 34.642 |
-| 501 | disperagioia | 34.388 |
-| 502 | xan_ly | 34.333 |
-| 503 | DazzLE_Wind | 34.179 |
-| 504 | Indicolite | 34.157 |
-| 505 | Arakii | 34.054 |
-| 506 | orngoos | 33.962 |
-| 507 | ampy | 33.962 |
-| 508 | -pare | 33.886 |
-| 509 | im a fancy lad | 33.764 |
-| 510 | anirupiyo | 33.498 |
-| 511 | Rozeolifant13 | 33.467 |
-| 512 | Teacchyyy | 33.466 |
-| 513 | CutPaper | 33.170 |
-| 514 | Atsacity | 32.821 |
-| 515 | tan- | 32.750 |
-| 516 | amivy | 32.750 |
-| 517 | relikOS | 32.750 |
-| 518 | ThePooN | 32.582 |
-| 519 | T A K A O | 32.487 |
-| 520 | dasdwqdf | 32.084 |
-| 521 | Chrona 4G | 32.073 |
-| 522 | Lightedd | 32.037 |
-| 523 | hubbawubba | 32.024 |
-| 524 | Bouquetdor | 31.850 |
-| 525 | wudci | 31.522 |
-| 526 | MarilBee | 31.517 |
-| 527 | Nailer | 31.382 |
-| 528 | viciobylike | 31.382 |
-| 529 | CharlioM9 | 31.382 |
-| 530 | Aoi Kiseki | 31.134 |
-| 531 | SadnessWillSear | 30.870 |
-| 532 | flansl | 30.812 |
-| 533 | Gambler | 30.812 |
-| 534 | Agent5d | 30.812 |
-| 535 | Peterbot | 30.667 |
-| 536 | ncrohawk | 30.449 |
-| 537 | Furudo Erika | 30.439 |
-| 538 | Dropinx | 30.379 |
-| 539 | UselessJohn | 30.171 |
-| 540 | JackPaX | 29.908 |
-| 541 | Filizanowski | 29.888 |
-| 542 | angelkanna | 29.841 |
-| 543 | taro | 29.674 |
-| 544 | Nekoyase | 29.518 |
-| 545 | Frenklee | 29.139 |
-| 546 | Lex_Al | 29.065 |
-| 547 | Zucchiniii | 28.958 |
+| 498 | Yellow cat | 34.642 |
+| 499 | Teacchyyy | 34.535 |
+| 500 | disperagioia | 34.388 |
+| 501 | xan_ly | 34.333 |
+| 502 | KNa- | 34.317 |
+| 503 | dsa | 34.302 |
+| 504 | wudci | 34.252 |
+| 505 | Indicolite | 34.157 |
+| 506 | dearyou | 33.741 |
+| 507 | Chrona 4G | 33.647 |
+| 508 | Kokuban | 33.571 |
+| 509 | anirupiyo | 33.498 |
+| 510 | Rozeolifant13 | 33.467 |
+| 511 | CutPaper | 33.435 |
+| 512 | Lightedd | 32.880 |
+| 513 | Atsacity | 32.767 |
+| 514 | tan- | 32.750 |
+| 515 | amivy | 32.750 |
+| 516 | relikOS | 32.750 |
+| 517 | ampy | 32.643 |
+| 518 | T A K A O | 32.487 |
+| 519 | kodama | 32.385 |
+| 520 | MarilBee | 32.063 |
+| 521 | Nekoyase | 31.945 |
+| 522 | ThePooN | 31.879 |
+| 523 | Peterbot | 31.584 |
+| 524 | Nailer | 31.382 |
+| 525 | viciobylike | 31.382 |
+| 526 | CharlioM9 | 31.382 |
+| 527 | hubbawubba | 31.382 |
+| 528 | dasdwqdf | 31.223 |
+| 529 | Dropinx | 31.151 |
+| 530 | ncrohawk | 31.090 |
+| 531 | flansl | 30.812 |
+| 532 | Gambler | 30.812 |
+| 533 | Agent5d | 30.812 |
+| 534 | Filizanowski | 30.740 |
+| 535 | Bouquetdor | 30.536 |
+| 536 | taro | 30.407 |
+| 537 | UselessJohn | 30.171 |
+| 538 | angelkanna | 29.841 |
+| 539 | NeruNeru | 29.736 |
+| 540 | Kurumiw | 29.728 |
+| 541 | Lex_Al | 29.606 |
+| 542 | JackPaX | 29.244 |
+| 543 | SrChispa | 29.185 |
+| 544 | Frenklee | 29.139 |
+| 545 | [Eclipse] | 29.130 |
+| 546 | Hibiki | 28.984 |
+| 547 | DazzLE_Wind | 28.881 |
 | 548 | r_kt | 28.845 |
 | 549 | Nyura | 28.845 |
 | 550 | hqshe | 28.827 |
-| 551 | luxury | 28.621 |
-| 552 | Stinkster | 28.475 |
-| 553 | DP285 | 28.311 |
-| 554 | SrChispa | 28.279 |
-| 555 | [Eclipse] | 28.190 |
-| 556 | jackgu | 28.137 |
-| 557 | Kurumiw | 27.918 |
+| 551 | AllyrD | 28.434 |
+| 552 | Furudo Erika | 28.379 |
+| 553 | Isak- | 28.332 |
+| 554 | DP285 | 28.311 |
+| 555 | jackgu | 28.137 |
+| 556 | Failing | 27.952 |
+| 557 | SadnessWillSear | 27.938 |
 | 558 | Nopekjk | 27.888 |
-| 559 | zhunque | 27.731 |
-| 560 | savilju | 27.006 |
-| 561 | -Snowy- | 26.990 |
-| 562 | Blah | 26.957 |
-| 563 | Arz3 | 26.772 |
-| 564 | Hibiki | 26.639 |
-| 565 | eddy | 26.580 |
-| 566 | Failing | 26.577 |
-| 567 | zonamu | 26.508 |
-| 568 | Saskatchewan | 26.466 |
-| 569 | aidinth | 26.451 |
-| 570 | AllyrD | 26.238 |
-| 571 | Uchirrod | 26.207 |
-| 572 | Informous | 26.199 |
-| 573 | Fuma | 26.182 |
-| 574 | Skrowell | 26.003 |
-| 575 | Ivanix | 25.969 |
-| 576 | parkrat | 25.733 |
-| 577 | Destros | 25.639 |
-| 578 | hvke | 25.581 |
-| 579 | Isak- | 25.571 |
-| 580 | Ghossert | 25.428 |
-| 581 | Maklovitz | 25.396 |
-| 582 | freaky player | 25.158 |
-| 583 | Monko2k | 25.095 |
-| 584 | ikuyokita | 24.833 |
-| 585 | FINGERLOCK | 24.712 |
-| 586 | IVIrBlaze | 24.655 |
-| 587 | mx10000 | 24.598 |
-| 588 | SinqNM | 24.407 |
-| 589 | --April | 24.398 |
-| 590 | Maron | 24.225 |
-| 591 | gionuaS | 24.162 |
-| 592 | _Fabulous_ | 24.162 |
-| 593 | vin | 24.092 |
+| 559 | Arz3 | 27.883 |
+| 560 | zhunque | 27.731 |
+| 561 | hvke | 27.717 |
+| 562 | zonamu | 27.525 |
+| 563 | luxury | 27.415 |
+| 564 | savilju | 27.311 |
+| 565 | Saskatchewan | 27.193 |
+| 566 | Skrowell | 27.166 |
+| 567 | Ghossert | 27.149 |
+| 568 | Blah | 26.957 |
+| 569 | eddy | 26.718 |
+| 570 | Zucchiniii | 26.655 |
+| 571 | parkrat | 26.575 |
+| 572 | Stinkster | 26.422 |
+| 573 | ikuyokita | 26.218 |
+| 574 | Informous | 26.199 |
+| 575 | -Snowy- | 26.199 |
+| 576 | SinqNM | 25.940 |
+| 577 | aidinth | 25.935 |
+| 578 | FINGERLOCK | 25.729 |
+| 579 | Destros | 25.639 |
+| 580 | --April | 25.379 |
+| 581 | Nekkid | 25.314 |
+| 582 | Monko2k | 25.172 |
+| 583 | freaky player | 25.158 |
+| 584 | WiggleCalt | 24.961 |
+| 585 | Fuma | 24.817 |
+| 586 | Ivanix | 24.702 |
+| 587 | IVIrBlaze | 24.655 |
+| 588 | Maron | 24.225 |
+| 589 | Rampax | 24.223 |
+| 590 | gionuaS | 24.162 |
+| 591 | _Fabulous_ | 24.162 |
+| 592 | vin | 24.084 |
+| 593 | CpxG | 23.837 |
 | 594 | brayan56 | 23.813 |
-| 595 | Nekkid | 23.477 |
-| 596 | Vendemmia | 23.351 |
-| 597 | robloxxa | 23.246 |
-| 598 | Aerora | 23.239 |
-| 599 | Rampax | 23.095 |
-| 600 | CpxG | 23.036 |
-| 601 | Rinnu | 22.990 |
-| 602 | fieryrage | 22.980 |
-| 603 | badplayer817 | 22.867 |
-| 604 | toon | 22.854 |
-| 605 | Maxe191 | 22.675 |
-| 606 | mihail pikulev | 22.611 |
-| 607 | iamVill | 22.525 |
-| 608 | minus | 22.097 |
-| 609 | Lexalia | 22.081 |
-| 610 | Manievat | 21.948 |
-| 611 | WiggleCalt | 21.948 |
-| 612 | Cerkie | 21.948 |
-| 613 | Wolfey- | 21.948 |
-| 614 | Lyeli | 21.915 |
-| 615 | LonixOSU | 21.636 |
-| 616 | WhatSkill | 21.509 |
-| 617 | MithiChang | 21.404 |
-| 618 | NAVY | 21.400 |
-| 619 | bol | 21.400 |
-| 620 | Leonard H | 21.340 |
-| 621 | permiss | 21.237 |
-| 622 | MyzeJD | 21.182 |
-| 623 | BananaGamer1235 | 21.060 |
-| 624 | Skydiver | 20.978 |
-| 625 | cihp | 20.940 |
-| 626 | raffytaffy | 20.914 |
-| 627 | Bonc | 20.898 |
-| 628 | Stoof | 20.848 |
-| 629 | Jazzercize | 20.647 |
-| 630 | YuuSakku | 20.584 |
-| 631 | iweezz | 20.497 |
-| 632 | uatzap | 20.492 |
-| 633 | - Fia - | 20.447 |
-| 634 | Kingling | 20.430 |
-| 635 | fish barcode | 20.417 |
-| 636 | stupid dog | 20.377 |
-| 637 | Timpower | 20.223 |
-| 638 | chaotic_turtle | 20.214 |
-| 639 | samuele | 20.126 |
-| 640 | Flami | 19.902 |
-| 641 | unhappykuro | 19.785 |
-| 642 | pawb | 19.689 |
-| 643 | Spinesnight | 19.586 |
-| 644 | Lilily | 19.563 |
-| 645 | MrNobady | 19.430 |
-| 646 | Dumii | 19.354 |
-| 647 | leny | 19.128 |
-| 648 | respektive | 19.127 |
-| 649 | lPogonyuto | 18.954 |
-| 650 | Rhythm blue | 18.859 |
-| 651 | Emjae | 18.844 |
-| 652 | Kevin Fancy | 18.844 |
-| 653 | Froinks | 18.817 |
-| 654 | Wavewy | 18.786 |
-| 655 | big snag | 18.602 |
-| 656 | Dawnwing | 18.598 |
-| 657 | elituqinn | 18.585 |
-| 658 | sybau technique | 18.489 |
-| 659 | golem de caca | 18.481 |
-| 660 | esq | 18.481 |
-| 661 | fij | 18.481 |
-| 662 | wukioh | 18.268 |
-| 663 | tyty5180 | 18.228 |
-| 664 | Icarussy | 18.019 |
-| 665 | Bernkastel | 17.896 |
-| 666 | Mouse Player | 17.733 |
-| 667 | honque | 17.695 |
-| 668 | Phantom-101 | 17.631 |
-| 669 | rairiku | 17.604 |
-| 670 | six seven | 17.594 |
-| 671 | Srr | 17.517 |
-| 672 | up44 | 17.511 |
-| 673 | atsukow | 17.439 |
-| 674 | Smarteyy | 17.316 |
-| 675 | JLC314 | 17.274 |
-| 676 | Naigo | 17.255 |
-| 677 | Felrion | 17.093 |
-| 678 | flowering | 17.043 |
-| 679 | mitya | 17.021 |
-| 680 | Sigmund Fraud | 16.864 |
-| 681 | bigballz42 | 16.807 |
-| 682 | Arraxey | 16.704 |
-| 683 | YokesPai | 16.671 |
-| 684 | lystia | 16.671 |
-| 685 | kt09- | 16.671 |
-| 686 | Midarna | 16.602 |
-| 687 | Dezku | 16.600 |
-| 688 | Supernye | 16.534 |
-| 689 | Another Guy | 16.532 |
-| 690 | Minil | 16.450 |
-| 691 | axuwa | 16.450 |
-| 692 | imissher | 16.310 |
-| 693 | FlasTEH | 16.279 |
-| 694 | -lion | 16.254 |
-| 695 | KoaLeahq | 16.147 |
-| 696 | trigon | 16.123 |
-| 697 | syuq | 16.064 |
-| 698 | Lolu | 16.028 |
-| 699 | Dextrol | 15.902 |
-| 700 | wuso | 15.886 |
-| 701 | ch0co | 15.877 |
-| 702 | bobrov | 15.868 |
-| 703 | kirby mix | 15.798 |
-| 704 | FARTPOO | 15.717 |
-| 705 | toybot | 15.657 |
-| 706 | Darnix | 15.648 |
-| 707 | Maiaz | 15.596 |
-| 708 | Don t forget me | 15.479 |
-| 709 | puffonxe | 15.423 |
-| 710 | ABERON | 15.355 |
-| 711 | -Ke15 | 15.324 |
-| 712 | Tokii | 15.309 |
-| 713 | Duskyui | 15.297 |
-| 714 | Hsin | 15.282 |
-| 715 | Korua | 15.253 |
-| 716 | Kosiarek | 15.245 |
-| 717 | FlipRopiik | 15.221 |
-| 718 | Warinn | 15.182 |
-| 719 | Wilchq | 15.083 |
-| 720 | ferom | 15.016 |
-| 721 | Legend_OZ | 14.963 |
-| 722 | Wispy | 14.958 |
-| 723 | Emerald Ages | 14.545 |
-| 724 | sky_is_god | 14.248 |
-| 725 | n0 b4lls | 14.247 |
-| 726 | ferret irl | 14.186 |
-| 727 | Majewski | 14.166 |
-| 728 | arda | 14.151 |
-| 729 | Oguri Cap | 14.122 |
-| 730 | Comatose | 14.110 |
-| 731 | vana | 14.058 |
-| 732 | xymbii | 14.012 |
-| 733 | Lewiz | 13.975 |
-| 734 | VROUM CV VITE | 13.959 |
-| 735 | Razei | 13.922 |
-| 736 | Reimedd | 13.796 |
-| 737 | Prodigal | 13.776 |
-| 738 | E3kun | 13.776 |
-| 739 | Fentos | 13.776 |
-| 740 | Homutan | 13.663 |
-| 741 | Berinjela Chan | 13.588 |
-| 742 | Skill | 13.524 |
-| 743 | SmoothyCloud | 13.490 |
-| 744 | POXUISTAS | 13.423 |
-| 745 | marzey | 13.341 |
-| 746 | VizerX | 13.314 |
-| 747 | tsp648 | 13.311 |
-| 748 | RESU | 13.284 |
-| 749 | Rushio | 13.256 |
-| 750 | AbdulPlaysYT | 13.254 |
-| 751 | Strecka | 13.228 |
-| 752 | Playzify | 13.228 |
-| 753 | distant_waves | 13.205 |
-| 754 | flayy | 13.174 |
-| 755 | Sunwraith | 13.132 |
-| 756 | Losorto | 13.090 |
-| 757 | Possu | 13.080 |
-| 758 | GAO HAO | 13.014 |
-| 759 | Gigi8974 | 12.994 |
-| 760 | Finloge | 12.929 |
-| 761 | kasuwa | 12.777 |
-| 762 | bung wung | 12.750 |
-| 763 | SaintSFT | 12.750 |
-| 764 | breona | 12.740 |
-| 765 | Hana buys milk | 12.691 |
-| 766 | Turles | 12.517 |
-| 767 | meramin | 12.517 |
-| 768 | xside365 | 12.517 |
-| 769 | Aerodite | 12.494 |
-| 770 | Ruyaya | 12.448 |
-| 771 | Hatted | 12.363 |
-| 772 | Miracle | 12.338 |
-| 773 | Petirabi | 12.324 |
-| 774 | wamu | 12.322 |
-| 775 | PLOXARU | 12.170 |
-| 776 | Real Daniel | 12.133 |
-| 777 | slashu | 12.133 |
-| 778 | BlaakCat | 12.072 |
-| 779 | Zero blue | 12.072 |
-| 780 | Crystal | 12.056 |
-| 781 | Bertilly | 12.049 |
-| 782 | Lantis | 11.968 |
-| 783 | Fametime | 11.948 |
-| 784 | kent | 11.858 |
-| 785 | Mela Achichi | 11.797 |
-| 786 | Murzikk | 11.707 |
-| 787 | pepe996 | 11.666 |
-| 788 | sztywny | 11.602 |
-| 789 | Deeline | 11.532 |
-| 790 | Nameless Player | 11.497 |
-| 791 | seegii | 11.434 |
-| 792 | manosaba | 11.431 |
-| 793 | WiMpN | 11.430 |
-| 794 | hallowatcher | 11.372 |
-| 795 | Zever | 11.368 |
-| 796 | Jay12310 | 11.357 |
-| 797 | 2391 | 11.357 |
-| 798 | Ideal | 11.341 |
-| 799 | moon2k | 11.173 |
-| 800 | durex | 11.166 |
-| 801 | Recia | 11.125 |
-| 802 | sh_TORTIK | 11.124 |
-| 803 | KevDawg | 11.082 |
-| 804 | ssubinism | 10.984 |
-| 805 | GabberSS | 10.962 |
-| 806 | Erick71208 | 10.962 |
-| 807 | heikneuter | 10.904 |
-| 808 | koral | 10.898 |
-| 809 | JGLF | 10.880 |
-| 810 | getenrou | 10.878 |
-| 811 | Furina- | 10.861 |
-| 812 | tomadoi | 10.826 |
-| 813 | zoomiee | 10.809 |
-| 814 | Dragon20942 | 10.808 |
-| 815 | 4 Fun Gaymer | 10.773 |
-| 816 | gheanfoil | 10.770 |
-| 817 | Eagle5324 | 10.744 |
-| 818 | defii | 10.742 |
-| 819 | Leasurex | 10.737 |
-| 820 | uminekl | 10.735 |
-| 821 | Myp4uk | 10.715 |
-| 822 | lorenzo101122 | 10.715 |
-| 823 | Risiing | 10.713 |
-| 824 | yiyi | 10.629 |
-| 825 | Vagabond | 10.450 |
-| 826 | lifetime | 10.441 |
-| 827 | asheq8 | 10.362 |
-| 828 | Smoyy | 10.362 |
-| 829 | EndMePlease | 10.362 |
-| 830 | snile | 10.341 |
-| 831 | BlancPur | 10.321 |
-| 832 | Cellinia | 10.257 |
-| 833 | Hera_ | 10.246 |
-| 834 | Mayuri | 10.234 |
-| 835 | 011010119 | 10.234 |
-| 836 | Legendarny | 10.104 |
-| 837 | Zoomeree | 10.075 |
-| 838 | apisedo | 9.948 |
-| 839 | antonyw | 9.948 |
-| 840 | Bae Joohyun | 9.901 |
-| 841 | HandsomeMe | 9.826 |
-| 842 | nwd | 9.815 |
-| 843 | Raidd | 9.797 |
-| 844 | 10mi10 | 9.797 |
-| 845 | Choofy | 9.793 |
-| 846 | coughing baby | 9.785 |
-| 847 | lightwine | 9.752 |
-| 848 | 815 | 9.747 |
-| 849 | she gon pay me | 9.709 |
-| 850 | Daf0nz | 9.633 |
-| 851 | BadAimBoi | 9.631 |
-| 852 | Traz | 9.541 |
-| 853 | fiaee | 9.523 |
-| 854 | EEEEEEEEEEEEEEE | 9.513 |
-| 855 | wuk | 9.500 |
-| 856 | supercurls | 9.495 |
-| 857 | [RanYakumo] | 9.472 |
-| 858 | Forsit | 9.412 |
-| 859 | AlefGdxD | 9.383 |
-| 860 | Meower | 9.359 |
-| 861 | Haadez | 9.215 |
-| 862 | kablaze | 9.204 |
-| 863 | kulerbruh | 9.167 |
-| 864 | leancat | 9.167 |
-| 865 | Lujeol | 9.129 |
-| 866 | slapshot | 9.078 |
-| 867 | nitystarex | 9.028 |
-| 868 | Blue Dragon | 9.007 |
-| 869 | NoSin | 9.007 |
-| 870 | ThanosPortal | 9.007 |
-| 871 | Oscar con boina | 9.007 |
-| 872 | snailsmcgee | 9.007 |
-| 873 | omglol | 9.007 |
-| 874 | murziels | 9.007 |
-| 875 | -ZooM- | 8.996 |
-| 876 | Torusama | 8.936 |
-| 877 | henq | 8.936 |
-| 878 | nm player | 8.936 |
-| 879 | young leosia | 8.925 |
-| 880 | _NeXuL_ | 8.888 |
-| 881 | 120-cell | 8.869 |
-| 882 | AlfredTheSalmon | 8.856 |
-| 883 | Markrum | 8.725 |
-| 884 | shNzg0d | 8.716 |
-| 885 | SIDETRACKEDDAY | 8.660 |
-| 886 | anmear | 8.635 |
-| 887 | AstroFP | 8.611 |
-| 888 | IcyTrip | 8.603 |
-| 889 | Garch | 8.589 |
-| 890 | dados123 | 8.578 |
-| 891 | JapWhite | 8.578 |
-| 892 | garab1k | 8.564 |
-| 893 | My Angel Anzu | 8.564 |
-| 894 | lestapekka67 | 8.538 |
-| 895 | xayoto | 8.479 |
-| 896 | RuHo | 8.447 |
-| 897 | sharpnel | 8.447 |
-| 898 | Antolions | 8.406 |
-| 899 | chxkyqqe | 8.404 |
-| 900 | -hiro | 8.385 |
-| 901 | robotonic | 8.357 |
-| 902 | Jeong Woo Young | 8.349 |
-| 903 | Lunacy_ | 8.278 |
-| 904 | JAPRON | 8.267 |
-| 905 | pii | 8.235 |
-| 906 | nrbi | 8.213 |
-| 907 | GfMRT | 8.159 |
-| 908 | Lukiii | 8.101 |
-| 909 | Nezzar | 8.095 |
-| 910 | Axolotl | 8.090 |
-| 911 | kazamabc | 8.048 |
-| 912 | Xilver15 | 8.037 |
-| 913 | Avenito | 7.984 |
-| 914 | Clutch | 7.984 |
-| 915 | Mr Wang | 7.976 |
-| 916 | ming0328ming | 7.933 |
-| 917 | Hanako Nana | 7.903 |
-| 918 | doxxsan_ | 7.862 |
-| 919 | nemroz | 7.862 |
-| 920 | Nymphe | 7.789 |
-| 921 | Eunha | 7.775 |
-| 922 | aoofbop | 7.774 |
-| 923 | Swipy | 7.742 |
-| 924 | meowpressYS | 7.737 |
-| 925 | Garden | 7.731 |
-| 926 | Ben Man56 | 7.726 |
-| 927 | Massimo99 | 7.719 |
-| 928 | OceanMan28 | 7.689 |
-| 929 | ben333ki | 7.683 |
-| 930 | Kakoly | 7.663 |
-| 931 | Rohulk | 7.590 |
-| 932 | AHotDawg | 7.559 |
-| 933 | Purpol | 7.555 |
-| 934 | zzzbored | 7.507 |
-| 935 | Naiwo | 7.446 |
-| 936 | F2X | 7.432 |
-| 937 | mati12xxl | 7.431 |
-| 938 | Juicy | 7.401 |
-| 939 | I love Emilia | 7.335 |
-| 940 | Hinaru | 7.309 |
-| 941 | mayreel | 7.282 |
-| 942 | resto druid | 7.274 |
-| 943 | Darkxide | 7.253 |
-| 944 | Soba Noodles | 7.242 |
-| 945 | relrel | 7.242 |
-| 946 | Tile | 7.229 |
-| 947 | RomanTheFUKER | 7.209 |
-| 948 | capybaras | 7.199 |
-| 949 | HeyItzShane | 7.171 |
-| 950 | francisqueso | 7.145 |
-| 951 | luuNia_ | 7.113 |
-| 952 | Nongsa | 7.108 |
-| 953 | chivauva | 7.059 |
-| 954 | Foussilin | 7.057 |
-| 955 | Fixr | 7.017 |
-| 956 | noncycle | 7.008 |
-| 957 | Drxvmik | 6.983 |
-| 958 | flubb | 6.963 |
-| 959 | Xiel | 6.901 |
-| 960 | Yennecilia | 6.896 |
-| 961 | hosesan1020 | 6.886 |
-| 962 | perich | 6.798 |
-| 963 | SeeL | 6.793 |
-| 964 | XenoPenguino | 6.793 |
-| 965 | godempressalice | 6.774 |
-| 966 | Martair | 6.774 |
-| 967 | Zelths | 6.774 |
-| 968 | TetraDoge | 6.774 |
-| 969 | -database- | 6.774 |
-| 970 | Ace on osu | 6.774 |
-| 971 | Scyfyyy | 6.774 |
-| 972 | Mr_Plex | 6.774 |
-| 973 | Nakrobsayhi | 6.774 |
-| 974 | Kiskai | 6.774 |
-| 975 | wojtiyt | 6.774 |
-| 976 | Juros | 6.774 |
-| 977 | OneEyed | 6.774 |
-| 978 | ARTEMKA205 | 6.774 |
-| 979 | Taylan_ | 6.741 |
-| 980 | Leroxa | 6.654 |
-| 981 | y0c | 6.645 |
-| 982 | waste- | 6.616 |
-| 983 | Camberos | 6.578 |
-| 984 | TWOJA STARA | 6.568 |
-| 985 | Aroph | 6.568 |
-| 986 | Rellay | 6.568 |
-| 987 | Anhydrous | 6.513 |
-| 988 | nbss | 6.498 |
-| 989 | Daitaku Helios | 6.479 |
-| 990 | NovatoKing | 6.444 |
-| 991 | GSBlank | 6.419 |
-| 992 | [ Master ] | 6.403 |
-| 993 | silly me | 6.376 |
-| 994 | dwight | 6.350 |
-| 995 | KyZzo | 6.344 |
-| 996 | kokiton | 6.343 |
-| 997 | Fumatsu | 6.323 |
-| 998 | Kyube | 6.302 |
-| 999 | sxl | 6.271 |
-| 1000 | csaba21123 | 6.262 |
-| 1001 | sriracha rice | 6.254 |
-| 1002 | -Mahiro | 6.254 |
-| 1003 | Flemes | 6.254 |
-| 1004 | Deppyforce | 6.211 |
-| 1005 | BEBETUNES | 6.206 |
-| 1006 | Nevzz | 6.206 |
-| 1007 | bratuha | 6.155 |
-| 1008 | Deleted_User401 | 6.141 |
-| 1009 | Nagi Seishiro | 6.078 |
-| 1010 | Gulbang | 6.047 |
-| 1011 | DecoysIsBored | 6.036 |
-| 1012 | P r a h | 6.029 |
-| 1013 | Plosmo | 6.023 |
-| 1014 | kyle | 6.019 |
-| 1015 | Darthh | 6.016 |
-| 1016 | Namotzu | 6.016 |
-| 1017 | Scather | 6.016 |
-| 1018 | Belfast | 5.986 |
-| 1019 | BATBALL | 5.985 |
-| 1020 | Dsan | 5.985 |
-| 1021 | Alcadia | 5.979 |
-| 1022 | duke | 5.979 |
-| 1023 | GoldenMine | 5.937 |
-| 1024 | LittleOne | 5.937 |
-| 1025 | Marquez | 5.933 |
-| 1026 | [ Nano ] | 5.905 |
-| 1027 | woojungx4 | 5.860 |
-| 1028 | Jordan The Bear | 5.858 |
-| 1029 | Ainee | 5.846 |
-| 1030 | _kioshi | 5.819 |
-| 1031 | Razekon | 5.814 |
-| 1032 | blejd | 5.802 |
-| 1033 | AlexBelea | 5.802 |
-| 1034 | perhap | 5.744 |
-| 1035 | dimchik | 5.743 |
-| 1036 | evankkk | 5.743 |
-| 1037 | Ravene | 5.743 |
-| 1038 | zeroly | 5.743 |
-| 1039 | N I K I T A | 5.743 |
-| 1040 | dewy | 5.696 |
-| 1041 | Zydan | 5.654 |
-| 1042 | lightingloyz | 5.654 |
-| 1043 | -Dreamless | 5.654 |
-| 1044 | Oosha | 5.654 |
-| 1045 | luzny | 5.654 |
-| 1046 | -aico | 5.654 |
-| 1047 | Seamie | 5.654 |
-| 1048 | k4rnu1 | 5.651 |
-| 1049 | QAWSEDRFTGYHUJI | 5.647 |
-| 1050 | zubs | 5.630 |
-| 1051 | CircleClick | 5.596 |
-| 1052 | 9I DePeBO | 5.596 |
-| 1053 | lazydoll | 5.596 |
-| 1054 | Skellers | 5.575 |
-| 1055 | Avilia | 5.567 |
-| 1056 | -AJ | 5.561 |
-| 1057 | _kaie | 5.552 |
-| 1058 | Npoolyim | 5.510 |
-| 1059 | Drox | 5.505 |
-| 1060 | lavash baby | 5.453 |
-| 1061 | [ baka 3b ] | 5.441 |
-| 1062 | L4plus1 | 5.425 |
-| 1063 | Nakano | 5.425 |
-| 1064 | Amuro | 5.365 |
-| 1065 | MarcelSvK | 5.341 |
-| 1066 | 5joshi | 5.290 |
-| 1067 | MountViper | 5.279 |
-| 1068 | escace | 5.269 |
-| 1069 | Pinto | 5.258 |
-| 1070 | fni | 5.258 |
-| 1071 | Shima Rin Dango | 5.242 |
-| 1072 | piklopedia | 5.223 |
-| 1073 | Freddie Benson | 5.150 |
-| 1074 | Lightningfox | 5.124 |
-| 1075 | Sepid | 5.109 |
-| 1076 | virtuoso | 5.081 |
-| 1077 | Crazy_RU | 5.070 |
-| 1078 | wreket | 5.067 |
-| 1079 | Ditroon | 5.044 |
-| 1080 | emilio12l | 5.044 |
-| 1081 | yukin1014 | 5.018 |
-| 1082 | Jordan2090 | 5.018 |
-| 1083 | AdrianMaster | 5.018 |
-| 1084 | 1 star enjoyer | 5.018 |
-| 1085 | hyperliquid | 5.018 |
-| 1086 | Hallsu | 5.000 |
-| 1087 | incarnate | 4.976 |
-| 1088 | MrNeasel | 4.967 |
-| 1089 | Hakumo Shiro | 4.949 |
-| 1090 | Stravez0r | 4.941 |
-| 1091 | DeathHydra | 4.916 |
-| 1092 | NHarmonia | 4.915 |
-| 1093 | Applett | 4.915 |
-| 1094 | stacker | 4.853 |
-| 1095 | Nev- | 4.839 |
-| 1096 | AlexusChristus | 4.825 |
-| 1097 | paprunia | 4.789 |
-| 1098 | zados | 4.775 |
-| 1099 | 02171 | 4.739 |
-| 1100 | SurvivorX4 | 4.721 |
-| 1101 | the woke left | 4.715 |
-| 1102 | Fault | 4.674 |
-| 1103 | Yone No Yuno | 4.674 |
-| 1104 | Rikuima | 4.641 |
-| 1105 | AdonisXVIII | 4.641 |
-| 1106 | Carbone | 4.634 |
-| 1107 | CoLouRed GlaZeE | 4.596 |
-| 1108 | Petit | 4.580 |
-| 1109 | Oxvenn | 4.579 |
-| 1110 | ValueOrBluff | 4.569 |
-| 1111 | Ole | 4.567 |
-| 1112 | GameDragon36 | 4.557 |
-| 1113 | superCreper | 4.545 |
-| 1114 | [RUE]Clamati | 4.545 |
-| 1115 | skilledez | 4.545 |
-| 1116 | MINHOCA LOKA | 4.545 |
-| 1117 | Ryzeren | 4.545 |
-| 1118 | my fault team | 4.514 |
-| 1119 | Regou | 4.514 |
-| 1120 | LLIaBKa | 4.510 |
-| 1121 | termi | 4.505 |
-| 1122 | Hardstuck 2 | 4.500 |
-| 1123 | iblue | 4.451 |
-| 1124 | HowlPleb | 4.451 |
-| 1125 | emile- | 4.427 |
-| 1126 | Bomilk | 4.405 |
-| 1127 | MadLad | 4.398 |
-| 1128 | Tabletti | 4.363 |
-| 1129 | BobrowyDealer | 4.356 |
-| 1130 | LaBron Jayms | 4.352 |
-| 1131 | Mr C B | 4.339 |
-| 1132 | Thatnoobguy | 4.330 |
-| 1133 | _EpicEnder | 4.322 |
-| 1134 | WubWoofWolf | 4.316 |
-| 1135 | Squeezie | 4.316 |
-| 1136 | Xyloz | 4.311 |
-| 1137 | MidC | 4.298 |
-| 1138 | Atri - | 4.286 |
-| 1139 | vozte | 4.269 |
-| 1140 | Fjell | 4.266 |
-| 1141 | AuroraPhasmata | 4.261 |
-| 1142 | Ween wao | 4.255 |
-| 1143 | GalaxyGaming | 4.254 |
-| 1144 | - Alice | 4.252 |
-| 1145 | Spektre | 4.248 |
-| 1146 | RafaelXDP | 4.229 |
-| 1147 | -Spartan | 4.228 |
-| 1148 | villix | 4.224 |
-| 1149 | brandwagen | 4.215 |
-| 1150 | PemiX | 4.188 |
-| 1151 | GamerPro3000 | 4.187 |
-| 1152 | shadevr | 4.184 |
-| 1153 | Clarity | 4.180 |
-| 1154 | reshamen | 4.180 |
-| 1155 | Vaychi | 4.180 |
-| 1156 | MblLO | 4.180 |
-| 1157 | Insanity7 | 4.180 |
-| 1158 | megalodon151 | 4.180 |
-| 1159 | Accelerator | 4.166 |
-| 1160 | kemdaosa | 4.165 |
-| 1161 | Flask | 4.162 |
-| 1162 | NO37 | 4.162 |
-| 1163 | pauldeegee | 4.158 |
-| 1164 | abku stupid | 4.158 |
-| 1165 | Pain | 4.158 |
-| 1166 | Piper | 4.145 |
-| 1167 | [-Pure Ruby-] | 4.141 |
-| 1168 | little Agile | 4.138 |
-| 1169 | Sunrize- | 4.129 |
-| 1170 | Ginga | 4.123 |
-| 1171 | GLASSY | 4.116 |
-| 1172 | Beafowl | 4.114 |
-| 1173 | -Karu | 4.113 |
-| 1174 | Hecatia | 4.089 |
-| 1175 | 1ncert | 4.036 |
-| 1176 | soft kitten | 4.036 |
-| 1177 | Tosen Jordan | 4.027 |
-| 1178 | 1Max | 4.025 |
-| 1179 | Bubon_ | 4.010 |
-| 1180 | Librarian | 4.007 |
-| 1181 | Jo Yuri | 3.972 |
-| 1182 | Kyulke | 3.967 |
-| 1183 | Lucio101 | 3.967 |
-| 1184 | sareemaa | 3.967 |
-| 1185 | DoIon | 3.964 |
-| 1186 | s-chilla | 3.954 |
-| 1187 | Artsy | 3.954 |
-| 1188 | GGBY | 3.948 |
-| 1189 | Spork Lover | 3.915 |
-| 1190 | Gold Ship | 3.914 |
-| 1191 | EndingNote | 3.906 |
-| 1192 | ericqdog | 3.905 |
-| 1193 | Mysamine | 3.891 |
-| 1194 | Praxeology | 3.891 |
-| 1195 | CallMeRed | 3.884 |
-| 1196 | boy thighs | 3.857 |
-| 1197 | mxu | 3.849 |
-| 1198 | firebat92 | 3.848 |
-| 1199 | 1103 | 3.843 |
-| 1200 | Master Oogway | 3.843 |
-| 1201 | honbae | 3.843 |
-| 1202 | Suunr1ze | 3.843 |
-| 1203 | nejzha | 3.842 |
-| 1204 | Gommish | 3.836 |
-| 1205 | moosepi | 3.814 |
-| 1206 | TUYU | 3.800 |
-| 1207 | Noty | 3.782 |
-| 1208 | Spaek | 3.776 |
-| 1209 | Bakladgan | 3.772 |
-| 1210 | Willy | 3.767 |
-| 1211 | [Bau] | 3.752 |
-| 1212 | Xemtin | 3.739 |
-| 1213 | Sirek | 3.736 |
-| 1214 | Threegs | 3.733 |
-| 1215 | Satoruc97 | 3.730 |
-| 1216 | badfranky- | 3.723 |
-| 1217 | Cao Tien Minh | 3.721 |
-| 1218 | Tanaka Hime | 3.719 |
-| 1219 | KomachiBaka | 3.715 |
-| 1220 | Metal Pipe | 3.702 |
-| 1221 | wick | 3.675 |
-| 1222 | Lu2nar | 3.671 |
-| 1223 | Toumei Dragon | 3.664 |
-| 1224 | CrimsonDonger | 3.659 |
-| 1225 | ddm | 3.654 |
-| 1226 | Sagisawa Arisa | 3.637 |
-| 1227 | Remyuu | 3.628 |
-| 1228 | Misono MikaXD | 3.613 |
-| 1229 | spray- | 3.594 |
-| 1230 | Altrax | 3.593 |
-| 1231 | Musty | 3.593 |
-| 1232 | pelsta | 3.584 |
-| 1233 | Stormur | 3.568 |
-| 1234 | Mori Calliope | 3.566 |
-| 1235 | Vvn | 3.566 |
-| 1236 | Birchman | 3.561 |
-| 1237 | Amnesia Haze | 3.540 |
-| 1238 | northsign | 3.532 |
-| 1239 | NerO | 3.528 |
-| 1240 | Pristine | 3.527 |
-| 1241 | Karuna | 3.514 |
-| 1242 | xiaomao | 3.495 |
-| 1243 | Tzero | 3.495 |
-| 1244 | iPhong | 3.460 |
-| 1245 | Orkay | 3.447 |
-| 1246 | -Nenu- | 3.436 |
-| 1247 | astonish | 3.426 |
-| 1248 | Aizu- | 3.396 |
-| 1249 | lilybannanas9 | 3.395 |
-| 1250 | Vento | 3.390 |
-| 1251 | Rimbe | 3.390 |
-| 1252 | tacogordo777 | 3.380 |
-| 1253 | Kanabis | 3.374 |
-| 1254 | greenyoshiyt | 3.371 |
-| 1255 | Silent Rock | 3.369 |
-| 1256 | Saryi | 3.356 |
-| 1257 | MoeYandere | 3.350 |
-| 1258 | Danini | 3.350 |
-| 1259 | Edviskrc | 3.350 |
-| 1260 | TheNexusGamer | 3.340 |
-| 1261 | riwu | 3.340 |
-| 1262 | rinkon | 3.336 |
-| 1263 | [ATOC] | 3.333 |
-| 1264 | Dolter | 3.325 |
-| 1265 | Delete | 3.316 |
-| 1266 | Selaph | 3.313 |
-| 1267 | Wew | 3.309 |
-| 1268 | beeco | 3.302 |
-| 1269 | ghostholding | 3.296 |
-| 1270 | xXChokgamerXx | 3.293 |
-| 1271 | believer_i | 3.292 |
-| 1272 | Peti | 3.289 |
-| 1273 | manicmacho | 3.284 |
-| 1274 | GLBETA | 3.277 |
-| 1275 | zhuzhu19 | 3.267 |
-| 1276 | rumii | 3.267 |
-| 1277 | Biroche | 3.263 |
-| 1278 | Ayden2008k | 3.263 |
-| 1279 | wideBoink | 3.263 |
-| 1280 | snowfort | 3.256 |
-| 1281 | Moshu | 3.252 |
-| 1282 | Dripster1 | 3.241 |
-| 1283 | Prophet | 3.237 |
-| 1284 | Ketsui | 3.231 |
-| 1285 | Name94 | 3.201 |
-| 1286 | realshin | 3.199 |
-| 1287 | Chzaron | 3.193 |
-| 1288 | Neatral | 3.179 |
-| 1289 | Levesile | 3.173 |
-| 1290 | Koide | 3.159 |
-| 1291 | fajga | 3.141 |
-| 1292 | Potla | 3.137 |
-| 1293 | sagiiT | 3.128 |
-| 1294 | yandax | 3.128 |
-| 1295 | Kasperi | 3.128 |
-| 1296 | SkY TN | 3.127 |
-| 1297 | JabuKa | 3.127 |
-| 1298 | asphyxiate | 3.127 |
-| 1299 | nemo_ | 3.127 |
-| 1300 | forza | 3.127 |
-| 1301 | -Tuo | 3.127 |
-| 1302 | Menoji | 3.127 |
-| 1303 | anizaka | 3.127 |
-| 1304 | Abran | 3.127 |
-| 1305 | Reira | 3.127 |
-| 1306 | Nono7524 | 3.127 |
-| 1307 | XeoS1T43 | 3.127 |
-| 1308 | RinchikHD | 3.127 |
-| 1309 | yoshino727 | 3.127 |
-| 1310 | Zhamso | 3.119 |
-| 1311 | Harumiii | 3.116 |
-| 1312 | koyo | 3.112 |
-| 1313 | kaiser1337 | 3.111 |
-| 1314 | hollowknees | 3.094 |
-| 1315 | dit | 3.093 |
-| 1316 | Nightsky | 3.093 |
-| 1317 | MarthXT | 3.076 |
-| 1318 | [ Yozzied ] | 3.069 |
-| 1319 | UniserverCommon | 3.060 |
-| 1320 | Shigeru22 | 3.046 |
-| 1321 | _Chonker | 3.045 |
-| 1322 | Carlosflow | 3.045 |
-| 1323 | [ Hyung ] | 3.037 |
-| 1324 | rch | 3.034 |
-| 1325 | bgm16 | 3.033 |
-| 1326 | Siffrin | 3.031 |
-| 1327 | tpa_ | 3.031 |
-| 1328 | chicken_10 | 3.031 |
-| 1329 | Cheesy | 3.023 |
-| 1330 | mintfantome fan | 3.013 |
-| 1331 | -L U C K Y- | 3.012 |
-| 1332 | Shiho desu | 3.003 |
-| 1333 | krb | 3.000 |
-| 1334 | site0121 | 2.990 |
-| 1335 | wessel_osu2 | 2.988 |
-| 1336 | [-Lockon-] | 2.981 |
-| 1337 | emilia | 2.973 |
-| 1338 | hivno | 2.964 |
-| 1339 | -Kamy | 2.953 |
-| 1340 | TrickyPugster | 2.945 |
-| 1341 | hidden on osu | 2.939 |
-| 1342 | Nayro | 2.933 |
-| 1343 | [dekori] | 2.933 |
-| 1344 | Bry | 2.933 |
-| 1345 | melwem | 2.933 |
-| 1346 | micne | 2.930 |
-| 1347 | Pillows | 2.925 |
-| 1348 | Woodsiee | 2.917 |
-| 1349 | HiddenDagger | 2.917 |
-| 1350 | kokonokokoro | 2.912 |
-| 1351 | ReaL motion | 2.910 |
-| 1352 | Enns | 2.897 |
-| 1353 | domplayer | 2.887 |
-| 1354 | judor | 2.886 |
-| 1355 | STLNR | 2.886 |
-| 1356 | - joshh | 2.886 |
-| 1357 | mli | 2.886 |
-| 1358 | anjroo | 2.886 |
-| 1359 | OCY 3HAETE | 2.886 |
-| 1360 | Ancenthe | 2.886 |
-| 1361 | 7paca | 2.886 |
-| 1362 | Shinkiro | 2.886 |
-| 1363 | Xtal | 2.886 |
-| 1364 | catr | 2.886 |
-| 1365 | Blackmoderm10 | 2.886 |
-| 1366 | chests | 2.873 |
-| 1367 | Hammer | 2.871 |
-| 1368 | oTwinkle | 2.861 |
-| 1369 | Haelstrom | 2.854 |
-| 1370 | MyAngelBoshyMan | 2.846 |
-| 1371 | ruyu | 2.839 |
-| 1372 | ukasoh | 2.834 |
-| 1373 | PFFFFFFFFFFFFFT | 2.826 |
-| 1374 | Ragezeus | 2.825 |
-| 1375 | Def3nderFV | 2.820 |
-| 1376 | kirei_ | 2.810 |
-| 1377 | Vandabe | 2.807 |
-| 1378 | GhostApple | 2.807 |
-| 1379 | pedeko | 2.771 |
-| 1380 | Arue | 2.765 |
-| 1381 | Netizz | 2.755 |
-| 1382 | 846553767646068 | 2.752 |
-| 1383 | Sapph | 2.737 |
-| 1384 | yah | 2.737 |
-| 1385 | BioTyC | 2.732 |
-| 1386 | Eriror | 2.724 |
-| 1387 | -Yeji | 2.722 |
-| 1388 | danib0k | 2.722 |
-| 1389 | THE IDOLMASTER | 2.721 |
-| 1390 | vain | 2.721 |
-| 1391 | glag | 2.721 |
-| 1392 | chicken_67 | 2.721 |
-| 1393 | Michni | 2.718 |
-| 1394 | demohooo | 2.709 |
-| 1395 | Jairod | 2.707 |
-| 1396 | asta is cute | 2.704 |
-| 1397 | TinyPark | 2.702 |
-| 1398 | Neliel | 2.688 |
-| 1399 | mochu24 | 2.684 |
-| 1400 | lychee boba | 2.680 |
-| 1401 | Doomsday | 2.676 |
-| 1402 | J1x | 2.659 |
-| 1403 | Kekai | 2.652 |
-| 1404 | Cres | 2.649 |
-| 1405 | Storm_AT | 2.642 |
-| 1406 | Ququlu | 2.630 |
-| 1407 | Take no Hana | 2.622 |
-| 1408 | Abraham | 2.621 |
-| 1409 | D1ddles | 2.621 |
-| 1410 | PenguiN_zi | 2.616 |
-| 1411 | Koltay | 2.605 |
-| 1412 | leeseung | 2.600 |
-| 1413 | IonJ | 2.594 |
-| 1414 | turqqis | 2.593 |
-| 1415 | Wallziee | 2.593 |
-| 1416 | KortezR | 2.593 |
-| 1417 | Dinh | 2.592 |
-| 1418 | CosmicWolf | 2.590 |
-| 1419 | Neia | 2.579 |
-| 1420 | _Dan | 2.577 |
-| 1421 | Kuchiki Rukia | 2.566 |
-| 1422 | septembre-02 | 2.558 |
-| 1423 | Tayco | 2.551 |
-| 1424 | stickphone | 2.551 |
-| 1425 | sdd2cxz | 2.551 |
-| 1426 | 4a463a77de8f1b5 | 2.542 |
-| 1427 | Read Horimiya | 2.537 |
-| 1428 | ratbutbuff | 2.537 |
-| 1429 | Sordruther | 2.537 |
-| 1430 | Ksorchou | 2.537 |
-| 1431 | LT_ | 2.537 |
-| 1432 | Fangzy | 2.536 |
-| 1433 | Gasha | 2.535 |
-| 1434 | ranimerr | 2.531 |
-| 1435 | _WinRAWR | 2.517 |
-| 1436 | 727WYSI | 2.517 |
-| 1437 | Drown- | 2.517 |
-| 1438 | Neutromint | 2.513 |
-| 1439 | bob man | 2.510 |
-| 1440 | _Degenerate | 2.509 |
-| 1441 | ZaBoo | 2.507 |
-| 1442 | Tam- | 2.506 |
-| 1443 | kottEy | 2.505 |
-| 1444 | makarupa | 2.502 |
-| 1445 | [RyuTell] | 2.497 |
-| 1446 | Jokupoika24 | 2.496 |
-| 1447 | REFANTAZIO | 2.496 |
-| 1448 | Ventus | 2.493 |
-| 1449 | DDBOT | 2.488 |
-| 1450 | n0 head | 2.483 |
-| 1451 | Lineu | 2.483 |
-| 1452 | Areumi | 2.483 |
-| 1453 | NaRiTA TaiShiN | 2.479 |
-| 1454 | ChristieBell | 2.474 |
-| 1455 | By3dpick | 2.470 |
-| 1456 | azger | 2.461 |
-| 1457 | jan glin | 2.461 |
-| 1458 | rlsc1109 | 2.456 |
-| 1459 | krh | 2.449 |
-| 1460 | calculus | 2.446 |
-| 1461 | Will Stetson | 2.442 |
-| 1462 | Hobeeyz | 2.442 |
-| 1463 | vdc | 2.429 |
-| 1464 | DarkScrap | 2.429 |
-| 1465 | MwaCestTom | 2.428 |
-| 1466 | MrPotato | 2.417 |
-| 1467 | striFE36 | 2.412 |
-| 1468 | ILX | 2.409 |
-| 1469 | intenseGoat | 2.403 |
-| 1470 | Firebool | 2.395 |
-| 1471 | bibidibabidiboo | 2.394 |
-| 1472 | chezbananas | 2.394 |
-| 1473 | Alone | 2.392 |
-| 1474 | IRanko | 2.390 |
-| 1475 | JustTaka | 2.390 |
-| 1476 | Tohru | 2.388 |
-| 1477 | Eurenel | 2.383 |
-| 1478 | glass2wave7 | 2.378 |
-| 1479 | pundice | 2.378 |
-| 1480 | BiggestAknzxFan | 2.378 |
-| 1481 | Sampo | 2.365 |
-| 1482 | Skyrovania | 2.365 |
-| 1483 | -Puyu | 2.365 |
-| 1484 | Tristan | 2.365 |
-| 1485 | Enigmatic | 2.363 |
-| 1486 | Suicune3 | 2.361 |
-| 1487 | DuNai | 2.355 |
-| 1488 | Kudou Chitose | 2.355 |
-| 1489 | - Kataomoi - | 2.354 |
-| 1490 | Mitchi | 2.350 |
-| 1491 | Mystia | 2.349 |
-| 1492 | Mitsuru- | 2.342 |
-| 1493 | xeladir | 2.339 |
-| 1494 | Chheng | 2.337 |
-| 1495 | tiramisu | 2.334 |
-| 1496 | Aquatic_3 | 2.327 |
-| 1497 | dear you | 2.321 |
-| 1498 | Yellowl | 2.319 |
-| 1499 | Aristia | 2.314 |
-| 1500 | KyoouN | 2.314 |
-| 1501 | Dylson | 2.304 |
-| 1502 | Snow Ripple | 2.296 |
-| 1503 | Worne | 2.293 |
-| 1504 | OneApplause | 2.291 |
-| 1505 | Rucker | 2.289 |
-| 1506 | Toshino Kyouko | 2.288 |
-| 1507 | kafei | 2.285 |
-| 1508 | Octagon | 2.285 |
-| 1509 | Eevert | 2.282 |
-| 1510 | yukinasimp | 2.277 |
-| 1511 | SKaiBlue | 2.271 |
-| 1512 | Willumina | 2.270 |
-| 1513 | kotomori_ | 2.266 |
-| 1514 | Weeder | 2.264 |
-| 1515 | kaver | 2.262 |
-| 1516 | Himeri | 2.254 |
-| 1517 | cyo | 2.253 |
-| 1518 | Stylante | 2.252 |
-| 1519 | So_pro | 2.252 |
-| 1520 | Approach Rate | 2.252 |
-| 1521 | _singularity | 2.252 |
-| 1522 | Ant -w- | 2.252 |
-| 1523 | Zonii | 2.252 |
-| 1524 | kaenen | 2.252 |
-| 1525 | zfire | 2.252 |
-| 1526 | - Paimon - | 2.252 |
-| 1527 | LUNAISTABBY | 2.251 |
-| 1528 | Alevari | 2.251 |
-| 1529 | mooshiros | 2.250 |
-| 1530 | lunarleaf | 2.248 |
-| 1531 | suenzy | 2.248 |
-| 1532 | 239hachiman | 2.246 |
-| 1533 | Vitya1437 | 2.243 |
-| 1534 | Takane | 2.243 |
-| 1535 | Gran Alegria | 2.241 |
-| 1536 | wali | 2.235 |
-| 1537 | MioMilo | 2.228 |
-| 1538 | Flashback9 | 2.217 |
-| 1539 | 3uma | 2.215 |
-| 1540 | Drerrie | 2.215 |
-| 1541 | sushimifish | 2.215 |
-| 1542 | Siwarha | 2.213 |
-| 1543 | kagiura | 2.203 |
-| 1544 | radicallad | 2.203 |
-| 1545 | Hare_ | 2.202 |
-| 1546 | Dazzle | 2.201 |
-| 1547 | Arutairu | 2.197 |
-| 1548 | richp2k | 2.192 |
-| 1549 | Jup3KW | 2.183 |
-| 1550 | TheWaterBottle | 2.181 |
-| 1551 | FlatPaper | 2.181 |
-| 1552 | BloxyYogurt | 2.179 |
-| 1553 | Valor1248 | 2.179 |
-| 1554 | keluu | 2.179 |
-| 1555 | verfex | 2.179 |
-| 1556 | El Condor Pasa | 2.169 |
-| 1557 | Freak Fantome | 2.167 |
-| 1558 | KEKW_ | 2.167 |
-| 1559 | Valtz | 2.156 |
-| 1560 | AwesomeAldine | 2.155 |
-| 1561 | ylitkas | 2.155 |
-| 1562 | Rumyndra | 2.152 |
-| 1563 | Toua | 2.144 |
-| 1564 | conradmittn | 2.144 |
-| 1565 | kasuga-ayumu | 2.143 |
-| 1566 | gai_sib | 2.137 |
-| 1567 | Kasuzu | 2.136 |
-| 1568 | YAMADAAAAAAAAAA | 2.135 |
-| 1569 | Iamcooked | 2.126 |
-| 1570 | Rinne Ohara | 2.124 |
-| 1571 | Basherman | 2.123 |
-| 1572 | Falco | 2.122 |
-| 1573 | Vivaru | 2.121 |
-| 1574 | kettoph | 2.109 |
-| 1575 | Cheriatric | 2.109 |
-| 1576 | bottomhottom | 2.109 |
-| 1577 | rtx | 2.109 |
-| 1578 | 643 | 2.109 |
-| 1579 | Crane- | 2.109 |
-| 1580 | dectopia | 2.108 |
-| 1581 | yenator07 | 2.108 |
-| 1582 | cir | 2.108 |
-| 1583 | Charles Leclerc | 2.108 |
-| 1584 | shadow modico | 2.108 |
-| 1585 | Sawitar | 2.108 |
-| 1586 | BJIADOC | 2.108 |
-| 1587 | [Lucky] | 2.106 |
-| 1588 | PeteX | 2.104 |
-| 1589 | Eirra | 2.104 |
-| 1590 | sangmin0599 | 2.102 |
-| 1591 | Stealer-kun | 2.098 |
-| 1592 | -esfuerzo- | 2.096 |
-| 1593 | Mizly | 2.094 |
-| 1594 | Redap | 2.093 |
-| 1595 | DigitalHypno | 2.093 |
-| 1596 | [-HONORIN-] | 2.088 |
-| 1597 | lewkisss | 2.087 |
-| 1598 | Dolilozzz | 2.087 |
-| 1599 | BOSNIATRUCKER13 | 2.086 |
-| 1600 | Jarran | 2.086 |
-| 1601 | -Danon | 2.086 |
-| 1602 | Yankie | 2.085 |
-| 1603 | Emperorpenguin83 | 2.084 |
-| 1604 | Flonka | 2.084 |
-| 1605 | Explosive | 2.079 |
-| 1606 | Shizaki Kanon | 2.079 |
-| 1607 | bru0p | 2.077 |
-| 1608 | -Koda | 2.076 |
-| 1609 | blastyW | 2.073 |
-| 1610 | 681743801 | 2.073 |
-| 1611 | Cocoamallows | 2.070 |
-| 1612 | CharleLee | 2.063 |
-| 1613 | egaSyeliR | 2.061 |
-| 1614 | Hranolka | 2.060 |
-| 1615 | OneShotFox | 2.057 |
-| 1616 | THE GOAT | 2.054 |
-| 1617 | 710 | 2.048 |
-| 1618 | KRZY | 2.045 |
-| 1619 | Comyute | 2.042 |
-| 1620 | Maru | 2.041 |
-| 1621 | chantarazu | 2.041 |
-| 1622 | Jaguar | 2.036 |
-| 1623 | Stoney | 2.036 |
-| 1624 | [Steven] | 2.029 |
-| 1625 | corm | 2.024 |
-| 1626 | IcyBoat | 2.022 |
-| 1627 | [Juan] | 2.008 |
-| 1628 | Zeklewa | 2.007 |
-| 1629 | amefuri | 2.007 |
-| 1630 | Zralf | 2.007 |
-| 1631 | lamenting alice | 2.004 |
-| 1632 | itsushini | 2.000 |
-| 1633 | KAAAL | 1.996 |
-| 1634 | Siaooov2 | 1.996 |
-| 1635 | Lunasa | 1.986 |
-| 1636 | connorr | 1.986 |
-| 1637 | GeneralSharkk | 1.976 |
-| 1638 | Denk | 1.966 |
-| 1639 | s3ven_0 | 1.964 |
-| 1640 | Epiphany | 1.964 |
-| 1641 | Kaguya_1096 | 1.961 |
-| 1642 | Pudzianator | 1.957 |
-| 1643 | Uranium | 1.953 |
-| 1644 | Fexicon | 1.947 |
-| 1645 | Haganenno | 1.946 |
-| 1646 | Yetiga | 1.939 |
-| 1647 | Yurino Ayumi | 1.930 |
-| 1648 | Rekens | 1.929 |
-| 1649 | erothique | 1.912 |
-| 1650 | IasiS | 1.911 |
-| 1651 | M I L E S | 1.907 |
-| 1652 | Teirin | 1.898 |
-| 1653 | Potenchill | 1.897 |
-| 1654 | creeperXP | 1.896 |
-| 1655 | Sharqosity | 1.895 |
-| 1656 | Zkyler | 1.891 |
-| 1657 | lala3131331 | 1.887 |
-| 1658 | IRONMOUSE | 1.883 |
-| 1659 | przepson | 1.881 |
-| 1660 | DJ EBAN | 1.873 |
-| 1661 | solasi | 1.872 |
-| 1662 | Richart | 1.870 |
-| 1663 | Robro47 | 1.869 |
-| 1664 | Sayama Kaede | 1.867 |
-| 1665 | aiyern | 1.867 |
-| 1666 | Usumachi | 1.867 |
-| 1667 | vAgue57 | 1.867 |
-| 1668 | hard to freeze | 1.865 |
-| 1669 | everstagnating | 1.864 |
-| 1670 | -Reich- | 1.863 |
-| 1671 | Kana | 1.856 |
-| 1672 | Bread_Instead | 1.849 |
-| 1673 | Qrestu | 1.848 |
-| 1674 | punya3 | 1.845 |
-| 1675 | Paskuin | 1.844 |
-| 1676 | Beleth | 1.842 |
-| 1677 | AlpiAz | 1.839 |
-| 1678 | sho_o | 1.832 |
-| 1679 | Markden | 1.831 |
-| 1680 | Uzumaki | 1.829 |
-| 1681 | Tacobaco | 1.829 |
-| 1682 | Repo | 1.820 |
-| 1683 | FreeDom | 1.817 |
-| 1684 | cryptile | 1.817 |
-| 1685 | Gonito | 1.817 |
-| 1686 | Desumond | 1.809 |
-| 1687 | pointing | 1.808 |
-| 1688 | Chickenka | 1.808 |
-| 1689 | UltimaticCatz | 1.802 |
-| 1690 | tayeon | 1.802 |
-| 1691 | Jossfr | 1.800 |
-| 1692 | Pau | 1.797 |
-| 1693 | Headdesking1 | 1.790 |
-| 1694 | Caruma | 1.790 |
-| 1695 | IITotsukaII | 1.786 |
-| 1696 | Tim Scam | 1.784 |
-| 1697 | marty916 | 1.777 |
-| 1698 | taku | 1.774 |
-| 1699 | Ang1l | 1.768 |
-| 1700 | comm899 | 1.768 |
-| 1701 | saewon | 1.768 |
-| 1702 | 872316468 | 1.767 |
-| 1703 | fluvry | 1.763 |
-| 1704 | Jason | 1.759 |
-| 1705 | Synalic | 1.758 |
-| 1706 | Joon_ | 1.747 |
-| 1707 | kuuti | 1.745 |
-| 1708 | pregnant | 1.745 |
-| 1709 | _yosh | 1.745 |
-| 1710 | Ren-kun | 1.745 |
-| 1711 | FDX | 1.743 |
-| 1712 | See | 1.736 |
-| 1713 | Raiwww | 1.735 |
-| 1714 | AgarSanik | 1.732 |
-| 1715 | somethingcooll | 1.729 |
-| 1716 | Maxkem | 1.727 |
-| 1717 | -Kameliy- | 1.726 |
-| 1718 | Venpris | 1.725 |
-| 1719 | icetones | 1.724 |
-| 1720 | BoxTrox | 1.724 |
-| 1721 | DivineRose | 1.723 |
-| 1722 | GALNERYUS | 1.722 |
-| 1723 | Locas1000 | 1.722 |
-| 1724 | Nescafe Classic | 1.721 |
-| 1725 | applewood | 1.716 |
-| 1726 | AdveNt | 1.716 |
-| 1727 | theez | 1.713 |
-| 1728 | Rabb | 1.709 |
-| 1729 | Osage-chan | 1.707 |
-| 1730 | BanG Dream | 1.707 |
-| 1731 | [Akemi Homura] | 1.706 |
-| 1732 | wumalu | 1.704 |
-| 1733 | Cris- | 1.700 |
-| 1734 | xarrian | 1.695 |
-| 1735 | FLAVEN | 1.693 |
-| 1736 | Ceja | 1.692 |
-| 1737 | Kabonkers | 1.689 |
-| 1738 | Typeddiamond | 1.681 |
-| 1739 | ph1x | 1.681 |
-| 1740 | Dacoma | 1.681 |
-| 1741 | Ace4896 | 1.669 |
-| 1742 | Luris | 1.668 |
-| 1743 | chata- | 1.659 |
-| 1744 | AmericanPenguin | 1.659 |
-| 1745 | doman | 1.658 |
-| 1746 | tellmico | 1.658 |
-| 1747 | Bek Bek | 1.657 |
-| 1748 | mrzomb | 1.657 |
-| 1749 | asdfghjkl | 1.655 |
-| 1750 | Ryuzaki | 1.653 |
-| 1751 | katatakatata | 1.652 |
-| 1752 | SlimeDrippy | 1.652 |
-| 1753 | Musa | 1.649 |
-| 1754 | kcwt | 1.638 |
-| 1755 | z0mbir | 1.633 |
-| 1756 | Akuuuuuukin | 1.631 |
-| 1757 | Vell Durn | 1.627 |
-| 1758 | met_0 | 1.627 |
-| 1759 | Reimu-Pafi | 1.626 |
-| 1760 | Pixelz | 1.619 |
-| 1761 | Umaroth | 1.619 |
-| 1762 | Leyley | 1.617 |
-| 1763 | Mentalol | 1.616 |
-| 1764 | karomi | 1.613 |
-| 1765 | LoonW | 1.611 |
-| 1766 | Oichi Nouhime | 1.606 |
-| 1767 | Quinten | 1.605 |
-| 1768 | Cuasou | 1.602 |
-| 1769 | Kafuu Chino | 1.598 |
-| 1770 | G e n g a o z o | 1.593 |
-| 1771 | Sturvos | 1.590 |
-| 1772 | Pinguinzi | 1.589 |
-| 1773 | Nytus | 1.589 |
-| 1774 | arctice | 1.588 |
-| 1775 | -Kiichirou- | 1.587 |
-| 1776 | arm foot | 1.587 |
-| 1777 | NewbieFirst | 1.582 |
-| 1778 | jaswon | 1.580 |
-| 1779 | nekz | 1.577 |
-| 1780 | NotXenogenesis | 1.576 |
-| 1781 | -Cyno | 1.573 |
-| 1782 | paulthebest | 1.571 |
-| 1783 | TheRainHome | 1.571 |
-| 1784 | Timowoof | 1.571 |
-| 1785 | TheKid217 | 1.571 |
-| 1786 | RaiN0 | 1.567 |
-| 1787 | Pezudos | 1.562 |
-| 1788 | eating rocks | 1.558 |
-| 1789 | bwa | 1.556 |
-| 1790 | Sekiz | 1.550 |
-| 1791 | -Lookz- | 1.550 |
-| 1792 | Klad | 1.548 |
-| 1793 | gilherme boulos | 1.542 |
-| 1794 | [Romanos] | 1.539 |
-| 1795 | pizdunzaebal | 1.538 |
-| 1796 | Dafonz | 1.536 |
-| 1797 | Twilight | 1.536 |
-| 1798 | lizzzil | 1.536 |
-| 1799 | Dream Journey | 1.536 |
-| 1800 | JORMU9GAND | 1.536 |
-| 1801 | abbye | 1.532 |
-| 1802 | Chilluno | 1.530 |
-| 1803 | cosiek | 1.527 |
-| 1804 | welt | 1.526 |
-| 1805 | Reimu- | 1.520 |
-| 1806 | ZenithFlare | 1.515 |
-| 1807 | YuugureUmi | 1.514 |
-| 1808 | sk0 | 1.502 |
-| 1809 | PreDexine | 1.502 |
-| 1810 | ElectabuzzZ | 1.502 |
-| 1811 | Shircals | 1.501 |
-| 1812 | swake | 1.501 |
-| 1813 | VowsTheFool | 1.500 |
-| 1814 | MilkyBio | 1.498 |
-| 1815 | macabea | 1.498 |
-| 1816 | NoWifi | 1.496 |
-| 1817 | Foxy | 1.496 |
-| 1818 | Barometz | 1.494 |
-| 1819 | parlophone | 1.493 |
-| 1820 | Intex | 1.489 |
-| 1821 | tamespy | 1.486 |
-| 1822 | Chi ki | 1.486 |
-| 1823 | Ma Yuyu | 1.483 |
-| 1824 | YuiYui | 1.477 |
-| 1825 | xewth | 1.476 |
-| 1826 | Riquiria | 1.476 |
-| 1827 | Spev | 1.473 |
-| 1828 | Disposable | 1.464 |
-| 1829 | fuyukiS | 1.463 |
-| 1830 | Jageko | 1.460 |
-| 1831 | Jayyhk | 1.458 |
-| 1832 | Saku- | 1.458 |
-| 1833 | est | 1.456 |
-| 1834 | BocchiTheBrokie | 1.456 |
-| 1835 | -Yoshika | 1.453 |
-| 1836 | Fastestmaster | 1.452 |
-| 1837 | Ahshi | 1.451 |
-| 1838 | ErwinCarbone | 1.451 |
-| 1839 | Ninyaya | 1.451 |
-| 1840 | RYPSON | 1.449 |
-| 1841 | Ariu | 1.447 |
-| 1842 | dyfivhdjvsibso | 1.445 |
-| 1843 | Chubery | 1.443 |
-| 1844 | Rekaru | 1.443 |
-| 1845 | Koba | 1.443 |
-| 1846 | umineko | 1.443 |
-| 1847 | Mathyu | 1.443 |
-| 1848 | DH02 | 1.443 |
-| 1849 | Mooha | 1.443 |
-| 1850 | Sprigatito | 1.443 |
-| 1851 | KotobukiTsumugi | 1.443 |
-| 1852 | Ends | 1.443 |
-| 1853 | opensand | 1.443 |
-| 1854 | evill | 1.443 |
-| 1855 | Sharpsight | 1.443 |
-| 1856 | EZDT | 1.442 |
-| 1857 | kallax | 1.440 |
-| 1858 | Restroom | 1.439 |
-| 1859 | AngelPoon | 1.434 |
-| 1860 | huue | 1.432 |
-| 1861 | xQwake | 1.427 |
-| 1862 | MaZe Quania | 1.427 |
-| 1863 | Smolcats Freak | 1.427 |
-| 1864 | Uzer | 1.427 |
-| 1865 | New York | 1.426 |
-| 1866 | yurimazing | 1.426 |
-| 1867 | Karhu | 1.418 |
-| 1868 | Terrible | 1.418 |
-| 1869 | Regrettable | 1.418 |
-| 1870 | Reinaru | 1.418 |
-| 1871 | Yuhuyo | 1.409 |
-| 1872 | dlwlrma- | 1.407 |
-| 1873 | fleuphy | 1.407 |
-| 1874 | Zenith | 1.403 |
-| 1875 | Tikef | 1.402 |
-| 1876 | Anya Maki | 1.401 |
-| 1877 | Sancho | 1.401 |
-| 1878 | mahloola | 1.401 |
-| 1879 | TachibanaHikari | 1.401 |
-| 1880 | Preodolevatel | 1.401 |
-| 1881 | Evgesh_ochka | 1.401 |
-| 1882 | Worsl | 1.398 |
-| 1883 | Geag | 1.397 |
-| 1884 | Toileri | 1.395 |
-| 1885 | Alarielle | 1.395 |
-| 1886 | tsuniko | 1.395 |
-| 1887 | WhiteAfrican | 1.395 |
-| 1888 | Valorant | 1.393 |
-| 1889 | xPikachu | 1.388 |
-| 1890 | cosmospice | 1.387 |
-| 1891 | SoulThief Void | 1.387 |
-| 1892 | corvus- | 1.387 |
-| 1893 | HanayoHiyori | 1.387 |
-| 1894 | hawnig | 1.386 |
-| 1895 | araran | 1.386 |
-| 1896 | walalalalalala | 1.385 |
-| 1897 | Luck3r | 1.385 |
-| 1898 | 4everCursed | 1.385 |
-| 1899 | Duklet | 1.376 |
-| 1900 | permamaslo | 1.376 |
-| 1901 | masik55 | 1.376 |
-| 1902 | skylily | 1.376 |
-| 1903 | lindo2 | 1.376 |
-| 1904 | rigellroy | 1.376 |
-| 1905 | Sadolution | 1.376 |
-| 1906 | n4gi | 1.376 |
-| 1907 | dnomyar | 1.376 |
-| 1908 | MumeiLover | 1.371 |
-| 1909 | John ethken | 1.371 |
-| 1910 | Yaksen | 1.368 |
-| 1911 | puqrin | 1.366 |
-| 1912 | jstyn | 1.366 |
-| 1913 | vlad0808 | 1.364 |
-| 1914 | ayenull | 1.362 |
-| 1915 | AXDVGN | 1.360 |
-| 1916 | veryasian | 1.360 |
-| 1917 | gasanww | 1.357 |
-| 1918 | big boob | 1.350 |
-| 1919 | Chiakemi | 1.350 |
-| 1920 | mega boob | 1.350 |
-| 1921 | KpopRaph | 1.350 |
-| 1922 | chiv | 1.350 |
-| 1923 | 970 | 1.350 |
-| 1924 | zerkala | 1.350 |
-| 1925 | Haena- | 1.350 |
-| 1926 | Hylebus | 1.350 |
-| 1927 | mint breeze | 1.349 |
-| 1928 | Zinkon | 1.345 |
-| 1929 | Saud | 1.344 |
-| 1930 | DouGGlas | 1.344 |
-| 1931 | Farilane | 1.344 |
-| 1932 | -Yukii | 1.342 |
-| 1933 | Lynua | 1.342 |
-| 1934 | biricaseb | 1.342 |
-| 1935 | Amarillo | 1.342 |
-| 1936 | Tazkiz | 1.342 |
-| 1937 | oregue | 1.342 |
-| 1938 | NeNe_GoShyuJiN | 1.342 |
-| 1939 | blackpoint675 | 1.340 |
-| 1940 | COOKIEZECKY | 1.336 |
-| 1941 | HoshimiyaIchigo | 1.336 |
-| 1942 | Kuromiau | 1.336 |
-| 1943 | Zarkyi | 1.336 |
-| 1944 | Serra | 1.331 |
-| 1945 | SkyNOXed | 1.329 |
-| 1946 | Relixto | 1.328 |
-| 1947 | wtfitshard | 1.324 |
-| 1948 | Jupiterium | 1.321 |
-| 1949 | xidorn | 1.320 |
-| 1950 | Niven | 1.320 |
-| 1951 | papika | 1.320 |
-| 1952 | RyuuBei | 1.320 |
-| 1953 | z980838928 | 1.319 |
-| 1954 | cs6point5 | 1.319 |
-| 1955 | Kayxo_ | 1.317 |
-| 1956 | SomeMelGuy | 1.311 |
-| 1957 | tofuman11 | 1.311 |
-| 1958 | Insible | 1.311 |
-| 1959 | PaladinofIceTea | 1.311 |
-| 1960 | darkyn | 1.309 |
-| 1961 | Kix | 1.305 |
-| 1962 | mrbeastfortnite | 1.302 |
-| 1963 | Limu | 1.302 |
-| 1964 | NoikkaX | 1.294 |
-| 1965 | FUNKYKONG | 1.294 |
-| 1966 | Yunsmi | 1.294 |
-| 1967 | averybadnoob | 1.294 |
-| 1968 | Netsuzou | 1.294 |
-| 1969 | ChillierPear | 1.294 |
-| 1970 | Nature angel | 1.294 |
-| 1971 | Bertel | 1.294 |
-| 1972 | [Cheng-Yu] | 1.294 |
-| 1973 | Inflictives | 1.294 |
-| 1974 | UnwaryTuba77 | 1.273 |
-| 1975 | hjkjhsghgjknkk | 1.273 |
-| 1976 | stellasu | 1.273 |
-| 1977 | Seija Kijin | 1.273 |
-| 1978 | Albanian Man | 1.273 |
-| 1979 | sho | 1.266 |
-| 1980 | -Shiro | 1.266 |
-| 1981 | Lollipo0p443 | 1.266 |
-| 1982 | Z34ch | 1.266 |
-| 1983 | Outra | 1.266 |
-| 1984 | Patto | 1.266 |
-| 1985 | FlojoCosmico | 1.266 |
-| 1986 | Shade-ette | 1.266 |
-| 1987 | uZuArIo | 1.266 |
-| 1988 | hshs | 1.265 |
-| 1989 | pretty kitten | 1.265 |
-| 1990 | cookiekiller100 | 1.265 |
-| 1991 | kontener | 1.265 |
-| 1992 | onkar | 1.265 |
-| 1993 | skj | 1.265 |
-| 1994 | tung | 1.260 |
-| 1995 | - Flandre - | 1.259 |
-| 1996 | Lyne | 1.257 |
-| 1997 | Zeri0um | 1.257 |
-| 1998 | teashoe | 1.253 |
-| 1999 | Leria | 1.248 |
-| 2000 | [KOR]Kosaki | 1.245 |
-| 2001 | deit | 1.245 |
-| 2002 | BadussyHD | 1.244 |
-| 2003 | Maury531 | 1.244 |
-| 2004 | B1rch | 1.244 |
-| 2005 | EliteRain | 1.244 |
-| 2006 | Phoimos | 1.243 |
-| 2007 | Trepsed | 1.242 |
-| 2008 | omoide | 1.236 |
-| 2009 | Mami | 1.236 |
-| 2010 | [ScarletFang] | 1.236 |
-| 2011 | 999kalel999 | 1.235 |
-| 2012 | sephy | 1.229 |
-| 2013 | terrax | 1.229 |
-| 2014 | JUZO | 1.229 |
-| 2015 | ustkost | 1.229 |
-| 2016 | Timba | 1.229 |
-| 2017 | Jamo | 1.228 |
-| 2018 | Unibrick | 1.221 |
-| 2019 | leina | 1.221 |
-| 2020 | Senetix | 1.221 |
-| 2021 | aspect9 | 1.221 |
-| 2022 | hlanden | 1.221 |
-| 2023 | boleks | 1.214 |
-| 2024 | -Shizuru | 1.214 |
-| 2025 | junamat | 1.214 |
-| 2026 | LouisD | 1.210 |
-| 2027 | DonnieGG | 1.207 |
-| 2028 | rawer21 | 1.207 |
-| 2029 | Sigewinne | 1.207 |
-| 2030 | MoonCubedSr | 1.207 |
-| 2031 | Stythiii | 1.206 |
-| 2032 | RickN300 | 1.206 |
-| 2033 | -nekodeath | 1.206 |
-| 2034 | HyperPigeon | 1.206 |
-| 2035 | Mangcha | 1.206 |
-| 2036 | rhyy | 1.206 |
-| 2037 | Cute Chicken | 1.206 |
-| 2038 | CH0 | 1.206 |
-| 2039 | -Hatsune Miku | 1.206 |
-| 2040 | aetrno | 1.206 |
-| 2041 | bogdanski | 1.201 |
-| 2042 | Just2Gud | 1.200 |
-| 2043 | rptl | 1.199 |
-| 2044 | vita | 1.199 |
-| 2045 | Hiten | 1.199 |
-| 2046 | lolol234 | 1.199 |
-| 2047 | JokThree | 1.199 |
-| 2048 | Colby | 1.199 |
-| 2049 | Xyke | 1.199 |
-| 2050 | Z4RU | 1.199 |
-| 2051 | Bidderit | 1.199 |
-| 2052 | Musket | 1.199 |
-| 2053 | 18870 | 1.195 |
-| 2054 | Simabuco | 1.195 |
-| 2055 | pancakes | 1.195 |
-| 2056 | Bl00kY | 1.195 |
-| 2057 | IsThatDecay | 1.192 |
-| 2058 | Lecky | 1.192 |
-| 2059 | c4w | 1.188 |
-| 2060 | Mithra Tercera | 1.188 |
-| 2061 | JerryJumbo | 1.188 |
-| 2062 | xLePhantom | 1.188 |
-| 2063 | Horsey66 | 1.188 |
-| 2064 | bemp | 1.188 |
-| 2065 | MietteDePain_ | 1.186 |
-| 2066 | twennity | 1.186 |
-| 2067 | -Spec | 1.186 |
-| 2068 | CakeDogge | 1.185 |
-| 2069 | BruhMoment | 1.184 |
-| 2070 | Chamqp | 1.179 |
-| 2071 | JohanID | 1.178 |
-| 2072 | SourOsu | 1.177 |
-| 2073 | mukaitou | 1.174 |
-| 2074 | Aeji | 1.174 |
-| 2075 | Vyxico | 1.174 |
-| 2076 | Shyloo | 1.174 |
-| 2077 | Uruha Russia | 1.174 |
-| 2078 | PIANOAPOLOGIST6 | 1.170 |
-| 2079 | nikzz | 1.170 |
-| 2080 | Tsumetai Tenshi | 1.170 |
-| 2081 | _vmp_ | 1.170 |
-| 2082 | BarkingMadDog | 1.168 |
-| 2083 | Pieris | 1.161 |
-| 2084 | epicercaner | 1.161 |
-| 2085 | ShiroNai | 1.156 |
-| 2086 | Ritzeh | 1.156 |
-| 2087 | Start | 1.156 |
-| 2088 | CancerPatient | 1.156 |
-| 2089 | -SenJou | 1.154 |
-| 2090 | Alu | 1.154 |
-| 2091 | Shimoe Koharu | 1.154 |
-| 2092 | Niphora | 1.149 |
-| 2093 | Warpscon | 1.149 |
-| 2094 | Austinsanity | 1.149 |
-| 2095 | hunneko | 1.149 |
-| 2096 | EncoreW | 1.149 |
-| 2097 | zelda101 | 1.149 |
-| 2098 | PhxR | 1.149 |
-| 2099 | Misono Mika- | 1.147 |
-| 2100 | meitynator | 1.147 |
-| 2101 | Exotica | 1.147 |
-| 2102 | Dada | 1.140 |
-| 2103 | Galedrifter | 1.140 |
-| 2104 | N i s u | 1.140 |
-| 2105 | 121Brian121 | 1.140 |
-| 2106 | peroro | 1.140 |
-| 2107 | Mashir0 | 1.138 |
-| 2108 | x Eddie X | 1.138 |
-| 2109 | 7ambda | 1.138 |
-| 2110 | Koppe | 1.138 |
-| 2111 | Goose King | 1.138 |
-| 2112 | LinOurS | 1.138 |
-| 2113 | RandoTM | 1.138 |
-| 2114 | Nepyutsu | 1.138 |
-| 2115 | biyeon | 1.138 |
-| 2116 | 4quah | 1.138 |
-| 2117 | 9ami | 1.135 |
-| 2118 | FakeToy | 1.135 |
-| 2119 | ranlore | 1.135 |
-| 2120 | gUn_d0N[i]o2007 | 1.135 |
-| 2121 | Vojo | 1.135 |
-| 2122 | cacalz | 1.135 |
-| 2123 | -Truth- | 1.135 |
-| 2124 | vayne168 | 1.135 |
-| 2125 | Yurachka | 1.135 |
-| 2126 | WujuBlade | 1.135 |
-| 2127 | 35870901 | 1.135 |
-| 2128 | konami | 1.135 |
-| 2129 | _Ange1 | 1.134 |
-| 2130 | Hinoy | 1.134 |
-| 2131 | Racers03 | 1.134 |
-| 2132 | electrostrike | 1.132 |
-| 2133 | Fiftyppee | 1.132 |
-| 2134 | LarptrollMC | 1.132 |
-| 2135 | FuLygon | 1.132 |
-| 2136 | Tsukimoon | 1.132 |
-| 2137 | Uru Feneshisu | 1.132 |
-| 2138 | Amince | 1.132 |
-| 2139 | Deadpool | 1.132 |
-| 2140 | Amur_ | 1.132 |
-| 2141 | zonef | 1.132 |
-| 2142 | jounge | 1.132 |
-| 2143 | Helveetica | 1.132 |
-| 2144 | Dainsleif | 1.129 |
-| 2145 | ICallHerMommy | 1.128 |
-| 2146 | __chokemaster__ | 1.128 |
-| 2147 | Braincell | 1.122 |
-| 2148 | rokshia | 1.122 |
-| 2149 | Pherese | 1.122 |
-| 2150 | Voizma | 1.122 |
-| 2151 | EZ Best Mod | 1.122 |
-| 2152 | Setnom | 1.120 |
-| 2153 | HiddenChicken | 1.120 |
-| 2154 | Abie | 1.120 |
-| 2155 | gullibi | 1.120 |
-| 2156 | GerMusic | 1.120 |
-| 2157 | lShion | 1.120 |
-| 2158 | Decheg_777 | 1.120 |
-| 2159 | Exumk | 1.120 |
-| 2160 | Kripton5675 | 1.120 |
-| 2161 | jorchan | 1.119 |
-| 2162 | Aymbaut | 1.119 |
-| 2163 | Blipblo | 1.119 |
-| 2164 | UltraKratochvil | 1.119 |
-| 2165 | nicas | 1.119 |
-| 2166 | DanteSovichh | 1.119 |
-| 2167 | Teppi | 1.118 |
-| 2168 | sleepy chris | 1.115 |
-| 2169 | SoraElohim | 1.115 |
-| 2170 | Touhou Project | 1.115 |
-| 2171 | ubah | 1.115 |
-| 2172 | Diiiooon | 1.115 |
-| 2173 | WEED CAT | 1.115 |
-| 2174 | Dizick | 1.113 |
-| 2175 | FeeDyy | 1.113 |
-| 2176 | Sobriquet | 1.113 |
-| 2177 | Jimarrah | 1.113 |
-| 2178 | samuuurott | 1.113 |
-| 2179 | Dakser | 1.113 |
-| 2180 | Mozzarella | 1.113 |
-| 2181 | Mariano | 1.113 |
-| 2182 | reflection | 1.108 |
-| 2183 | bloo | 1.108 |
-| 2184 | Bochi the osu | 1.107 |
-| 2185 | lazypear | 1.107 |
-| 2186 | Rezylria | 1.107 |
-| 2187 | BadGames | 1.107 |
-| 2188 | Yinchiko | 1.107 |
-| 2189 | HD1 | 1.107 |
-| 2190 | Leo_beo | 1.107 |
-| 2191 | Weebs Suck | 1.105 |
-| 2192 | -kyaru | 1.101 |
-| 2193 | Poto | 1.101 |
-| 2194 | Areiax | 1.101 |
-| 2195 | oqwnM | 1.101 |
-| 2196 | Lunirs | 1.100 |
-| 2197 | Xim | 1.100 |
-| 2198 | Windshear | 1.100 |
-| 2199 | Snase | 1.100 |
-| 2200 | Tell | 1.100 |
-| 2201 | chileno | 1.100 |
-| 2202 | _demo | 1.100 |
-| 2203 | Tomasz Gimaggi | 1.100 |
-| 2204 | Zexylian | 1.100 |
-| 2205 | e376470d | 1.100 |
-| 2206 | johnson1201 | 1.099 |
-| 2207 | Chiful | 1.099 |
-| 2208 | Demyst1fy | 1.099 |
-| 2209 | Spandelier | 1.099 |
-| 2210 | Madcore | 1.099 |
-| 2211 | Enjouji | 1.099 |
-| 2212 | A_UserHere | 1.099 |
-| 2213 | kiyotoo | 1.099 |
-| 2214 | Absent Aim | 1.099 |
-| 2215 | Blacky_San | 1.099 |
-| 2216 | [ Reese ] | 1.099 |
-| 2217 | iiRuptoRii | 1.099 |
-| 2218 | ocraska | 1.099 |
-| 2219 | Latrio | 1.095 |
-| 2220 | Chitogod | 1.095 |
-| 2221 | whatever | 1.092 |
-| 2222 | rpg314 | 1.092 |
-| 2223 | chuunii- | 1.092 |
-| 2224 | Purest | 1.092 |
-| 2225 | ralixia | 1.092 |
-| 2226 | Stephen Curry | 1.092 |
-| 2227 | Ekirasy | 1.092 |
-| 2228 | BeatVortex | 1.092 |
-| 2229 | Gepsoni4 | 1.092 |
-| 2230 | Luvacc | 1.092 |
-| 2231 | MalevolentCloud | 1.088 |
-| 2232 | TamJai3Gor | 1.088 |
-| 2233 | seby | 1.088 |
-| 2234 | SomnusA | 1.088 |
-| 2235 | Jehn | 1.088 |
-| 2236 | MeNamJon | 1.088 |
-| 2237 | Keyend | 1.088 |
-| 2238 | Eat celery | 1.087 |
-| 2239 | KogumaX | 1.086 |
-| 2240 | Sagon | 1.086 |
-| 2241 | Aeril | 1.086 |
-| 2242 | spreadnuts | 1.086 |
-| 2243 | iamamb | 1.086 |
-| 2244 | Eowish | 1.086 |
-| 2245 | Nyeki | 1.086 |
-| 2246 | A Maker | 1.086 |
-| 2247 | Saya-Honmei | 1.083 |
-| 2248 | Rei-Kazeto | 1.081 |
-| 2249 | Dunklescrape | 1.081 |
-| 2250 | Dagoth Ur | 1.081 |
-| 2251 | Shannon | 1.081 |
-| 2252 | SourMongoose | 1.081 |
-| 2253 | wubbing alcohol | 1.080 |
-| 2254 | can13 | 1.080 |
-| 2255 | Nyanyaneruuu | 1.080 |
-| 2256 | filipsonsky123 | 1.080 |
-| 2257 | Digga_T | 1.075 |
-| 2258 | -NoahT- | 1.075 |
-| 2259 | Xelane | 1.074 |
-| 2260 | Neko07z | 1.074 |
-| 2261 | Seouless | 1.074 |
-| 2262 | -Archangel- | 1.074 |
-| 2263 | mellace | 1.074 |
-| 2264 | Dzyre | 1.074 |
-| 2265 | FarQ_ | 1.074 |
-| 2266 | Kitichu | 1.074 |
-| 2267 | Mudflap | 1.074 |
-| 2268 | 2rdiodul | 1.074 |
-| 2269 | 001thefish | 1.074 |
-| 2270 | MartinCan | 1.074 |
-| 2271 | WWWWWWWWWWWWW | 1.073 |
-| 2272 | simizzo | 1.073 |
-| 2273 | WHYHELLOTHERE69 | 1.067 |
-| 2274 | maez | 1.067 |
-| 2275 | Yazone | 1.067 |
-| 2276 | GreLyy_ | 1.067 |
-| 2277 | Levan | 1.067 |
-| 2278 | NR Destiny | 1.067 |
-| 2279 | xMikalox | 1.067 |
-| 2280 | Throryzen | 1.067 |
-| 2281 | kilermafia13 | 1.067 |
-| 2282 | RedKatt | 1.062 |
-| 2283 | Anroyz | 1.062 |
-| 2284 | Whyok | 1.062 |
-| 2285 | 12345abcdekar | 1.062 |
-| 2286 | Asobase | 1.062 |
-| 2287 | Saftohr | 1.055 |
-| 2288 | 123123eric | 1.055 |
-| 2289 | heroiskawaii | 1.054 |
-| 2290 | Mizerrr | 1.054 |
-| 2291 | Sanctus | 1.049 |
-| 2292 | GRR SNARL GROWL | 1.049 |
-| 2293 | Ch1korita | 1.049 |
-| 2294 | chikato | 1.049 |
-| 2295 | Atirta | 1.049 |
-| 2296 | Matalis | 1.049 |
-| 2297 | Fallen_HK | 1.049 |
-| 2298 | Senkundao | 1.043 |
-| 2299 | sus--cho | 1.043 |
-| 2300 | rimochiha | 1.043 |
-| 2301 | Anxel | 1.042 |
-| 2302 | binarie | 1.036 |
-| 2303 | NetoPlayz | 1.036 |
-| 2304 | Amuamn | 1.036 |
-| 2305 | Corn-Din | 1.036 |
-| 2306 | Riksupa | 1.036 |
-| 2307 | Rayeku | 1.036 |
-| 2308 | Kuroky | 1.036 |
-| 2309 | ciaIIo | 1.035 |
-| 2310 | Radiownd | 1.035 |
-| 2311 | JoanaBob | 1.035 |
-| 2312 | Romspeed | 1.035 |
-| 2313 | camaraderie | 1.030 |
-| 2314 | WingedMaiden | 1.030 |
-| 2315 | Zhabka123 | 1.030 |
-| 2316 | Niderk | 1.030 |
-| 2317 | Oulo | 1.029 |
-| 2318 | kumig | 1.029 |
-| 2319 | Willi | 1.029 |
-| 2320 | akezoodi | 1.029 |
-| 2321 | RegGerom | 1.029 |
-| 2322 | Sanch-KK | 1.029 |
-| 2323 | Fayar | 1.029 |
-| 2324 | fancy - you | 1.024 |
-| 2325 | Dustinati | 1.024 |
-| 2326 | SoStari | 1.024 |
-| 2327 | Rainres | 1.024 |
-| 2328 | burgerapoc | 1.024 |
-| 2329 | Cyrzai | 1.024 |
-| 2330 | fierypollollo | 1.024 |
-| 2331 | shisyamo | 1.024 |
-| 2332 | [ CoolCat ] | 1.023 |
-| 2333 | UTAU | 1.023 |
-| 2334 | noami_ | 1.023 |
-| 2335 | OhMahArusjaxk | 1.023 |
-| 2336 | SilentAmane | 1.023 |
-| 2337 | Arkeleon | 1.023 |
-| 2338 | Coron_o | 1.023 |
-| 2339 | ki chan | 1.023 |
-| 2340 | Pixelbee | 1.023 |
-| 2341 | black1207 | 1.023 |
-| 2342 | ftg | 1.023 |
-| 2343 | pany511 | 1.018 |
-| 2344 | Natsuki Kaguya | 1.018 |
-| 2345 | -Kinasho- | 1.018 |
-| 2346 | Nigel | 1.018 |
-| 2347 | lemonduck | 1.018 |
-| 2348 | SerenePrince | 1.018 |
-| 2349 | scuri | 1.018 |
-| 2350 | uone | 1.018 |
-| 2351 | Lyoxfeo | 1.018 |
-| 2352 | _Kaczek_ | 1.017 |
-| 2353 | Neta | 1.012 |
-| 2354 | Feyyy | 1.012 |
-| 2355 | inya | 1.012 |
-| 2356 | Potato9756 | 1.011 |
-| 2357 | krtixd | 1.011 |
-| 2358 | SReitsuki | 1.011 |
-| 2359 | BeckTheHam | 1.011 |
-| 2360 | HotItaliano | 1.011 |
-| 2361 | frederica | 1.011 |
-| 2362 | VoidLord0 | 1.006 |
-| 2363 | Flamu | 1.006 |
-| 2364 | chamandoo | 1.006 |
-| 2365 | Aniveon | 1.006 |
-| 2366 | F4ult | 1.006 |
-| 2367 | Divava | 1.003 |
-| 2368 | cfunkyy | 1.003 |
-| 2369 | jajajajp | 1.003 |
-| 2370 | K0Jl9H | 1.003 |
-| 2371 | Viena | 1.003 |
-| 2372 | AlexXerox | 0.999 |
-| 2373 | Soups | 0.999 |
-| 2374 | Humsterlol | 0.999 |
-| 2375 | Vampella | 0.993 |
-| 2376 | ikurasui21 | 0.993 |
-| 2377 | TasTyFanBoy | 0.993 |
-| 2378 | [ Tree ] | 0.993 |
-| 2379 | Kenny | 0.993 |
-| 2380 | konri | 0.993 |
-| 2381 | RedKing | 0.993 |
-| 2382 | Vettel | 0.993 |
-| 2383 | Nio- | 0.993 |
-| 2384 | NEOBLAZER23 | 0.993 |
-| 2385 | - Avocat - | 0.993 |
-| 2386 | -Aki Minoriko | 0.993 |
-| 2387 | Zanik | 0.992 |
-| 2388 | Menty | 0.992 |
-| 2389 | Ares Stark | 0.991 |
-| 2390 | Be68 | 0.987 |
-| 2391 | Afmun | 0.987 |
-| 2392 | n0 body | 0.987 |
-| 2393 | Neko-awa | 0.987 |
-| 2394 | 21Jeff21 | 0.987 |
-| 2395 | m31nth3c0rn3r | 0.987 |
-| 2396 | Furball | 0.987 |
-| 2397 | glorpshnorp | 0.987 |
-| 2398 | Suzumiya | 0.987 |
-| 2399 | Arkizith | 0.987 |
-| 2400 | TheRecu321 | 0.987 |
-| 2401 | Mashii52 | 0.987 |
-| 2402 | Niels | 0.987 |
-| 2403 | -[Sessata]- | 0.987 |
-| 2404 | chebupelo | 0.987 |
-| 2405 | ItsLights | 0.987 |
-| 2406 | qwr | 0.987 |
-| 2407 | Real Meower | 0.987 |
-| 2408 | Archeeey | 0.987 |
-| 2409 | BattleToaster | 0.987 |
-| 2410 | Jayzx53 | 0.987 |
-| 2411 | shrey | 0.987 |
-| 2412 | Zakataka | 0.987 |
-| 2413 | Es Kepok | 0.987 |
-| 2414 | tani | 0.987 |
-| 2415 | RABBIT1 | 0.986 |
-| 2416 | Jagester | 0.985 |
-| 2417 | Sqweeblord | 0.985 |
-| 2418 | teaminhtg | 0.981 |
-| 2419 | yeahboi | 0.981 |
-| 2420 | Kuroi Kenshi | 0.981 |
-| 2421 | l0rd_h3l1x | 0.981 |
-| 2422 | ackh9428 | 0.981 |
-| 2423 | 2Icy | 0.981 |
-| 2424 | -317 | 0.981 |
-| 2425 | Anphans | 0.981 |
-| 2426 | Werkit | 0.981 |
-| 2427 | noodly | 0.981 |
-| 2428 | Qushi | 0.981 |
-| 2429 | yoshibox | 0.981 |
-| 2430 | Dembundun | 0.981 |
-| 2431 | aprpafocks | 0.981 |
-| 2432 | YourSandwich | 0.981 |
-| 2433 | yellowy246 | 0.981 |
-| 2434 | Avrelian | 0.981 |
-| 2435 | Hide_ | 0.981 |
-| 2436 | Mr0Shad0w | 0.981 |
-| 2437 | Qualifiers | 0.980 |
-| 2438 | Inquisitives | 0.976 |
-| 2439 | Div | 0.976 |
-| 2440 | Yiul | 0.976 |
-| 2441 | -Croissant | 0.976 |
-| 2442 | UberFazz | 0.976 |
-| 2443 | cairosucks | 0.976 |
-| 2444 | Aeonextro | 0.976 |
-| 2445 | Dri3x | 0.976 |
-| 2446 | torasdf | 0.976 |
-| 2447 | idiot stick | 0.976 |
-| 2448 | i25db | 0.975 |
-| 2449 | NikoN1nja | 0.975 |
-| 2450 | Skylandia | 0.975 |
-| 2451 | ktgster | 0.970 |
-| 2452 | 19hun | 0.970 |
-| 2453 | weakyyyo | 0.969 |
-| 2454 | Ruchika | 0.969 |
-| 2455 | ShadowRin | 0.969 |
-| 2456 | moyamoyano_sa | 0.966 |
-| 2457 | lumana | 0.966 |
-| 2458 | MRrek | 0.966 |
-| 2459 | Zedrikk | 0.964 |
-| 2460 | Naan-E | 0.964 |
-| 2461 | XLGamer10 | 0.964 |
-| 2462 | d Felix P | 0.964 |
-| 2463 | Jsonsons | 0.964 |
-| 2464 | Rum1a | 0.964 |
-| 2465 | Leiv | 0.960 |
-| 2466 | [ Larssen ] | 0.960 |
-| 2467 | Area | 0.960 |
-| 2468 | Kraggi | 0.960 |
-| 2469 | Mumble | 0.960 |
-| 2470 | Lounari | 0.960 |
-| 2471 | Koksuh | 0.960 |
-| 2472 | val0108 | 0.960 |
-| 2473 | 12Lizak | 0.960 |
-| 2474 | aokana | 0.960 |
-| 2475 | 9iq | 0.960 |
-| 2476 | VRainbow | 0.958 |
-| 2477 | Resties | 0.958 |
-| 2478 | Stylus | 0.958 |
-| 2479 | Dercani | 0.956 |
-| 2480 | cahsun | 0.956 |
-| 2481 | rubidium - 87 | 0.956 |
-| 2482 | yuno134 | 0.952 |
-| 2483 | Linai | 0.952 |
-| 2484 | Futoracle | 0.952 |
-| 2485 | My Name Is R | 0.952 |
-| 2486 | ARandumbGuy | 0.952 |
-| 2487 | kitten8097 | 0.952 |
-| 2488 | KayoNar | 0.952 |
-| 2489 | Shinsekai yuri | 0.952 |
-| 2490 | Oblivionis | 0.952 |
-| 2491 | QQ More | 0.952 |
-| 2492 | DepxY | 0.952 |
-| 2493 | howtoplay | 0.950 |
-| 2494 | Josee is my luv | 0.946 |
-| 2495 | Aestas | 0.946 |
-| 2496 | 95x | 0.946 |
-| 2497 | Slava_ | 0.946 |
-| 2498 | FrozenTune | 0.946 |
-| 2499 | youchan | 0.946 |
-| 2500 | sirk3lkl1ker06 | 0.946 |
-| 2501 | alustromeria | 0.946 |
-| 2502 | Mentalina | 0.946 |
-| 2503 | UGLY FUDGE | 0.946 |
-| 2504 | ZcortezZ | 0.946 |
-| 2505 | -Cherry- | 0.946 |
-| 2506 | naru | 0.946 |
-| 2507 | Smilevie | 0.946 |
-| 2508 | pruKD | 0.940 |
-| 2509 | Soroic | 0.940 |
-| 2510 | Lehifebo1 | 0.940 |
-| 2511 | Ninng | 0.940 |
-| 2512 | noskaia | 0.940 |
-| 2513 | Naden | 0.940 |
-| 2514 | RainGetaway | 0.940 |
-| 2515 | Grzegorgz | 0.940 |
-| 2516 | The Laygo Movie | 0.940 |
-| 2517 | Lazer | 0.938 |
-| 2518 | Yura Rin | 0.938 |
-| 2519 | Jancio | 0.935 |
-| 2520 | zmecha | 0.935 |
-| 2521 | Reedan12 | 0.935 |
-| 2522 | Plexo | 0.935 |
-| 2523 | -Alchemist- | 0.935 |
-| 2524 | Hollow Saga | 0.935 |
-| 2525 | Krakenlord | 0.935 |
-| 2526 | wuhyun | 0.935 |
-| 2527 | G30METRYYY | 0.935 |
-| 2528 | 130h | 0.935 |
-| 2529 | bahandilover667 | 0.935 |
-| 2530 | Sniperhappy | 0.935 |
-| 2531 | squarerot | 0.935 |
-| 2532 | TRS_JUNC | 0.935 |
-| 2533 | renbers_ | 0.935 |
-| 2534 | Slay | 0.935 |
-| 2535 | [SHK]SendanLove | 0.935 |
-| 2536 | Nye Halation | 0.935 |
-| 2537 | Xilent | 0.935 |
-| 2538 | ---- | 0.935 |
-| 2539 | Skubi | 0.935 |
-| 2540 | Jett | 0.935 |
-| 2541 | AndrewRK | 0.935 |
-| 2542 | RRR | 0.932 |
-| 2543 | Kohyo | 0.930 |
-| 2544 | Rasukiii | 0.930 |
-| 2545 | MieszkoW | 0.930 |
-| 2546 | ReQu1337 | 0.930 |
-| 2547 | Davidozzo | 0.930 |
-| 2548 | Huskiboi7 | 0.930 |
-| 2549 | Kyaringan | 0.930 |
-| 2550 | SanyaVsunya | 0.930 |
-| 2551 | Piromuti | 0.930 |
-| 2552 | Grin | 0.930 |
-| 2553 | hsk_z | 0.930 |
-| 2554 | mrow | 0.930 |
-| 2555 | AgentKree | 0.930 |
-| 2556 | X_Danilka_X | 0.930 |
-| 2557 | nayshi | 0.930 |
-| 2558 | Deramok | 0.929 |
-| 2559 | Cerelydra | 0.929 |
-| 2560 | Heise | 0.929 |
-| 2561 | Azeylum | 0.929 |
-| 2562 | Mestre | 0.929 |
-| 2563 | THE BEST HOBO | 0.929 |
-| 2564 | MokkoriRyo | 0.929 |
-| 2565 | Imuwashi | 0.929 |
-| 2566 | Quartal | 0.929 |
-| 2567 | sixp | 0.929 |
-| 2568 | Murakoi | 0.929 |
-| 2569 | SKY9487 | 0.924 |
-| 2570 | _kola | 0.924 |
-| 2571 | Sn34Ky_ | 0.924 |
-| 2572 | Yumbtah | 0.923 |
-| 2573 | Boggles | 0.923 |
-| 2574 | MangoWasTaken | 0.923 |
-| 2575 | Toy | 0.923 |
-| 2576 | Izuna-tan | 0.923 |
-| 2577 | Electovoid | 0.923 |
-| 2578 | Vararaup | 0.923 |
-| 2579 | melancholia | 0.923 |
-| 2580 | Street | 0.923 |
-| 2581 | gato hongo | 0.923 |
-| 2582 | Lothjon | 0.923 |
-| 2583 | OsuMaster1290 | 0.923 |
-| 2584 | Rekoe | 0.920 |
-| 2585 | ptisane | 0.920 |
-| 2586 | Lavalal | 0.920 |
-| 2587 | Yelocp | 0.920 |
-| 2588 | gororo_o | 0.918 |
-| 2589 | -Soni- | 0.918 |
-| 2590 | Slight | 0.918 |
-| 2591 | Cytusine | 0.918 |
-| 2592 | Ruhe07_ | 0.918 |
-| 2593 | Schoki | 0.918 |
-| 2594 | jellium | 0.918 |
-| 2595 | La Valse | 0.914 |
-| 2596 | Sheba | 0.914 |
-| 2597 | daw9801 | 0.912 |
-| 2598 | HiroM | 0.912 |
-| 2599 | GanyUwU | 0.912 |
-| 2600 | Whydog_ | 0.912 |
-| 2601 | Electropapa | 0.912 |
-| 2602 | bnu | 0.912 |
-| 2603 | Elscar | 0.907 |
-| 2604 | Terces | 0.907 |
-| 2605 | DAGESTHANOS | 0.907 |
-| 2606 | GO5301 | 0.907 |
-| 2607 | BTG4 | 0.907 |
-| 2608 | Lucas1 | 0.907 |
-| 2609 | Zogria | 0.906 |
-| 2610 | nabongski | 0.906 |
-| 2611 | Shinei | 0.906 |
-| 2612 | Luuon | 0.906 |
-| 2613 | shige is weeb | 0.906 |
-| 2614 | Blue-Fox | 0.901 |
-| 2615 | flyingbeagle | 0.901 |
-| 2616 | Lazygantengz | 0.901 |
-| 2617 | Slizzer | 0.901 |
-| 2618 | Phledgematic | 0.901 |
-| 2619 | Alue | 0.901 |
-| 2620 | Vall | 0.901 |
-| 2621 | Syga | 0.901 |
-| 2622 | Frogsi | 0.901 |
-| 2623 | LaZyAzN | 0.901 |
-| 2624 | Misagi | 0.901 |
-| 2625 | nelli | 0.896 |
-| 2626 | KurayamiShiro | 0.896 |
-| 2627 | Netirok | 0.896 |
-| 2628 | Hoaq | 0.896 |
-| 2629 | Bomas | 0.896 |
-| 2630 | MindClear | 0.896 |
-| 2631 | systemaciel | 0.896 |
-| 2632 | FascinatingBruh | 0.896 |
-| 2633 | Voreios | 0.896 |
-| 2634 | Gloxiinia | 0.896 |
-| 2635 | Pizadeb | 0.896 |
-| 2636 | Weslock | 0.896 |
-| 2637 | Teriyaki_old_1 | 0.895 |
-| 2638 | mosvannen | 0.895 |
-| 2639 | MiraiMoe | 0.895 |
-| 2640 | Snowio | 0.895 |
-| 2641 | gtfo | 0.890 |
-| 2642 | Mekaru | 0.890 |
-| 2643 | yumenoshima | 0.890 |
-| 2644 | Shrocket | 0.890 |
-| 2645 | Ellusit | 0.890 |
-| 2646 | Frinode | 0.890 |
-| 2647 | Letor | 0.890 |
-| 2648 | AAA | 0.890 |
-| 2649 | Uncookie | 0.890 |
-| 2650 | smashcae | 0.890 |
-| 2651 | K22 | 0.886 |
-| 2652 | Dumb_Rat | 0.886 |
-| 2653 | meeb | 0.886 |
-| 2654 | Zappynater | 0.886 |
-| 2655 | eve enthusiast | 0.886 |
-| 2656 | Ariazi | 0.880 |
-| 2657 | Hunxin | 0.880 |
-| 2658 | MyAngelMiku | 0.880 |
-| 2659 | Ahrilngmalakas | 0.880 |
-| 2660 | BAKA_bread | 0.874 |
-| 2661 | [Amachi Niya] | 0.874 |
-| 2662 | SadnessTrain | 0.874 |
-| 2663 | riku | 0.874 |
-| 2664 | Tuttelli | 0.874 |
-| 2665 | K1LL3R_10 | 0.874 |
-| 2666 | Garalulu | 0.874 |
-| 2667 | PapaYannY | 0.874 |
-| 2668 | brookee | 0.874 |
-| 2669 | Radusek | 0.874 |
-| 2670 | MasterMattLigit | 0.874 |
-| 2671 | zadiak | 0.874 |
-| 2672 | zSmoxKe | 0.874 |
-| 2673 | faki | 0.874 |
-| 2674 | Kueelizzz | 0.874 |
-| 2675 | BlackTriangle | 0.874 |
-| 2676 | Castvinger | 0.874 |
-| 2677 | milr_ | 0.873 |
-| 2678 | Dorontabi | 0.873 |
-| 2679 | Lancien | 0.872 |
-| 2680 | Qetto | 0.872 |
-| 2681 | dark on osu | 0.872 |
-| 2682 | H i S a G i | 0.869 |
-| 2683 | AitorAmu | 0.869 |
-| 2684 | popera | 0.869 |
-| 2685 | Fayn | 0.869 |
-| 2686 | shortpotato | 0.869 |
-| 2687 | Pither | 0.869 |
-| 2688 | Thumaax | 0.869 |
-| 2689 | jkoro | 0.869 |
-| 2690 | Mister Lore | 0.869 |
-| 2691 | Kevin Roy | 0.869 |
-| 2692 | okei | 0.869 |
-| 2693 | Bariton | 0.869 |
-| 2694 | RodrihBruh | 0.869 |
-| 2695 | Holic | 0.869 |
-| 2696 | Raydric | 0.869 |
-| 2697 | Emilek | 0.869 |
-| 2698 | Suwami | 0.869 |
-| 2699 | xavierr | 0.869 |
-| 2700 | Loslite | 0.868 |
-| 2701 | G4rdevoir | 0.863 |
-| 2702 | DaCh1 | 0.863 |
-| 2703 | kafaN | 0.861 |
-| 2704 | [ AeonLust ] | 0.861 |
-| 2705 | benjacala | 0.861 |
-| 2706 | Avenging_Goose | 0.861 |
-| 2707 | r0ck | 0.861 |
-| 2708 | xaxreid | 0.861 |
-| 2709 | Asion | 0.861 |
-| 2710 | 4mpy | 0.861 |
-| 2711 | gilmat | 0.861 |
-| 2712 | mrekk114514 | 0.861 |
-| 2713 | Juhmall | 0.861 |
-| 2714 | Lexion | 0.861 |
-| 2715 | Eldera | 0.861 |
-| 2716 | -Electro- | 0.861 |
-| 2717 | [ Mystic ] | 0.861 |
-| 2718 | gerom | 0.861 |
-| 2719 | sut_son | 0.861 |
-| 2720 | Big Z | 0.861 |
-| 2721 | Jeans | 0.861 |
-| 2722 | Aver | 0.861 |
-| 2723 | Djulus | 0.861 |
-| 2724 | Elena- | 0.858 |
-| 2725 | Audiosurfer | 0.858 |
-| 2726 | nutel | 0.858 |
-| 2727 | Poof | 0.857 |
-| 2728 | MarkoXDDD | 0.856 |
-| 2729 | tales | 0.856 |
-| 2730 | Fly777 | 0.856 |
-| 2731 | Spotcicle | 0.856 |
-| 2732 | silverfishy | 0.856 |
-| 2733 | Dufi | 0.856 |
-| 2734 | frame lag | 0.852 |
-| 2735 | Rustyy | 0.850 |
-| 2736 | CeilingWaffle | 0.850 |
-| 2737 | Zigzy | 0.850 |
-| 2738 | akin123 | 0.850 |
-| 2739 | a hotdog | 0.847 |
-| 2740 | Might | 0.847 |
-| 2741 | Urara | 0.847 |
-| 2742 | yutro | 0.847 |
-| 2743 | Kiniro no Chou | 0.847 |
-| 2744 | Azasapag | 0.847 |
-| 2745 | Little Sister | 0.847 |
-| 2746 | Rinca | 0.847 |
-| 2747 | tim4124124 | 0.847 |
-| 2748 | neizawa | 0.847 |
-| 2749 | psychoku | 0.847 |
-| 2750 | Kanade Yoisaki | 0.847 |
-| 2751 | a bat | 0.847 |
-| 2752 | VVLX | 0.847 |
-| 2753 | Kuro Fuyusaki | 0.847 |
-| 2754 | OnniS6 | 0.847 |
-| 2755 | paradaisu | 0.842 |
-| 2756 | klappy1 | 0.839 |
-| 2757 | DzashikiVarashi | 0.839 |
-| 2758 | PineFugger | 0.839 |
-| 2759 | claux | 0.839 |
-| 2760 | Jiuchu | 0.837 |
-| 2761 | BlankTap | 0.837 |
-| 2762 | Ruvava | 0.837 |
-| 2763 | FengShen | 0.836 |
-| 2764 | GDcheerios | 0.836 |
-| 2765 | pottomotto22 | 0.836 |
-| 2766 | Snowpoint | 0.836 |
-| 2767 | BurgerKing | 0.836 |
-| 2768 | L1mefps | 0.836 |
-| 2769 | shellyts | 0.836 |
-| 2770 | soupyhya | 0.836 |
-| 2771 | auhueu | 0.836 |
-| 2772 | Railgun_ | 0.832 |
-| 2773 | Senpai4316 | 0.832 |
-| 2774 | Legendre | 0.832 |
-| 2775 | kim see | 0.832 |
-| 2776 | chocolate bars | 0.832 |
-| 2777 | koutya_ | 0.832 |
-| 2778 | Black Lynx | 0.832 |
-| 2779 | Osuriley | 0.832 |
-| 2780 | Orn_nyi | 0.832 |
-| 2781 | Watr | 0.831 |
-| 2782 | lolboatz | 0.831 |
-| 2783 | Kotonashi | 0.831 |
-| 2784 | Memesical | 0.831 |
-| 2785 | Fortuner | 0.831 |
-| 2786 | SynchroHD | 0.831 |
-| 2787 | nomod enjoyer | 0.831 |
-| 2788 | Laron | 0.828 |
-| 2789 | Spirito | 0.828 |
-| 2790 | Aus | 0.828 |
-| 2791 | aeros | 0.828 |
-| 2792 | Cityyy | 0.828 |
-| 2793 | tRas0na | 0.828 |
-| 2794 | Ndrea | 0.828 |
-| 2795 | DecayedNMN | 0.828 |
-| 2796 | PoMAH nuBoBAPoB | 0.828 |
-| 2797 | justicedude | 0.828 |
-| 2798 | - Warzone - | 0.828 |
-| 2799 | -BruTus | 0.828 |
-| 2800 | Sploid | 0.828 |
-| 2801 | Hydregon | 0.828 |
-| 2802 | maxhifi | 0.828 |
-| 2803 | [ K C E ] | 0.828 |
-| 2804 | Guyan | 0.828 |
-| 2805 | Mason-_- | 0.828 |
-| 2806 | Luminiscental | 0.827 |
-| 2807 | awawa | 0.827 |
-| 2808 | web | 0.827 |
-| 2809 | -Washed up- | 0.827 |
-| 2810 | haita | 0.827 |
-| 2811 | SaIad | 0.827 |
-| 2812 | fartMONSTER5000 | 0.827 |
-| 2813 | _Violence | 0.823 |
-| 2814 | Linears | 0.823 |
-| 2815 | Benzi_LZK | 0.823 |
-| 2816 | -Burn- | 0.823 |
-| 2817 | Heil__ | 0.822 |
-| 2818 | Chaoslitz | 0.822 |
-| 2819 | rewmiqa | 0.822 |
-| 2820 | bubbagumperson | 0.822 |
-| 2821 | IZaquize | 0.822 |
-| 2822 | TheyTookAshe | 0.822 |
-| 2823 | ishtar | 0.822 |
-| 2824 | Blucanillo | 0.822 |
-| 2825 | Okayu | 0.822 |
-| 2826 | 7ony | 0.822 |
-| 2827 | AcuracySeba | 0.822 |
-| 2828 | Fe4528 | 0.822 |
-| 2829 | 0v0 | 0.822 |
-| 2830 | NameAcht | 0.820 |
-| 2831 | Shiina Noriko | 0.820 |
-| 2832 | Vertarix | 0.820 |
-| 2833 | MiyazonoKuma | 0.820 |
-| 2834 | youre beautiful | 0.820 |
-| 2835 | SiYes | 0.820 |
-| 2836 | -raizen- | 0.820 |
-| 2837 | RMEfan | 0.820 |
-| 2838 | soileH | 0.820 |
-| 2839 | Marco Poio | 0.820 |
-| 2840 | juan736 | 0.820 |
-| 2841 | Aayn | 0.820 |
-| 2842 | Rozemyne | 0.817 |
-| 2843 | 9mahiru | 0.817 |
-| 2844 | lefrutit228 | 0.817 |
-| 2845 | OnlyJacob | 0.817 |
-| 2846 | Kathalshame | 0.817 |
-| 2847 | [ G h o s t ] | 0.817 |
-| 2848 | Vampirina | 0.816 |
-| 2849 | 0000 | 0.816 |
-| 2850 | alsper05 | 0.815 |
-| 2851 | iMinimal | 0.812 |
-| 2852 | Dracu876 | 0.812 |
-| 2853 | aevin | 0.812 |
-| 2854 | Chal | 0.812 |
-| 2855 | [MG]Lunar | 0.812 |
-| 2856 | CrystalNugget | 0.812 |
-| 2857 | Nodal | 0.812 |
-| 2858 | vuinx | 0.812 |
-| 2859 | -Wyren- | 0.811 |
-| 2860 | ImTrashYT | 0.811 |
-| 2861 | DracowKusen | 0.811 |
-| 2862 | Kanoob | 0.811 |
-| 2863 | Potatorz | 0.811 |
-| 2864 | kejk1337 | 0.811 |
-| 2865 | cc12 | 0.811 |
-| 2866 | [Axvyn] | 0.811 |
-| 2867 | blue heeler | 0.811 |
-| 2868 | gamonir | 0.811 |
-| 2869 | wavezz | 0.810 |
-| 2870 | DaHuJka | 0.810 |
-| 2871 | Zoopasaurus | 0.810 |
-| 2872 | Piggey | 0.807 |
-| 2873 | NNAisle | 0.807 |
-| 2874 | Alumetri | 0.807 |
-| 2875 | arth | 0.807 |
-| 2876 | Sadotaku | 0.807 |
-| 2877 | MrBooM | 0.807 |
-| 2878 | TutriS | 0.807 |
-| 2879 | Gala | 0.807 |
-| 2880 | R3taliati0n | 0.807 |
-| 2881 | -Sizzle- | 0.807 |
-| 2882 | Zavarka | 0.807 |
-| 2883 | [MG]-Jugo- | 0.807 |
-| 2884 | Hunteriwi | 0.807 |
-| 2885 | Stressed | 0.807 |
-| 2886 | flag | 0.807 |
-| 2887 | Rail | 0.807 |
-| 2888 | rizu | 0.806 |
-| 2889 | NguyenBaoNam | 0.806 |
-| 2890 | Elecnavy | 0.806 |
-| 2891 | -Crisp | 0.806 |
-| 2892 | Mijii | 0.805 |
-| 2893 | H2Key | 0.805 |
-| 2894 | shavit | 0.805 |
-| 2895 | Aquatf | 0.801 |
-| 2896 | Ahmnesia | 0.800 |
-| 2897 | player_69 | 0.800 |
-| 2898 | cancer patient | 0.800 |
-| 2899 | KaPPaStorm | 0.800 |
-| 2900 | ouffrobi | 0.799 |
-| 2901 | Vordi | 0.799 |
-| 2902 | povar | 0.799 |
-| 2903 | YeLing | 0.796 |
-| 2904 | Zigzagoon | 0.791 |
-| 2905 | [Soju_Desu] | 0.791 |
-| 2906 | Jaxfera | 0.791 |
-| 2907 | ArKeda | 0.791 |
-| 2908 | Malolat | 0.791 |
-| 2909 | Fenrir | 0.791 |
-| 2910 | PAJWOJ | 0.791 |
-| 2911 | Seat Ibiza TDI | 0.791 |
-| 2912 | Nitroz | 0.791 |
-| 2913 | lKepler | 0.791 |
-| 2914 | [GS]Teo | 0.790 |
-| 2915 | tones | 0.790 |
-| 2916 | VI VII | 0.790 |
-| 2917 | Miori Celesta | 0.790 |
-| 2918 | Sabakan | 0.790 |
-| 2919 | Neuling1842 | 0.789 |
-| 2920 | Kevelia | 0.784 |
-| 2921 | Kuzuha | 0.784 |
-| 2922 | Chamosiala | 0.781 |
-| 2923 | Mavs | 0.781 |
-| 2924 | Kuz6 | 0.781 |
-| 2925 | yeou_ | 0.780 |
-| 2926 | Entarkanio | 0.780 |
-| 2927 | Aka12 | 0.780 |
-| 2928 | Prade | 0.780 |
-| 2929 | Vlauz | 0.780 |
-| 2930 | varpihovsky | 0.779 |
-| 2931 | VenomPuffs | 0.777 |
-| 2932 | myum | 0.777 |
-| 2933 | Celybi | 0.777 |
-| 2934 | hufy | 0.777 |
-| 2935 | maum2682 | 0.777 |
-| 2936 | annarisa | 0.777 |
-| 2937 | Frindin | 0.777 |
-| 2938 | Forza_ | 0.777 |
-| 2939 | Tapses | 0.777 |
-| 2940 | eddoc | 0.777 |
-| 2941 | ldkAnTi | 0.777 |
-| 2942 | morix | 0.775 |
-| 2943 | Jloon | 0.773 |
-| 2944 | roq | 0.773 |
-| 2945 | Winter Empress | 0.773 |
-| 2946 | Zelq | 0.773 |
-| 2947 | v4lt3r5 | 0.772 |
-| 2948 | Tmunken | 0.770 |
-| 2949 | b0bas | 0.770 |
-| 2950 | Jet- | 0.770 |
-| 2951 | plumerihne | 0.770 |
-| 2952 | arbusion | 0.770 |
-| 2953 | Snakeq | 0.770 |
-| 2954 | captin1 | 0.770 |
-| 2955 | okapi | 0.770 |
-| 2956 | ChiefCFL | 0.770 |
-| 2957 | chocolate puffs | 0.770 |
-| 2958 | Azvameth | 0.770 |
-| 2959 | Shibuya Kanon | 0.770 |
-| 2960 | vrnl | 0.767 |
-| 2961 | yvnk3z | 0.767 |
-| 2962 | Gatea | 0.767 |
-| 2963 | RavxaL | 0.767 |
-| 2964 | KamilStoch | 0.767 |
-| 2965 | jaren damian | 0.767 |
-| 2966 | hadotan | 0.767 |
-| 2967 | RainbowCatTW | 0.765 |
-| 2968 | Dayvudd | 0.765 |
-| 2969 | -Romantic- | 0.765 |
-| 2970 | Ice Angel | 0.760 |
-| 2971 | MACJIEHbIU DUMA | 0.760 |
-| 2972 | Buriaku | 0.758 |
-| 2973 | Retoree | 0.758 |
-| 2974 | Liloisse | 0.757 |
-| 2975 | OsuSven | 0.757 |
-| 2976 | joeshiesty | 0.757 |
-| 2977 | Skymin | 0.757 |
-| 2978 | BurninLight | 0.757 |
-| 2979 | Dip | 0.757 |
-| 2980 | Yazora | 0.757 |
-| 2981 | Strinova | 0.756 |
-| 2982 | shortkid27 | 0.756 |
-| 2983 | shiratorxi | 0.755 |
-| 2984 | Angle_NorFy | 0.755 |
-| 2985 | Alicial | 0.755 |
-| 2986 | MilaxaChannel | 0.755 |
-| 2987 | dede_aim | 0.755 |
-| 2988 | Kert | 0.753 |
-| 2989 | MemeMasters | 0.752 |
-| 2990 | vernonlim | 0.752 |
-| 2991 | quaternary | 0.752 |
-| 2992 | Akira | 0.752 |
-| 2993 | itay | 0.752 |
-| 2994 | 359 | 0.752 |
-| 2995 | VoltronnINVERSO | 0.752 |
-| 2996 | sha1k | 0.751 |
-| 2997 | Spritzer | 0.751 |
-| 2998 | 6_q | 0.751 |
-| 2999 | play melty | 0.751 |
-| 3000 | M A M I | 0.751 |
-| 3001 | Borne | 0.751 |
-| 3002 | Voomen-_- | 0.751 |
-| 3003 | Sleya | 0.750 |
-| 3004 | SaikenAsukito | 0.750 |
-| 3005 | I Love Debirun | 0.750 |
-| 3006 | shiori fangirl | 0.750 |
-| 3007 | NeoUser | 0.750 |
-| 3008 | Cornfield | 0.748 |
-| 3009 | Izumi Hiyori | 0.746 |
-| 3010 | thebeastjona | 0.745 |
-| 3011 | Nighter47 | 0.743 |
-| 3012 | Rimi | 0.743 |
-| 3013 | headphone | 0.743 |
-| 3014 | Cors | 0.743 |
-| 3015 | Min | 0.743 |
-| 3016 | zaverk | 0.743 |
-| 3017 | regzi | 0.743 |
-| 3018 | Tina | 0.743 |
-| 3019 | Rozpacz | 0.740 |
-| 3020 | Izuko | 0.740 |
-| 3021 | Noobnari | 0.740 |
-| 3022 | foodfruit | 0.740 |
-| 3023 | I x U | 0.740 |
-| 3024 | Hinatsuru Ai | 0.740 |
-| 3025 | N5tty | 0.740 |
-| 3026 | Irithyll | 0.740 |
-| 3027 | - VayKay - | 0.739 |
-| 3028 | Dailycare | 0.736 |
-| 3029 | Satellite | 0.736 |
-| 3030 | veiXyn | 0.736 |
-| 3031 | - Koshiin - | 0.736 |
-| 3032 | Varato | 0.736 |
-| 3033 | Trigonoculus | 0.736 |
-| 3034 | Kantai | 0.736 |
-| 3035 | HaiiroHanekawa | 0.736 |
-| 3036 | IDan24 | 0.736 |
-| 3037 | [ RoneKu ] | 0.736 |
-| 3038 | 5252 | 0.734 |
-| 3039 | Gwelawyr | 0.734 |
-| 3040 | [ Erina ] | 0.734 |
-| 3041 | ChickenWings | 0.734 |
-| 3042 | XopK | 0.734 |
-| 3043 | ratcvnt_ | 0.734 |
-| 3044 | live happily | 0.729 |
-| 3045 | ParnKrub | 0.729 |
-| 3046 | Arithmophobie | 0.729 |
-| 3047 | Cokirius | 0.729 |
-| 3048 | Furistic | 0.729 |
-| 3049 | Gunnhildr | 0.729 |
-| 3050 | yihn | 0.729 |
-| 3051 | aiyu | 0.729 |
-| 3052 | x1999- | 0.729 |
-| 3053 | Kano Mahoro | 0.729 |
-| 3054 | TrickMirror | 0.727 |
-| 3055 | yorumi | 0.727 |
-| 3056 | Raby | 0.727 |
-| 3057 | nyrino | 0.727 |
-| 3058 | Koob | 0.727 |
-| 3059 | valentDawn | 0.727 |
-| 3060 | Cmajor7 | 0.727 |
-| 3061 | yimi | 0.724 |
-| 3062 | M4X_ | 0.724 |
-| 3063 | Bokamin | 0.724 |
-| 3064 | Vortecs | 0.724 |
-| 3065 | CakeStuff | 0.724 |
-| 3066 | xolostyak1337 | 0.724 |
-| 3067 | ozbert | 0.720 |
-| 3068 | 47w47 | 0.720 |
-| 3069 | CSTVN | 0.720 |
-| 3070 | WolfBoi | 0.720 |
-| 3071 | 1571 | 0.719 |
-| 3072 | aeternaa | 0.719 |
-| 3073 | Squams | 0.714 |
-| 3074 | NeTsune | 0.714 |
-| 3075 | Lee Jung Hyun | 0.714 |
-| 3076 | HydeManRs | 0.710 |
-| 3077 | Virgo | 0.710 |
-| 3078 | Hooni | 0.710 |
-| 3079 | Vizu | 0.710 |
-| 3080 | Hachikuji Mayoi | 0.710 |
-| 3081 | chungis | 0.710 |
-| 3082 | DioShock | 0.710 |
-| 3083 | Orangejuice | 0.710 |
-| 3084 | Evangelion_guy | 0.710 |
-| 3085 | Moneris | 0.710 |
-| 3086 | ayazato | 0.710 |
-| 3087 | Qualiqola | 0.710 |
-| 3088 | Sorenthy | 0.710 |
-| 3089 | IMM0 | 0.708 |
-| 3090 | FreytagMorgan | 0.708 |
-| 3091 | idontlikecats | 0.708 |
-| 3092 | Leftie | 0.708 |
-| 3093 | Brownsugar | 0.708 |
-| 3094 | tcmsmurf | 0.708 |
-| 3095 | Rekinaja | 0.708 |
-| 3096 | Pokentos | 0.708 |
-| 3097 | owoKouoo | 0.708 |
-| 3098 | chengEn-_- | 0.708 |
-| 3099 | 300pp | 0.708 |
-| 3100 | krio | 0.708 |
-| 3101 | Cl4wZ | 0.708 |
-| 3102 | girls hugging | 0.708 |
-| 3103 | HawkWing | 0.708 |
-| 3104 | AMERIKA_SOSAT | 0.708 |
-| 3105 | Poyo | 0.708 |
-| 3106 | Evamare | 0.706 |
-| 3107 | BMP | 0.705 |
-| 3108 | Tatsua | 0.705 |
-| 3109 | VOR4CITY | 0.705 |
-| 3110 | MikaXD | 0.705 |
-| 3111 | Floki | 0.705 |
-| 3112 | Manasoy | 0.705 |
-| 3113 | Jimin | 0.705 |
-| 3114 | Michka | 0.705 |
-| 3115 | VVi11iam | 0.705 |
-| 3116 | -Machine- | 0.704 |
-| 3117 | cezgru | 0.704 |
-| 3118 | RAGINGDASHIEje | 0.704 |
-| 3119 | setoh_ | 0.699 |
-| 3120 | Ralmbry | 0.699 |
-| 3121 | Pioter00000 | 0.699 |
-| 3122 | kris on osu | 0.699 |
-| 3123 | devilzhy | 0.697 |
-| 3124 | Chocombo | 0.697 |
-| 3125 | m_iqbal_21 | 0.696 |
-| 3126 | pyrhon | 0.696 |
-| 3127 | Avolucian | 0.695 |
-| 3128 | Sakurauchi Riko | 0.692 |
-| 3129 | bananaman533 | 0.688 |
-| 3130 | cmayN | 0.688 |
-| 3131 | ARTIZIA | 0.688 |
-| 3132 | Alleus | 0.688 |
-| 3133 | A N T O N I O | 0.686 |
-| 3134 | hide | 0.686 |
-| 3135 | Akamatsu | 0.682 |
-| 3136 | Lane | 0.682 |
-| 3137 | EloreTheOne | 0.681 |
-| 3138 | overdrive | 0.681 |
-| 3139 | BlackTexture | 0.681 |
-| 3140 | Reds | 0.681 |
-| 3141 | free cookies | 0.681 |
-| 3142 | neophobia | 0.681 |
-| 3143 | Zaibetsu | 0.681 |
-| 3144 | i suck at osu | 0.681 |
-| 3145 | AR8 | 0.681 |
-| 3146 | In the future | 0.681 |
-| 3147 | Delchoran | 0.681 |
-| 3148 | terry5344 | 0.677 |
-| 3149 | vitoco | 0.677 |
-| 3150 | Thirty30 | 0.677 |
-| 3151 | chantat | 0.677 |
-| 3152 | Cielo Day | 0.677 |
-| 3153 | TheDarkness15 | 0.677 |
-| 3154 | LanWanouo | 0.677 |
-| 3155 | joan flowaim | 0.677 |
-| 3156 | Junjou | 0.677 |
-| 3157 | Omgforz | 0.670 |
-| 3158 | Surpy | 0.670 |
-| 3159 | Rayzent | 0.670 |
-| 3160 | HonourBound | 0.670 |
-| 3161 | DJ YOSHITAKA | 0.670 |
-| 3162 | Kaenoko | 0.670 |
-| 3163 | boblint | 0.668 |
-| 3164 | RAiMEi_BOTTliUM | 0.668 |
-| 3165 | G G G G G | 0.666 |
-| 3166 | effyl | 0.666 |
-| 3167 | an3 | 0.666 |
-| 3168 | octik | 0.666 |
-| 3169 | GLICKSICK | 0.666 |
-| 3170 | self[harm]ony | 0.666 |
-| 3171 | Sk8ter | 0.666 |
-| 3172 | Spotify | 0.666 |
-| 3173 | Tymoteusz | 0.666 |
-| 3174 | p1tich | 0.666 |
-| 3175 | Mirain | 0.664 |
-| 3176 | Lunage | 0.664 |
-| 3177 | Mandalorian123 | 0.664 |
-| 3178 | Niru-Desu | 0.664 |
-| 3179 | Miggie | 0.664 |
-| 3180 | RBDashy | 0.664 |
-| 3181 | Yomu_ | 0.664 |
-| 3182 | iToxicShadow | 0.664 |
-| 3183 | Laurus | 0.664 |
-| 3184 | Rahty | 0.664 |
-| 3185 | orca | 0.664 |
-| 3186 | Meierr | 0.664 |
-| 3187 | vo_ine | 0.663 |
-| 3188 | HuanRoseVN | 0.663 |
-| 3189 | Raine Shimizu | 0.663 |
-| 3190 | Naoiss | 0.662 |
-| 3191 | amotrioxe | 0.662 |
-| 3192 | Sctoor | 0.662 |
-| 3193 | Dragonsalt | 0.662 |
-| 3194 | skyarc28 | 0.662 |
-| 3195 | LarkuR | 0.662 |
-| 3196 | I Am Atomic | 0.662 |
-| 3197 | j6mafia | 0.662 |
-| 3198 | Georgee | 0.662 |
-| 3199 | Tidsoptimisten | 0.662 |
-| 3200 | ivaks | 0.662 |
-| 3201 | ThunderSnake05 | 0.662 |
-| 3202 | Mlle Kelly | 0.662 |
-| 3203 | Armosse | 0.662 |
-| 3204 | ferrero rocher | 0.662 |
-| 3205 | Stanvord | 0.662 |
-| 3206 | My Angel Nimi | 0.662 |
-| 3207 | zKuhn | 0.662 |
-| 3208 | Roco Handa | 0.662 |
-| 3209 | Chromatic | 0.662 |
-| 3210 | -Shiku | 0.662 |
-| 3211 | sungai tambang | 0.662 |
-| 3212 | lennidary | 0.662 |
-| 3213 | MouseEasy | 0.659 |
-| 3214 | GIDZ | 0.659 |
-| 3215 | Sharfik | 0.659 |
-| 3216 | Pengzy | 0.659 |
-| 3217 | Errxr | 0.659 |
-| 3218 | Badewanne3 | 0.659 |
-| 3219 | DerpyX_X | 0.659 |
-| 3220 | WinterPup | 0.659 |
-| 3221 | witchi | 0.659 |
-| 3222 | Moegi | 0.655 |
-| 3223 | sui-vee | 0.651 |
-| 3224 | Lunalight | 0.651 |
-| 3225 | pexium | 0.651 |
-| 3226 | Hoshik | 0.651 |
-| 3227 | yallasm | 0.650 |
-| 3228 | Rolhalovich | 0.650 |
-| 3229 | Moyyba | 0.650 |
-| 3230 | W A R P A T H | 0.650 |
-| 3231 | USA-KEAK | 0.649 |
-| 3232 | Zureii | 0.649 |
-| 3233 | legendyeay | 0.649 |
-| 3234 | DAZQ | 0.649 |
-| 3235 | xasuma | 0.646 |
-| 3236 | Applause | 0.646 |
-| 3237 | Chisayo | 0.646 |
-| 3238 | _ Freedom _ | 0.646 |
-| 3239 | Lowfiee | 0.646 |
-| 3240 | lefray | 0.646 |
-| 3241 | FaZe_Terry | 0.646 |
-| 3242 | sh0nds | 0.646 |
-| 3243 | okatimenko | 0.646 |
-| 3244 | Hasuki | 0.646 |
-| 3245 | Liliana | 0.646 |
-| 3246 | Hellbeak | 0.646 |
-| 3247 | Nadir | 0.646 |
-| 3248 | argila | 0.646 |
-| 3249 | ricecustomer | 0.646 |
-| 3250 | DeZpair | 0.646 |
-| 3251 | iberius | 0.646 |
-| 3252 | Nico Nico Nii | 0.646 |
-| 3253 | Sifonez | 0.646 |
-| 3254 | Kaslana | 0.646 |
-| 3255 | -Akihi | 0.646 |
-| 3256 | rozukke | 0.646 |
-| 3257 | OldSecreT | 0.646 |
-| 3258 | Luk4sz | 0.646 |
-| 3259 | le pauvre bil | 0.646 |
-| 3260 | dyl | 0.646 |
-| 3261 | daddywaffle | 0.642 |
-| 3262 | LittleBird- | 0.642 |
-| 3263 | Kamfret | 0.642 |
-| 3264 | darksoul1984 | 0.642 |
-| 3265 | OcklePod | 0.642 |
-| 3266 | Earnny | 0.642 |
-| 3267 | methadone24 | 0.642 |
-| 3268 | Kaikirou | 0.642 |
-| 3269 | Regal | 0.641 |
-| 3270 | Astrafe | 0.641 |
-| 3271 | Ji2zie | 0.641 |
-| 3272 | Kehest | 0.641 |
-| 3273 | Fraye | 0.641 |
-| 3274 | Seox | 0.638 |
-| 3275 | banhmi | 0.638 |
-| 3276 | HardLifeNH | 0.636 |
-| 3277 | dirty sprite | 0.636 |
-| 3278 | Skyzie | 0.636 |
-| 3279 | RenYoshiko | 0.632 |
-| 3280 | Take_Yutaka | 0.632 |
-| 3281 | Retixia | 0.632 |
-| 3282 | lillipop | 0.632 |
-| 3283 | Dry_Noodle | 0.632 |
-| 3284 | Zodi | 0.632 |
-| 3285 | Asterlore | 0.632 |
-| 3286 | cerena | 0.632 |
-| 3287 | LevathiaN | 0.632 |
-| 3288 | KCS2 | 0.632 |
-| 3289 | Minorsonek | 0.629 |
-| 3290 | LDerpy | 0.629 |
-| 3291 | alkolankor | 0.629 |
-| 3292 | User_16357858 | 0.629 |
-| 3293 | JACK NICOLSON | 0.629 |
-| 3294 | Antlion | 0.629 |
-| 3295 | Fazanz | 0.629 |
-| 3296 | ice9 | 0.629 |
-| 3297 | cyrosiax | 0.629 |
-| 3298 | _haru10 | 0.629 |
-| 3299 | liminality | 0.629 |
-| 3300 | Turbel | 0.629 |
-| 3301 | Dana0 | 0.629 |
-| 3302 | Wriinkly | 0.629 |
-| 3303 | Mongdol_ | 0.629 |
-| 3304 | Sakupen Circles | 0.625 |
-| 3305 | tpri | 0.625 |
-| 3306 | McK | 0.625 |
-| 3307 | sil boy | 0.625 |
-| 3308 | agato | 0.625 |
-| 3309 | Nesnen | 0.624 |
-| 3310 | EliasGaming | 0.624 |
-| 3311 | moonpoint | 0.624 |
-| 3312 | My Angel Kyle | 0.624 |
-| 3313 | chewycx | 0.621 |
-| 3314 | Lee Chong Wei | 0.621 |
-| 3315 | Corwin | 0.621 |
-| 3316 | intiaz | 0.621 |
-| 3317 | KazakhstanTop1 | 0.621 |
-| 3318 | MyAimPeeps | 0.621 |
-| 3319 | chepy | 0.621 |
-| 3320 | declained1 | 0.621 |
-| 3321 | Nairda_ | 0.621 |
-| 3322 | gantu | 0.621 |
-| 3323 | devbeaver | 0.621 |
-| 3324 | wafflewild | 0.621 |
-| 3325 | B A N K A I | 0.620 |
-| 3326 | masiro | 0.620 |
-| 3327 | adilkhan | 0.620 |
-| 3328 | Konetto | 0.619 |
-| 3329 | KriO-O | 0.619 |
-| 3330 | Arni | 0.617 |
-| 3331 | [Astro] | 0.617 |
-| 3332 | St3kiii | 0.617 |
-| 3333 | BananaEater | 0.617 |
-| 3334 | ming0419 | 0.615 |
-| 3335 | Make Music | 0.615 |
-| 3336 | LethanAxeger | 0.615 |
-| 3337 | Villdjack | 0.611 |
-| 3338 | Dislike12574 | 0.611 |
-| 3339 | JeffGamingYT | 0.611 |
-| 3340 | zwii | 0.609 |
-| 3341 | Ds-13- | 0.607 |
-| 3342 | Excitedlord | 0.607 |
-| 3343 | Mahlzeit | 0.606 |
-| 3344 | Mankichiro | 0.603 |
-| 3345 | bobiak | 0.603 |
-| 3346 | NuwaTsuki | 0.602 |
-| 3347 | Koletis100 | 0.602 |
-| 3348 | Yeocha | 0.602 |
-| 3349 | Cigan | 0.602 |
-| 3350 | harve | 0.602 |
-| 3351 | michal72 | 0.602 |
-| 3352 | SecretlyShiro | 0.600 |
-| 3353 | Gloff228 | 0.599 |
-| 3354 | knoppens | 0.599 |
-| 3355 | DL_DAZE_YOO | 0.599 |
-| 3356 | K0R34Z | 0.596 |
-| 3357 | GalaxySkys | 0.596 |
-| 3358 | setori | 0.596 |
-| 3359 | NeoZap | 0.596 |
-| 3360 | Dzccc | 0.596 |
-| 3361 | _mokichi | 0.596 |
-| 3362 | RyonMusic | 0.596 |
-| 3363 | romario0010 | 0.591 |
-| 3364 | Keke Tang | 0.580 |
-| 3365 | ImMyyrh | 0.580 |
-| 3366 | do9ut | 0.580 |
-| 3367 | Ameshima | 0.580 |
-| 3368 | Zainy | 0.580 |
-| 3369 | Yhju90 | 0.580 |
-| 3370 | OldnessAss | 0.580 |
-| 3371 | [ Sparkywolf ] | 0.580 |
-| 3372 | undefined | 0.580 |
-| 3373 | kokomi armpit | 0.580 |
-| 3374 | - Sugoi Sugoi - | 0.580 |
-| 3375 | LolForest | 0.580 |
-| 3376 | SSD | 0.580 |
-| 3377 | mook | 0.576 |
-| 3378 | Pengrio | 0.576 |
-| 3379 | WhiteCookies | 0.576 |
-| 3380 | Crankii | 0.576 |
-| 3381 | Query | 0.576 |
-| 3382 | Sinorn | 0.576 |
-| 3383 | crazycoyote | 0.576 |
-| 3384 | Tsumikiri | 0.572 |
-| 3385 | Vega- | 0.572 |
-| 3386 | mcipo | 0.572 |
-| 3387 | suppdoto | 0.572 |
-| 3388 | Nate Bait | 0.572 |
-| 3389 | davequin | 0.572 |
-| 3390 | Mir | 0.572 |
-| 3391 | zekr3t | 0.572 |
-| 3392 | OrekiHoutarou | 0.568 |
-| 3393 | hdl | 0.568 |
-| 3394 | tenseproduct | 0.568 |
-| 3395 | Pastelish | 0.568 |
-| 3396 | WebTijger | 0.568 |
-| 3397 | kioxu | 0.565 |
-| 3398 | kukuri | 0.560 |
-| 3399 | iska | 0.557 |
-| 3400 | hhj233 | 0.556 |
-| 3401 | GiGA_0of | 0.556 |
-| 3402 | Minos with qsc | 0.556 |
-| 3403 | RemyKo | 0.556 |
-| 3404 | ckbruin13 | 0.556 |
-| 3405 | spondes | 0.553 |
-| 3406 | NoodleX2 | 0.553 |
-| 3407 | Jeon | 0.553 |
-| 3408 | tori4643 | 0.553 |
-| 3409 | P_F_C_PRO | 0.553 |
-| 3410 | Usadabegora | 0.553 |
-| 3411 | kden | 0.553 |
-| 3412 | Mazzerin | 0.549 |
-| 3413 | Tetla | 0.549 |
-| 3414 | CPUGeek | 0.549 |
-| 3415 | Santeri | 0.549 |
-| 3416 | GHAngeloid | 0.549 |
-| 3417 | cavoeboy | 0.549 |
-| 3418 | depressedclouds | 0.549 |
-| 3419 | TheOmyNomy | 0.549 |
-| 3420 | Sowisty | 0.549 |
-| 3421 | noodlie | 0.549 |
-| 3422 | Nacrus | 0.549 |
-| 3423 | Dessiderium | 0.549 |
-| 3424 | Blight-kun | 0.549 |
-| 3425 | Rane_ | 0.549 |
-| 3426 | Heilia | 0.545 |
-| 3427 | Fejlan | 0.545 |
-| 3428 | Suzuha | 0.545 |
-| 3429 | soft bunny | 0.545 |
-| 3430 | polkip | 0.542 |
-| 3431 | DIO I | 0.542 |
-| 3432 | SytHam | 0.542 |
-| 3433 | Kulche | 0.541 |
-| 3434 | ZaboX | 0.541 |
-| 3435 | browiec | 0.534 |
-| 3436 | GirlInterrupted | 0.534 |
-| 3437 | Senjuro | 0.534 |
-| 3438 | Baechuu | 0.534 |
-| 3439 | FlightlessAz | 0.534 |
-| 3440 | TomoChen | 0.534 |
-| 3441 | ToshiroKen | 0.534 |
-| 3442 | Mano Aloe | 0.534 |
-| 3443 | Sakura Airi | 0.534 |
-| 3444 | rosedash | 0.534 |
-| 3445 | ThangGaming | 0.534 |
-| 3446 | bubuo | 0.531 |
-| 3447 | FrostiDrinks | 0.530 |
-| 3448 | jms8721 | 0.530 |
-| 3449 | Pancho | 0.530 |
-| 3450 | Bairechuu | 0.530 |
-| 3451 | Kushper | 0.530 |
-| 3452 | kevvy | 0.530 |
-| 3453 | Shokobear | 0.530 |
-| 3454 | RemiriaCute | 0.530 |
-| 3455 | Atsorko | 0.530 |
-| 3456 | TruXa | 0.527 |
-| 3457 | 6539ac | 0.527 |
-| 3458 | AquaRua | 0.527 |
-| 3459 | bazzyy | 0.527 |
-| 3460 | zodiaack | 0.527 |
-| 3461 | Nsn | 0.527 |
-| 3462 | Nimsaa | 0.527 |
-| 3463 | Sunnys1de-up | 0.527 |
-| 3464 | Zetuh | 0.527 |
-| 3465 | lighthana | 0.527 |
-| 3466 | StellaFox | 0.520 |
-| 3467 | -Dokko Imaguri- | 0.520 |
-| 3468 | SmurfQT | 0.520 |
-| 3469 | Aaaaaaalex | 0.520 |
-| 3470 | VoiD_Matterr | 0.520 |
-| 3471 | Mezwial | 0.520 |
-| 3472 | bonekeyl | 0.516 |
-| 3473 | Jacob | 0.516 |
-| 3474 | Demi | 0.516 |
-| 3475 | tsuhikari | 0.516 |
-| 3476 | Scaryz | 0.516 |
-| 3477 | mendaco | 0.516 |
-| 3478 | Calcium | 0.516 |
-| 3479 | Cyxn | 0.516 |
-| 3480 | yukiszwa | 0.516 |
-| 3481 | Ezipie | 0.516 |
-| 3482 | Kataru | 0.516 |
-| 3483 | tsaritsa_repa | 0.516 |
-| 3484 | GeKa_Z | 0.516 |
-| 3485 | Sweets | 0.516 |
-| 3486 | lfte | 0.505 |
+| 595 | mihail pikulev | 23.743 |
+| 596 | iamVill | 23.598 |
+| 597 | toon | 23.533 |
+| 598 | Vendemmia | 23.351 |
+| 599 | robloxxa | 23.246 |
+| 600 | Rinnu | 22.990 |
+| 601 | cihp | 22.882 |
+| 602 | Lexalia | 22.693 |
+| 603 | uatzap | 22.597 |
+| 604 | mx10000 | 22.515 |
+| 605 | fieryrage | 22.439 |
+| 606 | chaotic_turtle | 22.230 |
+| 607 | Manievat | 21.948 |
+| 608 | Cerkie | 21.948 |
+| 609 | Wolfey- | 21.948 |
+| 610 | Lyeli | 21.915 |
+| 611 | raffytaffy | 21.741 |
+| 612 | Aerora | 21.623 |
+| 613 | WhatSkill | 21.509 |
+| 614 | MithiChang | 21.404 |
+| 615 | NAVY | 21.400 |
+| 616 | bol | 21.400 |
+| 617 | YuuSakku | 21.375 |
+| 618 | Leonard H | 21.340 |
+| 619 | permiss | 21.237 |
+| 620 | BananaGamer1235 | 21.060 |
+| 621 | MrNobady | 21.032 |
+| 622 | Skydiver | 20.978 |
+| 623 | sybau technique | 20.872 |
+| 624 | samuele | 20.832 |
+| 625 | Stoof | 20.772 |
+| 626 | Jazzercize | 20.647 |
+| 627 | iweezz | 20.497 |
+| 628 | - Fia - | 20.447 |
+| 629 | fish barcode | 20.417 |
+| 630 | minus | 20.349 |
+| 631 | MyzeJD | 20.345 |
+| 632 | Bonc | 20.345 |
+| 633 | Timpower | 20.223 |
+| 634 | pawb | 20.144 |
+| 635 | Flami | 19.902 |
+| 636 | unhappykuro | 19.785 |
+| 637 | Maxe191 | 19.651 |
+| 638 | LonixOSU | 19.590 |
+| 639 | Froinks | 19.347 |
+| 640 | Uchirrod | 19.205 |
+| 641 | leny | 19.128 |
+| 642 | fij | 19.049 |
+| 643 | lPogonyuto | 18.954 |
+| 644 | stupid dog | 18.922 |
+| 645 | Rhythm blue | 18.859 |
+| 646 | Emjae | 18.844 |
+| 647 | Kevin Fancy | 18.844 |
+| 648 | Wez | 18.840 |
+| 649 | Dawnwing | 18.598 |
+| 650 | elituqinn | 18.585 |
+| 651 | golem de caca | 18.481 |
+| 652 | esq | 18.481 |
+| 653 | Icarussy | 18.019 |
+| 654 | KoaLeahq | 17.992 |
+| 655 | Lolu | 17.909 |
+| 656 | Bernkastel | 17.896 |
+| 657 | kt09- | 17.866 |
+| 658 | Dumii | 17.818 |
+| 659 | Another Guy | 17.807 |
+| 660 | Mouse Player | 17.733 |
+| 661 | Kosiarek | 17.677 |
+| 662 | Phantom-101 | 17.631 |
+| 663 | Smarteyy | 17.618 |
+| 664 | flowering | 17.608 |
+| 665 | rairiku | 17.604 |
+| 666 | toybot | 17.595 |
+| 667 | six seven | 17.594 |
+| 668 | Midarna | 17.329 |
+| 669 | JLC314 | 17.274 |
+| 670 | Naigo | 17.255 |
+| 671 | trigon | 17.182 |
+| 672 | Darnix | 17.112 |
+| 673 | mitya | 17.021 |
+| 674 | Srr | 17.014 |
+| 675 | tyty5180 | 17.006 |
+| 676 | Arakii | 16.874 |
+| 677 | Sigmund Fraud | 16.864 |
+| 678 | bigballz42 | 16.807 |
+| 679 | honque | 16.671 |
+| 680 | YokesPai | 16.671 |
+| 681 | lystia | 16.671 |
+| 682 | Supernye | 16.534 |
+| 683 | Minil | 16.450 |
+| 684 | axuwa | 16.450 |
+| 685 | Maiaz | 16.387 |
+| 686 | FlasTEH | 16.279 |
+| 687 | wukioh | 16.175 |
+| 688 | syuq | 16.064 |
+| 689 | -Ke15 | 15.943 |
+| 690 | Warinn | 15.915 |
+| 691 | wuso | 15.886 |
+| 692 | Arraxey | 15.877 |
+| 693 | ch0co | 15.877 |
+| 694 | bobrov | 15.868 |
+| 695 | Dextrol | 15.833 |
+| 696 | Dezku | 15.769 |
+| 697 | FARTPOO | 15.717 |
+| 698 | Wavewy | 15.717 |
+| 699 | respektive | 15.539 |
+| 700 | imissher | 15.386 |
+| 701 | ABERON | 15.355 |
+| 702 | puffonxe | 15.329 |
+| 703 | Tokii | 15.309 |
+| 704 | FlipRopiik | 15.221 |
+| 705 | ferom | 15.016 |
+| 706 | Legend_OZ | 14.963 |
+| 707 | Sunwraith | 14.923 |
+| 708 | -lion | 14.762 |
+| 709 | atsukow | 14.715 |
+| 710 | Reimedd | 14.648 |
+| 711 | HandsomeMe | 14.596 |
+| 712 | xymbii | 14.584 |
+| 713 | KevDawg | 14.470 |
+| 714 | Hsin | 14.451 |
+| 715 | flayy | 14.446 |
+| 716 | Felrion | 14.346 |
+| 717 | marzey | 14.334 |
+| 718 | Rushio | 14.279 |
+| 719 | sky_is_god | 14.248 |
+| 720 | n0 b4lls | 14.247 |
+| 721 | VizerX | 14.238 |
+| 722 | Korua | 14.224 |
+| 723 | Don t forget me | 14.213 |
+| 724 | ferret irl | 14.186 |
+| 725 | Majewski | 14.166 |
+| 726 | Losorto | 14.151 |
+| 727 | vana | 14.058 |
+| 728 | Prodigal | 13.776 |
+| 729 | E3kun | 13.776 |
+| 730 | Fentos | 13.776 |
+| 731 | Ruyaya | 13.703 |
+| 732 | kent | 13.671 |
+| 733 | Deeline | 13.615 |
+| 734 | Berinjela Chan | 13.588 |
+| 735 | Nameless Player | 13.491 |
+| 736 | SmoothyCloud | 13.490 |
+| 737 | Lantis | 13.443 |
+| 738 | tsp648 | 13.311 |
+| 739 | Lilily | 13.258 |
+| 740 | AbdulPlaysYT | 13.254 |
+| 741 | Strecka | 13.228 |
+| 742 | arda | 13.228 |
+| 743 | Playzify | 13.228 |
+| 744 | distant_waves | 13.205 |
+| 745 | Risiing | 13.184 |
+| 746 | big snag | 13.119 |
+| 747 | GabberSS | 13.084 |
+| 748 | Possu | 13.080 |
+| 749 | Gigi8974 | 12.994 |
+| 750 | BlaakCat | 12.989 |
+| 751 | SaintSFT | 12.973 |
+| 752 | Hatted | 12.888 |
+| 753 | Fametime | 12.871 |
+| 754 | VROUM CV VITE | 12.803 |
+| 755 | Zever | 12.794 |
+| 756 | kasuwa | 12.777 |
+| 757 | bung wung | 12.750 |
+| 758 | breona | 12.740 |
+| 759 | Hana buys milk | 12.691 |
+| 760 | JGLF | 12.602 |
+| 761 | Razei | 12.579 |
+| 762 | Turles | 12.517 |
+| 763 | meramin | 12.517 |
+| 764 | xside365 | 12.517 |
+| 765 | Aerodite | 12.494 |
+| 766 | Oguri Cap | 12.494 |
+| 767 | tomadoi | 12.483 |
+| 768 | Murzikk | 12.290 |
+| 769 | durex | 12.209 |
+| 770 | Real Daniel | 12.133 |
+| 771 | slashu | 12.133 |
+| 772 | Zero blue | 12.072 |
+| 773 | Bertilly | 12.049 |
+| 774 | gheanfoil | 11.958 |
+| 775 | seegii | 11.951 |
+| 776 | Finloge | 11.950 |
+| 777 | uminekl | 11.636 |
+| 778 | ssubinism | 11.604 |
+| 779 | sztywny | 11.602 |
+| 780 | defii | 11.585 |
+| 781 | Comatose | 11.583 |
+| 782 | 4 Fun Gaymer | 11.514 |
+| 783 | Jay12310 | 11.357 |
+| 784 | POXUISTAS | 11.357 |
+| 785 | 2391 | 11.357 |
+| 786 | Miracle | 11.357 |
+| 787 | Daf0nz | 11.295 |
+| 788 | yiyi | 11.241 |
+| 789 | Petirabi | 11.205 |
+| 790 | Homutan | 11.178 |
+| 791 | moon2k | 11.173 |
+| 792 | BlancPur | 11.151 |
+| 793 | sh_TORTIK | 11.124 |
+| 794 | Mela Achichi | 10.979 |
+| 795 | Erick71208 | 10.962 |
+| 796 | Raidd | 10.947 |
+| 797 | 815 | 10.907 |
+| 798 | heikneuter | 10.904 |
+| 799 | PLOXARU | 10.904 |
+| 800 | coughing baby | 10.808 |
+| 801 | Hera_ | 10.773 |
+| 802 | lightwine | 10.745 |
+| 803 | Myp4uk | 10.715 |
+| 804 | lorenzo101122 | 10.715 |
+| 805 | Leasurex | 10.604 |
+| 806 | Forsit | 10.566 |
+| 807 | [RanYakumo] | 10.545 |
+| 808 | Vagabond | 10.450 |
+| 809 | leancat | 10.425 |
+| 810 | Traz | 10.367 |
+| 811 | Skill | 10.362 |
+| 812 | asheq8 | 10.362 |
+| 813 | Smoyy | 10.362 |
+| 814 | EndMePlease | 10.362 |
+| 815 | Cellinia | 10.257 |
+| 816 | Mayuri | 10.234 |
+| 817 | 011010119 | 10.234 |
+| 818 | AlefGdxD | 10.188 |
+| 819 | GAO HAO | 10.148 |
+| 820 | Legendarny | 10.104 |
+| 821 | koral | 10.009 |
+| 822 | apisedo | 9.948 |
+| 823 | antonyw | 9.948 |
+| 824 | AlfredTheSalmon | 9.904 |
+| 825 | Bae Joohyun | 9.901 |
+| 826 | Lewiz | 9.847 |
+| 827 | 10mi10 | 9.797 |
+| 828 | Choofy | 9.793 |
+| 829 | she gon pay me | 9.709 |
+| 830 | pii | 9.554 |
+| 831 | fiaee | 9.523 |
+| 832 | wuk | 9.500 |
+| 833 | supercurls | 9.495 |
+| 834 | Nymphe | 9.339 |
+| 835 | Spinesnight | 9.301 |
+| 836 | robotonic | 9.240 |
+| 837 | Antolions | 9.228 |
+| 838 | lifetime | 9.175 |
+| 839 | Ideal | 9.167 |
+| 840 | kulerbruh | 9.167 |
+| 841 | Lujeol | 9.129 |
+| 842 | L4plus1 | 9.124 |
+| 843 | nitystarex | 9.028 |
+| 844 | Blue Dragon | 9.007 |
+| 845 | NoSin | 9.007 |
+| 846 | ThanosPortal | 9.007 |
+| 847 | Oscar con boina | 9.007 |
+| 848 | snailsmcgee | 9.007 |
+| 849 | omglol | 9.007 |
+| 850 | Dragon20942 | 9.007 |
+| 851 | murziels | 9.007 |
+| 852 | -ZooM- | 8.996 |
+| 853 | doxxsan_ | 8.994 |
+| 854 | Torusama | 8.936 |
+| 855 | henq | 8.936 |
+| 856 | nm player | 8.936 |
+| 857 | young leosia | 8.925 |
+| 858 | _NeXuL_ | 8.888 |
+| 859 | Zoomeree | 8.870 |
+| 860 | 120-cell | 8.869 |
+| 861 | Meower | 8.825 |
+| 862 | JAPRON | 8.804 |
+| 863 | BadAimBoi | 8.800 |
+| 864 | Emerald Ages | 8.779 |
+| 865 | Mr Wang | 8.733 |
+| 866 | shNzg0d | 8.716 |
+| 867 | SIDETRACKEDDAY | 8.660 |
+| 868 | anmear | 8.635 |
+| 869 | IcyTrip | 8.603 |
+| 870 | snile | 8.580 |
+| 871 | dados123 | 8.578 |
+| 872 | JapWhite | 8.578 |
+| 873 | xayoto | 8.479 |
+| 874 | meowpressYS | 8.478 |
+| 875 | RuHo | 8.447 |
+| 876 | sharpnel | 8.447 |
+| 877 | slapshot | 8.445 |
+| 878 | My Angel Anzu | 8.415 |
+| 879 | Haadez | 8.408 |
+| 880 | chxkyqqe | 8.404 |
+| 881 | -hiro | 8.385 |
+| 882 | Jeong Woo Young | 8.349 |
+| 883 | Tile | 8.341 |
+| 884 | Kingling | 8.217 |
+| 885 | nrbi | 8.213 |
+| 886 | Eagle5324 | 8.145 |
+| 887 | hallowatcher | 8.130 |
+| 888 | Lukiii | 8.101 |
+| 889 | Axolotl | 8.090 |
+| 890 | -Mahiro | 8.036 |
+| 891 | manosaba | 8.023 |
+| 892 | nwd | 7.997 |
+| 893 | getenrou | 7.984 |
+| 894 | Avenito | 7.984 |
+| 895 | Clutch | 7.984 |
+| 896 | Crystal | 7.928 |
+| 897 | Hanako Nana | 7.903 |
+| 898 | TWOJA STARA | 7.884 |
+| 899 | nemroz | 7.862 |
+| 900 | zoomiee | 7.827 |
+| 901 | Eunha | 7.775 |
+| 902 | aoofbop | 7.774 |
+| 903 | Taylan_ | 7.765 |
+| 904 | Swipy | 7.742 |
+| 905 | noncycle | 7.723 |
+| 906 | Nongsa | 7.720 |
+| 907 | OceanMan28 | 7.689 |
+| 908 | ben333ki | 7.683 |
+| 909 | Kakoly | 7.663 |
+| 910 | Purpol | 7.555 |
+| 911 | Naiwo | 7.446 |
+| 912 | mati12xxl | 7.431 |
+| 913 | [ Master ] | 7.332 |
+| 914 | Hinaru | 7.309 |
+| 915 | ming0328ming | 7.294 |
+| 916 | mayreel | 7.282 |
+| 917 | Soba Noodles | 7.242 |
+| 918 | relrel | 7.242 |
+| 919 | RomanTheFUKER | 7.209 |
+| 920 | capybaras | 7.199 |
+| 921 | Camberos | 7.193 |
+| 922 | kazamabc | 7.186 |
+| 923 | HeyItzShane | 7.171 |
+| 924 | francisqueso | 7.145 |
+| 925 | NovatoKing | 7.141 |
+| 926 | luuNia_ | 7.113 |
+| 927 | chivauva | 7.059 |
+| 928 | Markrum | 7.052 |
+| 929 | Flemes | 7.050 |
+| 930 | garab1k | 6.992 |
+| 931 | flubb | 6.963 |
+| 932 | kablaze | 6.944 |
+| 933 | Xiel | 6.901 |
+| 934 | Yennecilia | 6.896 |
+| 935 | hosesan1020 | 6.886 |
+| 936 | Nevzz | 6.885 |
+| 937 | Namotzu | 6.869 |
+| 938 | DecoysIsBored | 6.797 |
+| 939 | godempressalice | 6.774 |
+| 940 | Martair | 6.774 |
+| 941 | Zelths | 6.774 |
+| 942 | TetraDoge | 6.774 |
+| 943 | -database- | 6.774 |
+| 944 | Ace on osu | 6.774 |
+| 945 | Scyfyyy | 6.774 |
+| 946 | Mr_Plex | 6.774 |
+| 947 | Nakrobsayhi | 6.774 |
+| 948 | Kiskai | 6.774 |
+| 949 | Ben Man56 | 6.774 |
+| 950 | wojtiyt | 6.774 |
+| 951 | Juros | 6.774 |
+| 952 | OneEyed | 6.774 |
+| 953 | ARTEMKA205 | 6.774 |
+| 954 | Zydan | 6.747 |
+| 955 | XenoPenguino | 6.704 |
+| 956 | Xemtin | 6.688 |
+| 957 | Leroxa | 6.654 |
+| 958 | Aroph | 6.568 |
+| 959 | Rellay | 6.568 |
+| 960 | Oosha | 6.550 |
+| 961 | AHotDawg | 6.516 |
+| 962 | Anhydrous | 6.513 |
+| 963 | Seamie | 6.507 |
+| 964 | nbss | 6.498 |
+| 965 | resto druid | 6.450 |
+| 966 | F2X | 6.450 |
+| 967 | dwight | 6.350 |
+| 968 | Fumatsu | 6.323 |
+| 969 | Kyube | 6.302 |
+| 970 | Jordan The Bear | 6.232 |
+| 971 | BEBETUNES | 6.206 |
+| 972 | Npoolyim | 6.105 |
+| 973 | Gulbang | 6.047 |
+| 974 | Plosmo | 6.023 |
+| 975 | k4rnu1 | 6.020 |
+| 976 | Nezzar | 6.016 |
+| 977 | Darthh | 6.016 |
+| 978 | Scather | 6.016 |
+| 979 | BATBALL | 5.985 |
+| 980 | GoldenMine | 5.937 |
+| 981 | LittleOne | 5.937 |
+| 982 | Ainee | 5.846 |
+| 983 | AdonisXVIII | 5.822 |
+| 984 | _kioshi | 5.819 |
+| 985 | Lunacy_ | 5.808 |
+| 986 | blejd | 5.802 |
+| 987 | AlexBelea | 5.802 |
+| 988 | Drxvmik | 5.785 |
+| 989 | dimchik | 5.743 |
+| 990 | evankkk | 5.743 |
+| 991 | Ravene | 5.743 |
+| 992 | zeroly | 5.743 |
+| 993 | N I K I T A | 5.743 |
+| 994 | dewy | 5.696 |
+| 995 | Daitaku Helios | 5.656 |
+| 996 | lightingloyz | 5.654 |
+| 997 | -Dreamless | 5.654 |
+| 998 | luzny | 5.654 |
+| 999 | -aico | 5.654 |
+| 1000 | Ole | 5.597 |
+| 1001 | CircleClick | 5.596 |
+| 1002 | 9I DePeBO | 5.596 |
+| 1003 | lazydoll | 5.596 |
+| 1004 | Nev- | 5.580 |
+| 1005 | -AJ | 5.561 |
+| 1006 | Garch | 5.510 |
+| 1007 | lavash baby | 5.453 |
+| 1008 | zubs | 5.450 |
+| 1009 | Nakano | 5.425 |
+| 1010 | ValueOrBluff | 5.396 |
+| 1011 | Shima Rin Dango | 5.393 |
+| 1012 | vozte | 5.381 |
+| 1013 | SeeL | 5.365 |
+| 1014 | Bomilk | 5.345 |
+| 1015 | MarcelSvK | 5.341 |
+| 1016 | escace | 5.269 |
+| 1017 | Pinto | 5.258 |
+| 1018 | fni | 5.258 |
+| 1019 | Nayro | 5.248 |
+| 1020 | Skellers | 5.177 |
+| 1021 | Pain | 5.175 |
+| 1022 | Freddie Benson | 5.150 |
+| 1023 | Sepid | 5.109 |
+| 1024 | virtuoso | 5.081 |
+| 1025 | Lightningfox | 5.045 |
+| 1026 | Ditroon | 5.044 |
+| 1027 | emilio12l | 5.044 |
+| 1028 | MblLO | 5.033 |
+| 1029 | yukin1014 | 5.018 |
+| 1030 | Jordan2090 | 5.018 |
+| 1031 | AdrianMaster | 5.018 |
+| 1032 | 1 star enjoyer | 5.018 |
+| 1033 | hyperliquid | 5.018 |
+| 1034 | incarnate | 4.976 |
+| 1035 | duke | 4.950 |
+| 1036 | Applett | 4.915 |
+| 1037 | Librarian | 4.865 |
+| 1038 | SurvivorX4 | 4.864 |
+| 1039 | woojungx4 | 4.843 |
+| 1040 | kirby mix | 4.839 |
+| 1041 | BobrowyDealer | 4.824 |
+| 1042 | sareemaa | 4.819 |
+| 1043 | csaba21123 | 4.796 |
+| 1044 | GamerPro3000 | 4.762 |
+| 1045 | 02171 | 4.739 |
+| 1046 | honbae | 4.734 |
+| 1047 | Clarity | 4.725 |
+| 1048 | rumii | 4.723 |
+| 1049 | Fault | 4.674 |
+| 1050 | Yone No Yuno | 4.674 |
+| 1051 | Carbone | 4.669 |
+| 1052 | Xilver15 | 4.580 |
+| 1053 | Oxvenn | 4.579 |
+| 1054 | GameDragon36 | 4.557 |
+| 1055 | perhap | 4.545 |
+| 1056 | superCreper | 4.545 |
+| 1057 | [RUE]Clamati | 4.545 |
+| 1058 | skilledez | 4.545 |
+| 1059 | MINHOCA LOKA | 4.545 |
+| 1060 | Drox | 4.545 |
+| 1061 | Ryzeren | 4.545 |
+| 1062 | termi | 4.505 |
+| 1063 | Musty | 4.477 |
+| 1064 | Fjell | 4.476 |
+| 1065 | QAWSEDRFTGYHUJI | 4.462 |
+| 1066 | iblue | 4.451 |
+| 1067 | HowlPleb | 4.451 |
+| 1068 | MountViper | 4.451 |
+| 1069 | kaiser1337 | 4.430 |
+| 1070 | NHarmonia | 4.430 |
+| 1071 | Bry | 4.426 |
+| 1072 | 5joshi | 4.389 |
+| 1073 | Regou | 4.389 |
+| 1074 | Edviskrc | 4.343 |
+| 1075 | Thatnoobguy | 4.330 |
+| 1076 | _EpicEnder | 4.322 |
+| 1077 | Ayden2008k | 4.280 |
+| 1078 | MidC | 4.239 |
+| 1079 | RafaelXDP | 4.229 |
+| 1080 | villix | 4.224 |
+| 1081 | MoeYandere | 4.214 |
+| 1082 | reshamen | 4.180 |
+| 1083 | Vaychi | 4.180 |
+| 1084 | Accelerator | 4.166 |
+| 1085 | spray- | 4.162 |
+| 1086 | pauldeegee | 4.158 |
+| 1087 | abku stupid | 4.158 |
+| 1088 | lestapekka67 | 4.152 |
+| 1089 | AlexusChristus | 4.127 |
+| 1090 | Rikuima | 4.122 |
+| 1091 | 1ncert | 4.036 |
+| 1092 | soft kitten | 4.036 |
+| 1093 | anizaka | 4.017 |
+| 1094 | Kyulke | 3.967 |
+| 1095 | Lucio101 | 3.967 |
+| 1096 | DoIon | 3.964 |
+| 1097 | Vivaru | 3.888 |
+| 1098 | CallMeRed | 3.884 |
+| 1099 | danib0k | 3.876 |
+| 1100 | Remyuu | 3.863 |
+| 1101 | boy thighs | 3.857 |
+| 1102 | 1103 | 3.843 |
+| 1103 | Master Oogway | 3.843 |
+| 1104 | Suunr1ze | 3.843 |
+| 1105 | chicken_67 | 3.814 |
+| 1106 | my fault team | 3.794 |
+| 1107 | Noty | 3.782 |
+| 1108 | Bakladgan | 3.772 |
+| 1109 | anjroo | 3.739 |
+| 1110 | MrNeasel | 3.694 |
+| 1111 | Lu2nar | 3.671 |
+| 1112 | Ryuzaki | 3.669 |
+| 1113 | ratbutbuff | 3.656 |
+| 1114 | Altrax | 3.593 |
+| 1115 | Lineu | 3.563 |
+| 1116 | nejzha | 3.503 |
+| 1117 | xiaomao | 3.495 |
+| 1118 | TrickyPugster | 3.483 |
+| 1119 | zfire | 3.448 |
+| 1120 | Xyloz | 3.438 |
+| 1121 | astonish | 3.426 |
+| 1122 | firebat92 | 3.409 |
+| 1123 | Approach Rate | 3.390 |
+| 1124 | Vento | 3.390 |
+| 1125 | Rimbe | 3.390 |
+| 1126 | zados | 3.390 |
+| 1127 | 3uma | 3.368 |
+| 1128 | Tabletti | 3.354 |
+| 1129 | Skyrovania | 3.352 |
+| 1130 | Danini | 3.350 |
+| 1131 | Aristia | 3.337 |
+| 1132 | Artsy | 3.333 |
+| 1133 | [ATOC] | 3.333 |
+| 1134 | manicmacho | 3.284 |
+| 1135 | LUNAISTABBY | 3.269 |
+| 1136 | Biroche | 3.263 |
+| 1137 | wideBoink | 3.263 |
+| 1138 | Michni | 3.235 |
+| 1139 | CharleLee | 3.211 |
+| 1140 | Deppyforce | 3.179 |
+| 1141 | paulthebest | 3.177 |
+| 1142 | rlsc1109 | 3.162 |
+| 1143 | MumeiLover | 3.132 |
+| 1144 | sagiiT | 3.128 |
+| 1145 | yandax | 3.128 |
+| 1146 | Kasperi | 3.128 |
+| 1147 | SkY TN | 3.127 |
+| 1148 | JabuKa | 3.127 |
+| 1149 | asphyxiate | 3.127 |
+| 1150 | nemo_ | 3.127 |
+| 1151 | forza | 3.127 |
+| 1152 | -Tuo | 3.127 |
+| 1153 | Menoji | 3.127 |
+| 1154 | Abran | 3.127 |
+| 1155 | Reira | 3.127 |
+| 1156 | Nono7524 | 3.127 |
+| 1157 | XeoS1T43 | 3.127 |
+| 1158 | RinchikHD | 3.127 |
+| 1159 | yoshino727 | 3.127 |
+| 1160 | ruyu | 3.100 |
+| 1161 | TheNexusGamer | 3.098 |
+| 1162 | hollowknees | 3.094 |
+| 1163 | Tayco | 3.081 |
+| 1164 | Charles Leclerc | 3.066 |
+| 1165 | Spektre | 3.062 |
+| 1166 | ChillierPear | 3.058 |
+| 1167 | BioTyC | 3.050 |
+| 1168 | KyoouN | 3.048 |
+| 1169 | _Chonker | 3.045 |
+| 1170 | Carlosflow | 3.045 |
+| 1171 | stacker | 3.031 |
+| 1172 | s-chilla | 3.031 |
+| 1173 | Siffrin | 3.031 |
+| 1174 | tpa_ | 3.031 |
+| 1175 | the woke left | 3.031 |
+| 1176 | chicken_10 | 3.031 |
+| 1177 | -L U C K Y- | 3.012 |
+| 1178 | Jarran | 3.004 |
+| 1179 | -Karu | 3.003 |
+| 1180 | verfex | 2.981 |
+| 1181 | ILX | 2.973 |
+| 1182 | saewon | 2.942 |
+| 1183 | [dekori] | 2.933 |
+| 1184 | Woodsiee | 2.917 |
+| 1185 | HiddenDagger | 2.917 |
+| 1186 | Ginga | 2.917 |
+| 1187 | Threegs | 2.910 |
+| 1188 | judor | 2.886 |
+| 1189 | STLNR | 2.886 |
+| 1190 | Stormur | 2.886 |
+| 1191 | - joshh | 2.886 |
+| 1192 | mli | 2.886 |
+| 1193 | GalaxyGaming | 2.886 |
+| 1194 | OCY 3HAETE | 2.886 |
+| 1195 | Jo Yuri | 2.886 |
+| 1196 | Ancenthe | 2.886 |
+| 1197 | 7paca | 2.886 |
+| 1198 | Shinkiro | 2.886 |
+| 1199 | Xtal | 2.886 |
+| 1200 | catr | 2.886 |
+| 1201 | Blackmoderm10 | 2.886 |
+| 1202 | LaBron Jayms | 2.872 |
+| 1203 | Zeklewa | 2.871 |
+| 1204 | Haelstrom | 2.854 |
+| 1205 | Ragezeus | 2.825 |
+| 1206 | somethingcooll | 2.821 |
+| 1207 | hidden on osu | 2.820 |
+| 1208 | yukinasimp | 2.803 |
+| 1209 | Name94 | 2.795 |
+| 1210 | Zonii | 2.782 |
+| 1211 | yah | 2.737 |
+| 1212 | KEKW_ | 2.734 |
+| 1213 | lovetap | 2.723 |
+| 1214 | -Yeji | 2.722 |
+| 1215 | vain | 2.721 |
+| 1216 | glag | 2.721 |
+| 1217 | Freak Fantome | 2.720 |
+| 1218 | conradmittn | 2.716 |
+| 1219 | Neliel | 2.688 |
+| 1220 | Zralf | 2.631 |
+| 1221 | Abraham | 2.621 |
+| 1222 | D1ddles | 2.621 |
+| 1223 | Def3nderFV | 2.617 |
+| 1224 | turqqis | 2.593 |
+| 1225 | Wallziee | 2.593 |
+| 1226 | KortezR | 2.593 |
+| 1227 | xXChokgamerXx | 2.573 |
+| 1228 | GALNERYUS | 2.553 |
+| 1229 | stickphone | 2.551 |
+| 1230 | Read Horimiya | 2.537 |
+| 1231 | Sordruther | 2.537 |
+| 1232 | Birchman | 2.537 |
+| 1233 | Ksorchou | 2.537 |
+| 1234 | LT_ | 2.537 |
+| 1235 | ranimerr | 2.531 |
+| 1236 | NerO | 2.525 |
+| 1237 | bob man | 2.510 |
+| 1238 | n0 head | 2.483 |
+| 1239 | Areumi | 2.483 |
+| 1240 | Karuna | 2.470 |
+| 1241 | FreeDom | 2.437 |
+| 1242 | Eurenel | 2.414 |
+| 1243 | tsuniko | 2.412 |
+| 1244 | deit | 2.393 |
+| 1245 | IRanko | 2.390 |
+| 1246 | JustTaka | 2.390 |
+| 1247 | glass2wave7 | 2.378 |
+| 1248 | pundice | 2.378 |
+| 1249 | BiggestAknzxFan | 2.378 |
+| 1250 | melwem | 2.365 |
+| 1251 | -Puyu | 2.365 |
+| 1252 | [Bau] | 2.365 |
+| 1253 | Tristan | 2.365 |
+| 1254 | -Spec | 2.340 |
+| 1255 | [KOR]Kosaki | 2.320 |
+| 1256 | Toshino Kyouko | 2.288 |
+| 1257 | MadLad | 2.281 |
+| 1258 | chests | 2.277 |
+| 1259 | [RyuTell] | 2.275 |
+| 1260 | Weeder | 2.264 |
+| 1261 | wessel_osu2 | 2.264 |
+| 1262 | Stylante | 2.252 |
+| 1263 | So_pro | 2.252 |
+| 1264 | riwu | 2.252 |
+| 1265 | _singularity | 2.252 |
+| 1266 | Ant -w- | 2.252 |
+| 1267 | kaenen | 2.252 |
+| 1268 | - Paimon - | 2.252 |
+| 1269 | fleuphy | 2.248 |
+| 1270 | Maru | 2.222 |
+| 1271 | Drerrie | 2.215 |
+| 1272 | sushimifish | 2.215 |
+| 1273 | kagiura | 2.203 |
+| 1274 | radicallad | 2.203 |
+| 1275 | bgm16 | 2.191 |
+| 1276 | Twilight | 2.189 |
+| 1277 | Dripster1 | 2.179 |
+| 1278 | BloxyYogurt | 2.179 |
+| 1279 | Valor1248 | 2.179 |
+| 1280 | keluu | 2.179 |
+| 1281 | emilia | 2.167 |
+| 1282 | [ Nano ] | 2.167 |
+| 1283 | Just2Gud | 2.158 |
+| 1284 | Juicy | 2.148 |
+| 1285 | Netsuzou | 2.147 |
+| 1286 | Chzaron | 2.144 |
+| 1287 | Toua | 2.144 |
+| 1288 | fajga | 2.144 |
+| 1289 | Ebutenim | 2.135 |
+| 1290 | lizzzil | 2.132 |
+| 1291 | Nature angel | 2.121 |
+| 1292 | Dolter | 2.111 |
+| 1293 | kettoph | 2.109 |
+| 1294 | Cheriatric | 2.109 |
+| 1295 | bottomhottom | 2.109 |
+| 1296 | koyo | 2.109 |
+| 1297 | rtx | 2.109 |
+| 1298 | 643 | 2.109 |
+| 1299 | Crane- | 2.109 |
+| 1300 | dectopia | 2.108 |
+| 1301 | yenator07 | 2.108 |
+| 1302 | cir | 2.108 |
+| 1303 | shadow modico | 2.108 |
+| 1304 | Sawitar | 2.108 |
+| 1305 | pedeko | 2.108 |
+| 1306 | BJIADOC | 2.108 |
+| 1307 | CIash of Clans | 2.107 |
+| 1308 | BOSNIATRUCKER13 | 2.086 |
+| 1309 | -Danon | 2.086 |
+| 1310 | twennity | 2.082 |
+| 1311 | realshin | 2.063 |
+| 1312 | Nightsky | 2.063 |
+| 1313 | GGBY | 2.063 |
+| 1314 | Kanabis | 2.063 |
+| 1315 | -Hatsune Miku | 2.023 |
+| 1316 | amefuri | 2.007 |
+| 1317 | Lunasa | 1.986 |
+| 1318 | Mysamine | 1.986 |
+| 1319 | connorr | 1.986 |
+| 1320 | sephy | 1.984 |
+| 1321 | AstroFP | 1.970 |
+| 1322 | 4a463a77de8f1b5 | 1.960 |
+| 1323 | DonnieGG | 1.913 |
+| 1324 | GabiBoltZ | 1.902 |
+| 1325 | cryptile | 1.817 |
+| 1326 | jan glin | 1.797 |
+| 1327 | Petit | 1.747 |
+| 1328 | Gasha | 1.729 |
+| 1329 | Locas1000 | 1.722 |
+| 1330 | Typeddiamond | 1.681 |
+| 1331 | ph1x | 1.681 |
+| 1332 | Dacoma | 1.681 |
+| 1333 | PenguiN_zi | 1.681 |
+| 1334 | Pancho | 1.667 |
+| 1335 | Fobxx | 1.657 |
+| 1336 | cavoeboy | 1.618 |
+| 1337 | karomi | 1.613 |
+| 1338 | Orkay | 1.608 |
+| 1339 | zmecha | 1.600 |
+| 1340 | G e n g a o z o | 1.593 |
+| 1341 | Pinguinzi | 1.589 |
+| 1342 | [-Lockon-] | 1.580 |
+| 1343 | jaswon | 1.580 |
+| 1344 | A N T O N I O | 1.577 |
+| 1345 | TheRainHome | 1.571 |
+| 1346 | mniminwoo | 1.552 |
+| 1347 | Eevert | 1.550 |
+| 1348 | DigitalHypno | 1.536 |
+| 1349 | Dafonz | 1.536 |
+| 1350 | Dream Journey | 1.536 |
+| 1351 | JORMU9GAND | 1.536 |
+| 1352 | ElectabuzzZ | 1.502 |
+| 1353 | CosmicWolf | 1.502 |
+| 1354 | MilkyBio | 1.498 |
+| 1355 | xewth | 1.476 |
+| 1356 | GfMRT | 1.473 |
+| 1357 | Spev | 1.473 |
+| 1358 | egaSyeliR | 1.464 |
+| 1359 | Neutromint | 1.464 |
+| 1360 | Zhamso | 1.456 |
+| 1361 | tacogordo777 | 1.456 |
+| 1362 | BocchiTheBrokie | 1.456 |
+| 1363 | Ahshi | 1.451 |
+| 1364 | ErwinCarbone | 1.451 |
+| 1365 | Frane | 1.445 |
+| 1366 | Chubery | 1.443 |
+| 1367 | xQwake | 1.427 |
+| 1368 | MaZe Quania | 1.427 |
+| 1369 | Smolcats Freak | 1.427 |
+| 1370 | Uzer | 1.427 |
+| 1371 | dlwlrma- | 1.407 |
+| 1372 | kemdaosa | 1.407 |
+| 1373 | Chheng | 1.407 |
+| 1374 | 13roil | 1.403 |
+| 1375 | Alarielle | 1.395 |
+| 1376 | -Nenu- | 1.395 |
+| 1377 | WhiteAfrican | 1.395 |
+| 1378 | HanayoHiyori | 1.387 |
+| 1379 | CFGiel | 1.385 |
+| 1380 | Dessiderium | 1.373 |
+| 1381 | blackpoint675 | 1.340 |
+| 1382 | thebeastjona | 1.336 |
+| 1383 | VerreDeCafe | 1.319 |
+| 1384 | Fadi | 1.319 |
+| 1385 | SakurajimaMai_ | 1.319 |
+| 1386 | 488mm | 1.319 |
+| 1387 | Kayxo_ | 1.317 |
+| 1388 | darkyn | 1.309 |
+| 1389 | mrbeastfortnite | 1.302 |
+| 1390 | Limu | 1.302 |
+| 1391 | NoikkaX | 1.294 |
+| 1392 | Kasuzu | 1.294 |
+| 1393 | FUNKYKONG | 1.294 |
+| 1394 | REFANTAZIO | 1.294 |
+| 1395 | Yunsmi | 1.294 |
+| 1396 | averybadnoob | 1.294 |
+| 1397 | asta is cute | 1.294 |
+| 1398 | Bertel | 1.294 |
+| 1399 | [Cheng-Yu] | 1.294 |
+| 1400 | oTwinkle | 1.294 |
+| 1401 | Inflictives | 1.294 |
+| 1402 | Vitya1437 | 1.279 |
+| 1403 | lychee boba | 1.279 |
+| 1404 | Mystia | 1.275 |
+| 1405 | kontener | 1.265 |
+| 1406 | onkar | 1.265 |
+| 1407 | [ Yozzied ] | 1.265 |
+| 1408 | skj | 1.265 |
+| 1409 | Taterazay | 1.251 |
+| 1410 | cyo | 1.236 |
+| 1411 | Mami | 1.236 |
+| 1412 | AA_Raiden_MK | 1.195 |
+| 1413 | MietteDePain_ | 1.186 |
+| 1414 | Chamqp | 1.179 |
+| 1415 | IcyBoat | 1.174 |
+| 1416 | SHONGLIFAN | 1.173 |
+| 1417 | Chechill | 1.154 |
+| 1418 | Tom PearI | 1.154 |
+| 1419 | -Rigel- | 1.154 |
+| 1420 | See | 1.154 |
+| 1421 | kolic | 1.154 |
+| 1422 | thu4der | 1.154 |
+| 1423 | janituls | 1.154 |
+| 1424 | Loom | 1.147 |
+| 1425 | Kariyu | 1.140 |
+| 1426 | bibidibabidiboo | 1.132 |
+| 1427 | FetherFall | 1.132 |
+| 1428 | ArkShadow | 1.132 |
+| 1429 | Dri3x | 1.132 |
+| 1430 | moar | 1.132 |
+| 1431 | Winfly | 1.119 |
+| 1432 | creator | 1.113 |
+| 1433 | lilybannanas9 | 1.113 |
+| 1434 | NO37 | 1.113 |
+| 1435 | ywd | 1.112 |
+| 1436 | follon | 1.092 |
+| 1437 | Lantic | 1.092 |
+| 1438 | BabyScylla | 1.074 |
+| 1439 | gusniki | 1.073 |
+| 1440 | HYPERKAT | 1.060 |
+| 1441 | Ayamaki | 1.060 |
+| 1442 | ReusoL | 1.048 |
+| 1443 | MouseEasy | 1.048 |
+| 1444 | SakuraSunset | 1.048 |
+| 1445 | awawa | 1.048 |
+| 1446 | mabayu | 1.048 |
+| 1447 | iisobeyan | 1.043 |
+| 1448 | Enumi | 1.028 |
+| 1449 | sakuraskip | 1.023 |
+| 1450 | fisskill | 1.017 |
+| 1451 | Jmeeeh | 0.993 |
+| 1452 | roliy | 0.987 |
+| 1453 | Diaostrophism | 0.987 |
+| 1454 | FDX | 0.987 |
+| 1455 | DanFi | 0.981 |
+| 1456 | littleguy397658 | 0.958 |
+| 1457 | perich | 0.958 |
+| 1458 | hlanden | 0.958 |
+| 1459 | lersad | 0.958 |
+| 1460 | boleks | 0.940 |
+| 1461 | EyesNeverOpen | 0.940 |
+| 1462 | TomoChen | 0.940 |
+| 1463 | SuWaLanPha | 0.935 |
+| 1464 | OctopuSSX | 0.918 |
+| 1465 | Toilet Player | 0.918 |
+| 1466 | dantedel221 | 0.918 |
+| 1467 | W A R P A T H | 0.901 |
+| 1468 | DaHuJka | 0.896 |
+| 1469 | RYPSON | 0.896 |
+| 1470 | GSBlank | 0.896 |
+| 1471 | Sandron | 0.896 |
+| 1472 | Alina Gray | 0.896 |
+| 1473 | Antaanar | 0.896 |
+| 1474 | Uzumaki | 0.896 |
+| 1475 | Umatza | 0.896 |
+| 1476 | love katagiri | 0.885 |
+| 1477 | Finney | 0.879 |
+| 1478 | -Atour- | 0.879 |
+| 1479 | koshatina1 | 0.879 |
+| 1480 | _Kaczek_ | 0.869 |
+| 1481 | a12456 | 0.863 |
+| 1482 | -Masta- | 0.863 |
+| 1483 | V0Lc4No | 0.863 |
+| 1484 | POMAH | 0.863 |
+| 1485 | shion | 0.858 |
+| 1486 | LogiDASH | 0.853 |
+| 1487 | mats on osu | 0.853 |
+| 1488 | Chakrami | 0.853 |
+| 1489 | pr1mary | 0.853 |
+| 1490 | Fmi | 0.853 |
+| 1491 | Adrean | 0.853 |
+| 1492 | pizzouilleee | 0.853 |
+| 1493 | SlicedAvocado | 0.853 |
+| 1494 | paxyh | 0.853 |
+| 1495 | Kyori | 0.853 |
+| 1496 | macabea | 0.842 |
+| 1497 | le pauvre bil | 0.827 |
+| 1498 | azr8 | 0.822 |
+| 1499 | Ethermeral | 0.822 |
+| 1500 | UberFazz | 0.810 |
+| 1501 | duerpv4 | 0.801 |
+| 1502 | Mariskiy Modnik | 0.801 |
+| 1503 | jixxi | 0.796 |
+| 1504 | Myonpaku | 0.796 |
+| 1505 | ArmaniDilbo | 0.796 |
+| 1506 | Etfard | 0.796 |
+| 1507 | VilaZ | 0.791 |
+| 1508 | Taldux | 0.772 |
+| 1509 | Dsan | 0.772 |
+| 1510 | Pipipupu997 | 0.772 |
+| 1511 | gilgamesh815 | 0.767 |
+| 1512 | exen47 | 0.729 |
+| 1513 | MioMilo | 0.727 |
+| 1514 | yumenoshima | 0.715 |
+| 1515 | Vespirit | 0.706 |
+| 1516 | Sturvos | 0.706 |
+| 1517 | Toma 2 | 0.706 |
+| 1518 | MALESHEVSKI | 0.706 |
+| 1519 | Polle | 0.697 |
+| 1520 | Rinyeki | 0.666 |
+| 1521 | konjihi | 0.666 |
+| 1522 | Minecraft s | 0.666 |
+| 1523 | VLADYSLAV | 0.666 |
+| 1524 | waste- | 0.653 |
+| 1525 | KOCT9H | 0.649 |
+| 1526 | john kukubird | 0.624 |
+| 1527 | xeb | 0.624 |
+| 1528 | MrPotato | 0.620 |
+| 1529 | Stecki | 0.620 |
+| 1530 | sophills | 0.615 |
+| 1531 | theez | 0.611 |
+| 1532 | Bronya | 0.595 |
+| 1533 | Guyan | 0.595 |
+| 1534 | Emchi | 0.587 |
+| 1535 | 47w47 | 0.587 |
+| 1536 | ordinary | 0.583 |
+| 1537 | BruhMoment | 0.569 |
+| 1538 | fruit cup | 0.568 |
+| 1539 | yutro | 0.568 |
+| 1540 | Sieu Phan Dong | 0.545 |
+| 1541 | Ahrome | 0.545 |
+| 1542 | Timur | 0.545 |
+| 1543 | im a VSPO Guy | 0.545 |
+| 1544 | Ramlethal | 0.545 |
+| 1545 | CRIMEA | 0.538 |
+| 1546 | -Shrek | 0.538 |
+| 1547 | bobiak | 0.530 |
+| 1548 | ur cutee | 0.530 |
+| 1549 | Gulerod | 0.530 |
+| 1550 | Duklet | 0.530 |
+| 1551 | cannibox | 0.530 |
+| 1552 | nyrino | 0.527 |
+| 1553 | Flask | 0.527 |
+| 1554 | Thorfinn | 0.527 |
+| 1555 | El Condor Pasa | 0.527 |
+| 1556 | Big Z | 0.527 |
+| 1557 | Riquiria | 0.527 |
+| 1558 | AARONGAMER1 | 0.527 |
+| 1559 | - Phantasma - | 0.502 |
+| 1560 | northsign | 0.502 |
+| 1561 | zeta | 0.502 |
+| 1562 | Miisted | 0.502 |
+| 1563 | kaoshii | 0.502 |
